@@ -89710,7 +89710,8 @@
     "reviewReasons": [
       "generic_title"
     ],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-11-29T14:17:22.000Z"
   },
   {
     "id": "mur-research-contracts-320262",
@@ -89741,7 +89742,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-13T13:08:25.849Z"
+    "updatedAt": "2026-11-13T13:08:25.849Z",
+    "archivedAt": "2026-11-29T14:17:22.000Z"
   },
   {
     "id": "mur-research-contracts-320265",
@@ -89774,7 +89776,8 @@
     "reviewReasons": [
       "multiple_scientific_sectors"
     ],
-    "updatedAt": "2026-11-13T13:08:25.849Z"
+    "updatedAt": "2026-11-13T13:08:25.849Z",
+    "archivedAt": "2026-11-29T14:17:22.000Z"
   },
   {
     "id": "mur-research-assignments-320416",
@@ -89805,7 +89808,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-17T14:26:39.467Z"
+    "updatedAt": "2026-11-17T14:26:39.467Z",
+    "archivedAt": "2026-11-29T14:17:22.000Z"
   },
   {
     "id": "mur-research-assignments-320418",
@@ -89836,7 +89840,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-17T14:26:39.467Z"
+    "updatedAt": "2026-11-17T14:26:39.467Z",
+    "archivedAt": "2026-11-29T14:17:22.000Z"
   },
   {
     "id": "mur-postdoc-assignments-320414",
@@ -89867,7 +89872,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-17T14:26:39.467Z"
+    "updatedAt": "2026-11-17T14:26:39.467Z",
+    "archivedAt": "2026-11-29T14:17:22.000Z"
   },
   {
     "id": "mur-postdoc-assignments-320659",
@@ -89898,7 +89904,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-20T14:02:15.539Z"
+    "updatedAt": "2026-11-20T14:02:15.539Z",
+    "archivedAt": "2026-11-29T14:17:22.000Z"
   },
   {
     "id": "mur-postdoc-assignments-319541",
@@ -105915,7 +105922,7 @@
     "gsd": "13/ECON-07 - ECONOMIA E GESTIONE DELLE IMPRESE\n13/ECON-08 - ORGANIZZAZIONE AZIENDALE",
     "fundingType": "Non specificato",
     "deadline": "2026-12-13",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-13",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154023",
@@ -105948,7 +105955,7 @@
     "gsd": "01/INFO-01 - INFORMATICA",
     "fundingType": "Non specificato",
     "deadline": "2026-12-13",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-13",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/320178",
