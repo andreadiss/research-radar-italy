@@ -211,3 +211,5 @@ Nessun A/B. Verificare 7 copy su fonte snapshot, titoli originali e fallback; du
 ## 27 novembre 2026 — Recupero e riconvalida
 
 Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non più esposti vanno verificati in test di presentazione senza pretendere che la rotazione dei risultati sia immutata.
+
+29/11 — Nessun A/B test. Ipotesi editoriale: migliorare comprensione di tema, incarico e contesto con 8 copy verificabili; misurare copertura e integrità fonte, non attribuire CTR.

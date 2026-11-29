@@ -1,0 +1,198 @@
+{
+  "reviewDate": "2026-11-29",
+  "sourceSnapshot": {
+    "commit": "52cf43c",
+    "lastSuccessfulCheckAt": "2026-11-28T14:18:54.151Z",
+    "limitation": "Cache MUR e pagine MUR live per 320880, 154704, 321069; revisione editoriale non attestazione generale di apertura. Quattro home differite; nessun dettaglio tecnico aggiunto."
+  },
+  "reviewedCards": 8,
+  "publishedCards": 0,
+  "cards": [
+    {
+      "id": "mur-research-contracts-320880",
+      "source": {
+        "id": "mur-research-contracts-320880",
+        "title": "Selezioni pubbliche per titoli e colloquio per il conferimento di n. 7 contratti di ricerca ai sensi dell’art. 22 della L. 240/2010, come modificato dalla L. 79/2022, codice CR14_2026",
+        "summary": "7 contratti di ricerca ai sensi dell’art. 22 della L. 240/2010, come modificato dalla L. 79/2022, codice CR14_2026",
+        "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320880",
+        "positionType": "Contratto di ricerca",
+        "institution": "Università degli Studi di Napoli Federico II",
+        "ssd": "GIUR-09/A - Diritto internazionale\nECON-06/A - Economia aziendale\nECON-07/A - Economia e gestione delle imprese\nIIET-01/A - Elettrotecnica\nCEAR-06/A - Scienza delle costruzioni\nCEAR-07/A - Tecnica delle costruzioni",
+        "location": "Napoli"
+      },
+      "fingerprint": "fe192e2441fc18cab8973beb366924c5cbd2cde27fca122ce49428f5ab1a615c",
+      "proposal": {
+        "title": "Sette contratti di ricerca alla Federico II — CR14_2026",
+        "summary": "Settori: diritto internazionale, economia aziendale e gestione delle imprese, elettrotecnica, scienza e tecnica delle costruzioni. Temi specifici non indicati nel riepilogo MUR."
+      },
+      "evidence": "Numero e sei SSD confermati da pagina MUR live 200 il 29/11; nessuna associazione uno per settore.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca"
+      ]
+    },
+    {
+      "id": "mur-research-contracts-321079",
+      "source": {
+        "id": "mur-research-contracts-321079",
+        "title": "SENSORAMA: Modelli e metodi per la rappresentazione multimodale e il rendering realistico in applicazioni di Extended Reality",
+        "summary": "Le attività di ricerca e sviluppo saranno finalizzate alla realizzazione di modelli di dati multimodali e algoritmi per la rappresentazione e il rendering realistico di ambienti e oggetti in contesti XR, integrando informazioni visive con modalità sensoriali audio, aptiche, tattili, di forza e termiche. In particolare: - Progettare e sviluppare modelli di dati multimodali per la rappresentazione integrata di ambient...",
+        "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321079",
+        "positionType": "Contratto di ricerca",
+        "institution": "CNR IMATI",
+        "ssd": "IINF-05/A - Sistemi di elaborazione delle informazioni",
+        "location": "Genova"
+      },
+      "fingerprint": "0c26be10b171ca030e8716c2be9d284a1aa61ffc33207c21667ab78280cc5b09",
+      "proposal": {
+        "title": "SENSORAMA: esperienze immersive e rappresentazione multisensoriale",
+        "summary": "Ricerca sul rendering realistico di ambienti e oggetti in realtà estesa, integrando informazioni visive con altre modalità sensoriali."
+      },
+      "evidence": "Titolo e prima frase del riepilogo MUR.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca"
+      ]
+    },
+    {
+      "id": "mur-research-assignments-320985",
+      "source": {
+        "id": "mur-research-assignments-320985",
+        "title": "Effect sizes, potenza statistica e meta-ricerca: nuovi strumenti per la ricerca psicologica",
+        "summary": "Il programma di ricerca si focalizza sullo sviluppo di metodi statistici avanzati per la ricerca psicologica, con particolare attenzione agli effect sizes, alla potenza statistica e alla meta-ricerca. Le attività previste includono la conduzione di studi di simulazione, lo sviluppo di applicazioni in R per l'analisi dei dati e lo svolgimento di meta-analisi. Il programma si inserisce nel contesto più ampio dell'Open...",
+        "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/320985",
+        "positionType": "Incarico di ricerca",
+        "institution": "Università degli studi di Padova",
+        "ssd": "PSIC-01/C - Psicometria",
+        "location": "Padova"
+      },
+      "fingerprint": "97f344a1677c5a028dfca9ee2c6ca0107c1dc7770624ba26a3a2477c017ed372",
+      "proposal": {
+        "title": "Metodi statistici per la ricerca psicologica e la meta-ricerca",
+        "summary": "Sviluppo di strumenti per dimensione dell’effetto e potenza statistica, con studi di simulazione, applicazioni in R per analisi dei dati e meta-analisi."
+      },
+      "evidence": "Titolo e prima parte completa del riepilogo MUR.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/psicologia"
+      ]
+    },
+    {
+      "id": "mur-postdoc-assignments-321065",
+      "source": {
+        "id": "mur-postdoc-assignments-321065",
+        "title": "Dal digitale al tattile: comunicare la materialità attraverso azioni e formati editoriali",
+        "summary": "La ricerca si inserisce nell’ambito del progetto Interreg Alpine Space Woolshed: A New Era For Alpine Wool giunto al suo terzo e conclusivo anno, e intende potenziare alcuni esiti del progetto nei mesi successivi al suo termine. In linea con le ragioni e le motivazioni di Woolshed, la ricerca esplora le potenzialità della coalizione di partner e stakeholder che si dedicano alla rivalutazione e al riuso delle lane al...",
+        "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321065",
+        "positionType": "Postdoc",
+        "institution": "Università Iuav di Venezia",
+        "ssd": "CEAR-08/D - Design",
+        "location": "Venezia"
+      },
+      "fingerprint": "740028ba949a09bb4f93258b2cc6c74a502551f06deb1982221c223a57fa59ac",
+      "proposal": {
+        "title": "Design editoriale e materialità: progetto Woolshed",
+        "summary": "Ricerca per potenziare gli esiti del progetto Interreg Alpine Space Woolshed, con attenzione a partner e stakeholder impegnati nella rivalutazione e nel riuso delle lane."
+      },
+      "evidence": "Titolo e riepilogo MUR; nessuna integrazione del tronco.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ]
+    },
+    {
+      "id": "mur-fixed-term-researchers-154704",
+      "source": {
+        "id": "mur-fixed-term-researchers-154704",
+        "title": "Selezione pubblica per ricercatore a tempo determinato riservata ai sensi del D.M. 5 marzo 2026, n. 193",
+        "summary": "Selezione pubblica per il reclutamento di n. 1 ricercatore a tempo determinato ai sensi dell'art. 24, comma 3, della Legge 240/2010, riservata ai sensi del D.M. 5 marzo 2026, n. 193",
+        "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154704",
+        "positionType": "RTT",
+        "institution": "Università degli Studi di Milano-Bicocca",
+        "ssd": "GSPS-08/B - Sociologia dell'ambiente e del territorio",
+        "location": "Milano"
+      },
+      "fingerprint": "b57a6ff98e9137e0b4e8f237d80d9f610bed1d52256b426d301e5c5f05823f59",
+      "proposal": {
+        "title": "RTT riservato in Sociologia dell’ambiente e del territorio",
+        "summary": "Selezione presso l’Università di Milano-Bicocca nel settore GSPS-08/B, riservata ai sensi del D.M. 5 marzo 2026, n. 193. Tema di ricerca non specificato nel riepilogo MUR."
+      },
+      "evidence": "MUR live 200 il 29/11: SSD e riserva confermati, non interpretazione dei requisiti.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ]
+    },
+    {
+      "id": "mur-doctorates-321069",
+      "source": {
+        "id": "mur-doctorates-321069",
+        "title": "Bando per l'ammissione a 4 posizioni Corsi di Dottorato XLII ciclo a.a. 2026_2027 - Progetto ODESSA",
+        "summary": "Bando per l'ammissione a n. 4 corsi di Dottorato di ricerca del XLII ciclo – A.A. 2026/2027 con borse finanziate a valere sui fondi del progetto “Sviluppo di un Sistema integrato e sostenibile di gestione del patrimonio della città di Odessa - CUP J53C25001170005 – Cod. iniziativa AID 013294/01/0",
+        "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321069",
+        "positionType": "PhD",
+        "institution": "Università degli Studi di Perugia",
+        "ssd": "-",
+        "location": "Perugia"
+      },
+      "fingerprint": "d127c4e532b85f393a99f948edf60de7f166e2e187150375ebe98eed1413c63e",
+      "proposal": {
+        "title": "Quattro posizioni di dottorato a Perugia — progetto ODESSA",
+        "summary": "Borse del XLII ciclo finanziate dal progetto per una gestione integrata e sostenibile del patrimonio della città di Odessa. I singoli temi non sono indicati nel riepilogo MUR."
+      },
+      "evidence": "Numero, ciclo e progetto confermati da pagina MUR live 200 il 29/11.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ]
+    },
+    {
+      "id": "mur-postdoc-assignments-321078",
+      "source": {
+        "id": "mur-postdoc-assignments-321078",
+        "title": "Svolgimento di attività di ricerca scientifica avente ad oggetto lo studio e l’approfondimento di tematiche teoriche, metodologiche e applicative afferenti all’ambito dell’Economia politica.",
+        "summary": "L’attività di ricerca scientifica avrà ad oggetto lo studio e l’approfondimento di tematiche teoriche, metodologiche e applicative afferenti all’ambito dell’Economia politica. Il profilo ricercato dovrà possedere una solida formazione teorica e metodologica, un’approfondita conoscenza degli strumenti di analisi economica e delle metodologie quantitative ed econometriche, nonché capacità di svolgere autonomamente att...",
+        "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321078",
+        "positionType": "Postdoc",
+        "institution": "Sapienza Università di Roma",
+        "ssd": "ECON-01/A - Economia politica",
+        "location": "Roma"
+      },
+      "fingerprint": "7dde86134c04905b31b615ed6ccf1d96aa925784bb0773280e227c636a04e747",
+      "proposal": {
+        "title": "Ricerca in Economia politica",
+        "summary": "Studio di temi teorici, metodologici e applicativi dell’economia politica. Il bando indica competenze di analisi economica e metodi quantitativi ed econometrici."
+      },
+      "evidence": "Tema e competenze espliciti nel riepilogo MUR.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ]
+    },
+    {
+      "id": "mur-research-contracts-321042",
+      "source": {
+        "id": "mur-research-contracts-321042",
+        "title": "CONCORSO A N. 1 CONTRATTO DI RICERCA, GRUPPI 13/ECON-01, 13/ECON-03, 13/ECON-04, 13/ECON-09, 07/AGRI-01, CENTRO GREEN, UNIVERSITÀ COMMERCIALE “LUIGI BOCCONI” DI MILANO",
+        "summary": "Questo progetto ERC dell’Università Bocconi studia come i mercati possano affrontare le sfide ambientali in presenza di frizioni informative e distorsioni comportamentali. Combina esperimenti sul campo, dati amministrativi e indagini per valutare interventi e politiche, con attenzione a emissioni di carbonio, inquinamento atmosferico, caldo estremo e ruolo dell’IA nei mercati ambientali. Il post-doc, in collaborazio...",
+        "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321042",
+        "positionType": "Contratto di ricerca",
+        "institution": "Bocconi University",
+        "ssd": "AGRI-01/A - Economia agraria, alimentare ed estimo rurale\nECON-04/A - Economia applicata\nECON-09/A - Finanza aziendale\nECON-01/A - Economia politica\nECON-03/A - Scienza delle finanze",
+        "location": "Milano"
+      },
+      "fingerprint": "94b9b41274474eb55100438a43da21827b506bfe55c12c2b7dbadb844b2d6428",
+      "proposal": {
+        "title": "Economia ambientale: funzionamento dei mercati e politiche",
+        "summary": "Progetto ERC Bocconi su informazione e comportamento nei mercati ambientali; combina esperimenti sul campo, dati amministrativi e indagini per valutare interventi e politiche."
+      },
+      "evidence": "Prime frasi MUR. Riepilogo usa post-doc mentre il titolo e tipo sono Contratto di ricerca; nessuna riclassificazione o interpretazione.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ]
+    }
+  ]
+}
