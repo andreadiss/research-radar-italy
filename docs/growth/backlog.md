@@ -247,3 +247,5 @@ Impact 8, Confidence 9 fedeltà/percorso e 3 traffico, Effort 3, Risk 1: sette c
 ## 27 novembre 2026 — Recupero e riconvalida
 
 Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, Confidence 9 fedeltà/percorso, 3 traffico, Effort 2, Risk 1. Nuovi 51 ID accodati; home ruotata tutta, prossimo lotto. PR #67 resta separata.
+
+29/11 — Copy priorità: Impact 8/10, Confidence 9/10 fedeltà fonte (3/10 traffico), Effort 2/10, Risk 1/10. +60 ID e 2 mutazioni: priorità home/landing; 8 revisioni proposte, residuo da recuperare 59/83 esposte dopo batch. PR #67 separata, nessun merge.

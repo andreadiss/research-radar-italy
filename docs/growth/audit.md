@@ -345,3 +345,5 @@ PR #91 merge 799d752 e Pages run 45354486199 success (24/11); sei copy verificat
 ## 27 novembre 2026 — Recupero e riconvalida
 
 Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922 ha variazione lessicale del riepilogo (attraverso→tramite) e tronco: proposta riconvalidata, guard/fingerprint aggiornati conservando originale. Verifica percorso incarichi dal browser del 26/11, gate sulla build aggiornata.
+
+29/11 — PR #92 (f1809fa; Pages 45962810328) verificata: home, indice, 5 landing, guida, 7 schede, favicon e 4 asset 200; 7 titoli ufficiali preservati, 2 revisioni ancora esposte visibili. Nessun incidente.
