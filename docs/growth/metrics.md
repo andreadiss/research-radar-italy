@@ -249,3 +249,5 @@ Bilancio 19–25/11 (recupero 26/11): 32 revisioni pubblicate e verifica focus t
 Snapshot 27/11: 3.533 ID, +51 rispetto al 26 (totale +173 dal 24), 20 fingerprint mutati; 320922 riconvalidato, 4 invalidazioni storiche restanti. Cache 26/11 15:24 UTC. Campione deduplicato 73 ID, 18→21 revisionati dopo lotto recuperato (tre ancora esposti), home 0/6, arretrato 55→52. Quattro revisioni non più esposte, non perse. Nessuna nuova misura traffico/index.
 
 29/11 — Snapshot 3.593 ID (+60), 2 fingerprint modificati (320494, 320862), 4 invalidazioni storiche; 16/83 esposte revisionate prima del lotto, 24/83 attese dopo, home 0/6→2/6, arretrato esposto 67→59. GSC non ritentato (payment_required); nessuna nuova baseline o attribuzione.
+
+30/11 — 3.593 ID, +0 e 0 fingerprint mutati; cache 29/11 14:22 UTC, 4 invalidazioni storiche. Campione deduplicato home6, prime8 cinque landing, fino3 correlate per seme: 24→34/83 attese, home 2→3/6, arretrato 59→49. Nessun nuovo export GSC; nessuna attribuzione.

@@ -347,3 +347,5 @@ PR #91 merge 799d752 e Pages run 45354486199 success (24/11); sei copy verificat
 Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922 ha variazione lessicale del riepilogo (attraverso→tramite) e tronco: proposta riconvalidata, guard/fingerprint aggiornati conservando originale. Verifica percorso incarichi dal browser del 26/11, gate sulla build aggiornata.
 
 29/11 — PR #92 (f1809fa; Pages 45962810328) verificata: home, indice, 5 landing, guida, 7 schede, favicon e 4 asset 200; 7 titoli ufficiali preservati, 2 revisioni ancora esposte visibili. Nessun incidente.
+
+30/11 — PR #93 (c4fefd2; Pages 46252344583) e main ee005df (Pages 46280499611) verificati: 8 dettagli 200/H1 fonte, 10 occorrenze titoli esposti, home/landing/indice/funding e 4 asset 200. Nessuna regressione. Opportunità UX separata: 14/32 primi risultati delle quattro landing non-Postdoc hanno descrizioni revisionate ma liste mostrano solo titolo/metadati; valutare pattern Postdoc e mobile.

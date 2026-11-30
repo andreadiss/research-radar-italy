@@ -224,3 +224,5 @@ Manifesto #91 aggiornato dal deploy 45354486199 e smoke del 24/11. #67 rimane di
 Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 registra delta. 320922 re-review esplicita; non sovrascritte altre revisioni. Nessuna modifica dati o workflow; nessuna chiamata GSC a pagamento.
 
 29/11 — Lotto copy LOW RISK su superfici prioritarie; solo presentazione testuale, titoli ufficiali integri. Fonti MUR in snapshot e 3 verifiche live; 321042: tipo contratto vs descrizione post-doc, non inferire classificazione. Manifest PR #92 verificato; nessun tracking, infrastruttura o spesa.
+
+30/11 — Copy LOW RISK su 10 opportunità in evidenza; fonti MUR live e snapshot verificati; dettagli riservati preservati, aree generali per bandi multidisciplinari. Manifesto #93 registrato. Non cambiare dato, tassonomia, layout, badge o tracking; GSC non ritentato per payment_required.
