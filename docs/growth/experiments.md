@@ -215,3 +215,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 29/11 — Nessun A/B test. Ipotesi editoriale: migliorare comprensione di tema, incarico e contesto con 8 copy verificabili; misurare copertura e integrità fonte, non attribuire CTR.
 
 30/11 — Nessun A/B. Test di fedeltà su dieci proposte, conservazione delle riserve e dei titoli fonte, fallback in caso di variazioni, routing e superfici.
+
+01/12 — Nessun A/B: crescita osservata su finestre uguali ma nessun controllo causale. Ripetere confronto su dati consolidati, verificare esposizione delle card. Priorità editoriale alle landing con domanda osservata.

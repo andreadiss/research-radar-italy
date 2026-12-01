@@ -251,3 +251,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 29/11 — Copy priorità: Impact 8/10, Confidence 9/10 fedeltà fonte (3/10 traffico), Effort 2/10, Risk 1/10. +60 ID e 2 mutazioni: priorità home/landing; 8 revisioni proposte, residuo da recuperare 59/83 esposte dopo batch. PR #67 separata, nessun merge.
 
 30/11 — Impact 8/10, Confidence 9/10 fedeltà (3 traffico), Effort 2, Risk 1. Nessun nuovo ID, recupero 10 esposte, 1 home; tre home tecniche differite. Prossimo task UX/discoverability: valutare descrizioni nelle landing non-Postdoc (14/32 già disponibili), senza cambiare layout durante copy. #67 resta separata.
+
+01/12 — Priorità recupero #94 (Impact 8, Confidence 9 fedeltà/3 traffico, Effort 2, Risk 1). +36 ID, 4 modifiche fingerprint; home ruotata, 6 da valutare. GSC: Dottorati 49 clic/1439 impression, Postdoc 22/660, RTT 6/310, Contratti 6/70; dare precedenza a comprensione e discoverability di Dottorati/Postdoc. #67 separata.

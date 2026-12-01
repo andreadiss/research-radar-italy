@@ -349,3 +349,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 29/11 — PR #92 (f1809fa; Pages 45962810328) verificata: home, indice, 5 landing, guida, 7 schede, favicon e 4 asset 200; 7 titoli ufficiali preservati, 2 revisioni ancora esposte visibili. Nessun incidente.
 
 30/11 — PR #93 (c4fefd2; Pages 46252344583) e main ee005df (Pages 46280499611) verificati: 8 dettagli 200/H1 fonte, 10 occorrenze titoli esposti, home/landing/indice/funding e 4 asset 200. Nessuna regressione. Opportunità UX separata: 14/32 primi risultati delle quattro landing non-Postdoc hanno descrizioni revisionate ma liste mostrano solo titolo/metadati; valutare pattern Postdoc e mobile.
+
+01/12 — Recupero PR #94 su main 50e6544, cache 30/11 17:02 UTC. PR #93: 8 dettagli e 6 titoli tuttora esposti verificati, home, asset e core 200. Export GSC utente 01/12, Web, 02–29/11; ultimo giorno a -2 giorni, consolidamento non indicato.
