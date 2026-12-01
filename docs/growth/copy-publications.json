@@ -146,5 +146,13 @@
   "mur-postdoc-assignments-320901": {"pr":92,"verifiedOn":"2026-11-27","evidence":"https://github.com/andreadiss/research-radar-italy/actions/runs/45962810328"},
   "mur-research-contracts-320763": {"pr":92,"verifiedOn":"2026-11-27","evidence":"https://github.com/andreadiss/research-radar-italy/actions/runs/45962810328"},
   "mur-fixed-term-researchers-154244": {"pr":92,"verifiedOn":"2026-11-27","evidence":"https://github.com/andreadiss/research-radar-italy/actions/runs/45962810328"},
-  "mur-research-assignments-320922": {"pr":92,"verifiedOn":"2026-11-27","evidence":"https://github.com/andreadiss/research-radar-italy/actions/runs/45962810328"}
+  "mur-research-assignments-320922": {"pr":92,"verifiedOn":"2026-11-27","evidence":"https://github.com/andreadiss/research-radar-italy/actions/runs/45962810328"},
+  "mur-research-contracts-320880": {"pr":93,"verifiedOn":"2026-11-29","evidence":"https://github.com/andreadiss/research-radar-italy/actions/runs/46252344583"},
+  "mur-research-contracts-321079": {"pr":93,"verifiedOn":"2026-11-29","evidence":"https://github.com/andreadiss/research-radar-italy/actions/runs/46252344583"},
+  "mur-research-assignments-320985": {"pr":93,"verifiedOn":"2026-11-29","evidence":"https://github.com/andreadiss/research-radar-italy/actions/runs/46252344583"},
+  "mur-postdoc-assignments-321065": {"pr":93,"verifiedOn":"2026-11-29","evidence":"https://github.com/andreadiss/research-radar-italy/actions/runs/46252344583"},
+  "mur-fixed-term-researchers-154704": {"pr":93,"verifiedOn":"2026-11-29","evidence":"https://github.com/andreadiss/research-radar-italy/actions/runs/46252344583"},
+  "mur-doctorates-321069": {"pr":93,"verifiedOn":"2026-11-29","evidence":"https://github.com/andreadiss/research-radar-italy/actions/runs/46252344583"},
+  "mur-postdoc-assignments-321078": {"pr":93,"verifiedOn":"2026-11-29","evidence":"https://github.com/andreadiss/research-radar-italy/actions/runs/46252344583"},
+  "mur-research-contracts-321042": {"pr":93,"verifiedOn":"2026-11-29","evidence":"https://github.com/andreadiss/research-radar-italy/actions/runs/46252344583"}
 }

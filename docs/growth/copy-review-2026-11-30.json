@@ -1,0 +1,244 @@
+{
+  "reviewDate": "2026-11-30",
+  "sourceSnapshot": {
+    "commit": "ee005df",
+    "lastSuccessfulCheckAt": "2026-11-29T14:22:31.215Z",
+    "limitation": "Fedeltà cache MUR; sei verifiche live 30/11. Non nuova attestazione generale di apertura. Tre schede tecniche home differite."
+  },
+  "reviewedCards": 10,
+  "publishedCards": 0,
+  "cards": [
+    {
+      "id": "mur-research-contracts-320864",
+      "source": {
+        "id": "mur-research-contracts-320864",
+        "title": "Selezioni pubbliche per titoli e colloquio per il conferimento di n. 7 contratti di ricerca ai sensi dell’art. 22 della L. 240/2010, come modificato dalla L. 79/2022, codice CR13_2026.",
+        "summary": "7 contratti di ricerca ai sensi dell’art. 22 della L. 240/2010, come modificato dalla L. 79/2022, codice CR13_2026",
+        "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320864",
+        "positionType": "Contratto di ricerca",
+        "institution": "Università degli Studi di Napoli Federico II",
+        "ssd": "MEDS-01/A - Genetica medica\nCEAR-03/B - Trasporti\nBIOS-13/A - Istologia ed embriologia umana\nIIND-03/B - Disegno e metodi dell'ingegneria industriale\nIINF-05/A - Sistemi di elaborazione delle informazioni\nPHIL-05/A - Storia della filosofia",
+        "location": "Napoli"
+      },
+      "fingerprint": "dde9f614d32879b0e6bbfe63fb614fe10875594374c3846f507d2be74c3dfc77",
+      "proposal": {
+        "title": "Sette contratti di ricerca alla Federico II — CR13_2026",
+        "summary": "Bando multidisciplinare: aree medico-biologiche, trasporti, ingegneria industriale, informatica e storia della filosofia. I singoli temi non sono specificati nel riepilogo MUR."
+      },
+      "evidence": "Pagina MUR live 200; numero e sei SSD confermati, nessuna mappatura posto/settore.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca"
+      ]
+    },
+    {
+      "id": "mur-postdoc-assignments-320902",
+      "source": {
+        "id": "mur-postdoc-assignments-320902",
+        "title": "n. 7 incarichi post-doc art. 22bis L. 240/2010 - 2026IPD18",
+        "summary": "Bando di selezione per il conferimento di n. 7 incarichi post, ai sensi dell’art. 22bis della Legge 30 dicembre 2010, – 2026IPD18",
+        "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320902",
+        "positionType": "Postdoc",
+        "institution": "Università degli Studi di Padova",
+        "ssd": "CHEM-03/A - Chimica generale e inorganica\nGIUR-02/B - Diritto della navigazione e dei trasporti\nGIUR-07/A - Diritto e religione\nMEDS-08/C - Scienza dell'alimentazione e delle tecniche dietetiche applicate\nGIUR-17/A - Filosofia del diritto\nINFO-01/A - Informatica\nMEDS-26/A - Scienze tecniche di medicina di laboratorio",
+        "location": "Padova"
+      },
+      "fingerprint": "4435ddc514c1d5f3230807387191007118565b43c3d66843a1e49cceb0c361ad",
+      "proposal": {
+        "title": "Sette incarichi postdoc all’Università di Padova — 2026IPD18",
+        "summary": "Settori di chimica, diritto, scienze dell’alimentazione, informatica e medicina di laboratorio. I singoli progetti non sono specificati nel riepilogo MUR."
+      },
+      "evidence": "Pagina MUR live 200; numero e sette SSD confermati.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ]
+    },
+    {
+      "id": "mur-research-contracts-320904",
+      "source": {
+        "id": "mur-research-contracts-320904",
+        "title": "n. 2 contratti di ricerca art. 22 L. 240/2010 - 2026CR15",
+        "summary": "Bando di selezione per il conferimento di n. 2 contratti di ricerca, ai sensi dell’art. 22 della Legge 30 dicembre 2010 – 2026CR15",
+        "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320904",
+        "positionType": "Contratto di ricerca",
+        "institution": "Università degli Studi di Padova",
+        "ssd": "GEOS-01/B - Petrologia\nGSPS-06/A - Sociologia dei processi culturali e comunicativi",
+        "location": "Padova"
+      },
+      "fingerprint": "5482e1c88497d4d03ec8e7bf654d656368f31dd06210667e5c69d182d30c51e6",
+      "proposal": {
+        "title": "Due contratti di ricerca in Petrologia e Sociologia — 2026CR15",
+        "summary": "All’Università di Padova, nei settori della petrologia e della sociologia dei processi culturali e comunicativi. Il riepilogo MUR non specifica i singoli progetti."
+      },
+      "evidence": "Pagina MUR live 200; numero e due SSD confermati.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ]
+    },
+    {
+      "id": "mur-doctorates-320570",
+      "source": {
+        "id": "mur-doctorates-320570",
+        "title": "Tecniche, storia e analisi della performance musicale",
+        "summary": "PhD presso Conservatorio Statale di Musica V. Bellini di Caltanissetta nel settore - Prepolifonia sul tema “Tecniche, storia e analisi della performance musicale”. Scadenza per le candidature: 19 dicembre 2026.",
+        "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320570",
+        "positionType": "PhD",
+        "institution": "Conservatorio Statale di Musica V. Bellini di Caltanissetta",
+        "ssd": "- Prepolifonia",
+        "location": "Caltanissetta"
+      },
+      "fingerprint": "21bb36bd8b5fc471239b82f241d7f3ea4b8b956d512a919e678afeb17395d940",
+      "proposal": {
+        "title": "Dottorato in Tecniche, storia e analisi della performance musicale",
+        "summary": "Al Conservatorio Vincenzo Bellini di Caltanissetta, settore Prepolifonia. Il bando MUR indica tre assegnazioni per anno e selezione per titoli ed esami."
+      },
+      "evidence": "MUR live 200; tre assegnazioni per anno non necessariamente tre posti oggi.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/dottorati",
+        "related:mur-doctorates-320522"
+      ]
+    },
+    {
+      "id": "mur-fixed-term-researchers-154690",
+      "source": {
+        "id": "mur-fixed-term-researchers-154690",
+        "title": "Selezione pubblica per ricercatore a tempo determinato",
+        "summary": "Selezione pubblica per il reclutamento di n. 1 ricercatore a tempo determinato ai sensi dell'art. 24, comma 3, della Legge 240/2010",
+        "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154690",
+        "positionType": "RTT",
+        "institution": "Università degli Studi di Milano-Bicocca",
+        "ssd": "STAT-01/A - Statistica",
+        "location": "Milano"
+      },
+      "fingerprint": "a0905777e1a9fc4eecf3151fa225ab25c3c0ac6ce3e410e5b53fb3f7956f8860",
+      "proposal": {
+        "title": "RTT in Statistica alla Milano-Bicocca",
+        "summary": "Un posto nel settore STAT-01/A. Il riepilogo MUR non specifica un progetto di ricerca."
+      },
+      "evidence": "MUR live 200; un posto e settore confermati.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ]
+    },
+    {
+      "id": "mur-fixed-term-researchers-154710",
+      "source": {
+        "id": "mur-fixed-term-researchers-154710",
+        "title": "Selezione pubblica per ricercatore a tempo determinato riservata ai sensi del D.M. 5 marzo 2026, n. 193",
+        "summary": "Selezione pubblica per il reclutamento di n. 1 ricercatore a tempo determinato ai sensi dell'art. 24, comma 3, della Legge 240/2010, riservata ai sensi del D.M. 5 marzo 2026, n. 193",
+        "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154710",
+        "positionType": "RTT",
+        "institution": "Università degli Studi di Milano-Bicocca",
+        "ssd": "SDEA-01/A - Discipline demoetnoantropologiche",
+        "location": "Milano"
+      },
+      "fingerprint": "2f1aee8488fdc70058f14e16aee0b29ea71db20cf383aa26c0fc0064df6592a7",
+      "proposal": {
+        "title": "RTT riservato in Discipline demoetnoantropologiche",
+        "summary": "Un posto alla Milano-Bicocca, settore SDEA-01/A. Selezione riservata ai sensi del D.M. 5 marzo 2026 n. 193; il progetto non è specificato nel riepilogo MUR."
+      },
+      "evidence": "MUR live 200; riserva esplicita, nessuna inferenza di eleggibilità.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ]
+    },
+    {
+      "id": "mur-fixed-term-researchers-154524",
+      "source": {
+        "id": "mur-fixed-term-researchers-154524",
+        "title": "Rif. 6862 - Il modello biopsicosociale: nuovi approcci della psicologia clinica",
+        "summary": "Le attività svolte dal ricercatore/dalla ricercatrice riguarderanno gli ambiti propri del settore scientifico disciplinare PSIC-04/B, con riferimento allo studio dei processi psicologici clinici associati alle sfide della Planetary Health. L'attività di ricerca sarà finalizzata allo sviluppo e alla validazione di modelli teorici, strumenti di assessment e interventi evidence-based per la promozione della salute ment...",
+        "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154524",
+        "positionType": "RTT",
+        "institution": "Alma Mater Studiorum - Universita' di Bologna",
+        "ssd": "PSIC-04/B - Psicologia clinica",
+        "location": "Cesena"
+      },
+      "fingerprint": "e7194755bc21863ae14b12916395dc9c9a1425112a0d1151dede9c9a59c32413",
+      "proposal": {
+        "title": "RTT in Psicologia clinica: modello biopsicosociale e Planetary Health",
+        "summary": "Studio dei processi psicologici clinici legati alle sfide della Planetary Health, con sviluppo e validazione di modelli teorici, strumenti di valutazione e interventi basati sulle evidenze."
+      },
+      "evidence": "Snapshot: titolo e summary, non integrare finale tronco.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/psicologia"
+      ]
+    },
+    {
+      "id": "mur-research-assignments-320566",
+      "source": {
+        "id": "mur-research-assignments-320566",
+        "title": "Esperienze relazionali precoci, regolazione emotiva e vulnerabilità psicologica",
+        "summary": "L'attività di ricerca sarà finalizzata allo studio delle relazioni tra esperienze relazionali precoci, rappresentazioni mentali dell'attaccamento, processi di regolazione emotiva e vulnerabilità psicologica, con particolare attenzione alle associazioni tra tali dimensioni, il funzionamento socio-emotivo, la sintomatologia psicopatologica e i comportamenti disfunzionali. Le attività comprenderanno la predisposizione...",
+        "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/320566",
+        "positionType": "Incarico di ricerca",
+        "institution": "Università di Torino",
+        "ssd": "PSIC-01/A - Psicologia generale",
+        "location": "Torino"
+      },
+      "fingerprint": "b87ee7057ade9c85294eb946297a354edc5f21e1b57e1e36cf9b3688c013d44c",
+      "proposal": {
+        "title": "Attaccamento, regolazione emotiva e vulnerabilità psicologica",
+        "summary": "Studio delle associazioni tra esperienze relazionali precoci, rappresentazioni dell’attaccamento, funzionamento socio-emotivo e sintomi psicopatologici."
+      },
+      "evidence": "Snapshot: titolo e summary; nessuna integrazione del finale tronco.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/psicologia"
+      ]
+    },
+    {
+      "id": "mur-fixed-term-researchers-153705",
+      "source": {
+        "id": "mur-fixed-term-researchers-153705",
+        "title": "Rif. 6348_All. 2 - Studi traduttologici per l’analisi del processo traduttivo editoriale e del patrimonio culturale in Francia e in Italia, attraverso approcci interdisciplinari, con focus su inclusione, accessibilità e politiche di genere",
+        "summary": "L'RTT svolgerà attività di ricerca interdisciplinare sul processo traduttivo in ambito editoriale e del patrimonio culturale tra il francese e l’italiano, affiancando ai Translation Studies e agli studi linguistici sulla lingua francese, studi di genere, interculturali e relativi all’accessibilità e all’inclusione per persone con disabilità. La ricerca verterà su testi per la fruizione accessibile dello spettacolo d...",
+        "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/153705",
+        "positionType": "RTT",
+        "institution": "Alma Mater Studiorum - Universita' di Bologna",
+        "ssd": "FRAN-01/B - Lingua, traduzione e linguistica francese",
+        "location": "Forlì"
+      },
+      "fingerprint": "b06b9bda96243dd584eea07e2507bfe8b3143cdfbf77c5c62bf66dc9a6cc5568",
+      "proposal": {
+        "title": "RTT in Traduzione francese: editoria, patrimonio culturale e inclusione",
+        "summary": "Studio del processo traduttivo tra francese e italiano, con attenzione all’accessibilità, all’inclusione e agli studi di genere e interculturali."
+      },
+      "evidence": "Snapshot: titolo e summary.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-154710"
+      ]
+    },
+    {
+      "id": "mur-postdoc-assignments-319548",
+      "source": {
+        "id": "mur-postdoc-assignments-319548",
+        "title": "L'innovazione digitale nel governo del territorio",
+        "summary": "La ricerca ha ad oggetto gli aspetti giuridici dell’innovazione digitale, con particolare riferimento alla loro applicazione al governo del territorio. Si approfondirà in particolare la normativa europea e nazionale in materia di intelligenza artificiale, al fine di valutare i presupposti e i limiti di applicabilità dei sistemi di IA nell’ambito della pubblica amministrazione, con precipua attenzione ai settore dell...",
+        "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/319548",
+        "positionType": "Postdoc",
+        "institution": "Dipartimento di Pianificazione, Design, Tecnologia dell'Architettura - Sapienza Università di Roma",
+        "ssd": "GIUR-06/A - Diritto amministrativo e pubblico",
+        "location": "Roma"
+      },
+      "fingerprint": "bd995918cabd55bfbebe6df190522798940d3fe640dad2de5fa901fd6ba3ca30",
+      "proposal": {
+        "title": "Postdoc in diritto: innovazione digitale e governo del territorio",
+        "summary": "Analisi delle norme europee e nazionali sull’intelligenza artificiale e dei presupposti e limiti di applicazione nella pubblica amministrazione, con focus sul governo del territorio."
+      },
+      "evidence": "Snapshot: titolo, SSD e summary; nessuna integrazione del finale tronco.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "related:mur-postdoc-assignments-321078"
+      ]
+    }
+  ]
+}

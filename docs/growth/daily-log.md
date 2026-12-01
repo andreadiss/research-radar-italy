@@ -253,3 +253,7 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 27/11 main 7fc5ad1, unica PR #67 aperta. Recuperato commit 26/11 863090e; 7 copy, 6 fonti invarianti e 320922 rimappato a summary/fingerprint aggiornati. +51 ID vs snapshot26, 20 mutati; 4 invalidazioni storiche. Campione 18→21/73, home 0/6, arretrato 52 previsto. Tre del lotto ancora esposti; quattro usciti dalle superfici prioritarie. Recupero collegamento guida→incarichi e bilancio del 26, gate prima del merge.
 
 29/11 — main 52cf43c, PR #92 verificata, #67 separata. Catalogo 3.593, +60 ID, 2 fingerprint mutati; 8 revisioni candidate in registro, copertura prevista 24/83 (home 2/6), residuo 59. Test e deploy soggetti ai gate; nessuna nuova metrica GSC. Prossimo lotto: home e 20 nuovi esposti.
+
+30/11 — main ee005df, solo #67 aperta; #93 verificata. Snapshot 3.593 ID, 0 nuovi/0 mutati. 10 copy candidati (1 home, 7 ulteriori landing, 2 correlate), copertura prevista 34/83, home 3/6, arretrato 49. Tre home differite; nessun dato GSC nuovo. Prossimo task: descrizioni verificate sulle landing non-Postdoc, previa valutazione mobile.
+
+01/12 — Ripresa #94 sul main 50e6544 prima di nuovi lavori. GSC fornito dall’utente 02–29/11: 112 clic, 2702 impression; ultima settimana 44/1042 vs 23/702. Snapshot 3629, +36 nuovi ID e 4 fingerprint mutati, home ruotata; copertura attesa post recupero 28/92, home 0/6, arretrato 64. Dieci proposte riconvalidate; nessun nuovo lotto fino a verifica deploy. #67 distinta.
