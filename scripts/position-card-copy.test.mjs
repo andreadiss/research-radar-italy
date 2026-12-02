@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
-import { positionCardPresentation, reviewedCardCopy } from "../lib/position-card-copy.mjs";
+import { positionCardPresentation, reviewedCardCopy, reviewedPositionCardSummary } from "../lib/position-card-copy.mjs";
 import { applyVerifiedPositionEnrichment } from "../lib/verified-position-enrichments.mjs";
 import { positionTopicPresentation } from "../lib/position-topic.mjs";
 import { positionTitleContext } from "../lib/position-title-context.mjs";
@@ -285,6 +285,16 @@ test("priority batch matches its registry and both discovery surfaces reuse guar
   assert.match(landing, /positionCardPresentation\(position\)\.summary/);
 });
 
+test("Dottorati exposes only exact-source reviewed summaries", () => {
+  const record = applyVerifiedPositionEnrichment(positions.find(p => p.id === "mur-doctorates-320570"));
+  assert.equal(reviewedPositionCardSummary(record), positionCardPresentation(record).summary);
+  assert.ok(reviewedPositionCardSummary(record));
+  assert.equal(reviewedPositionCardSummary({ ...record, summary: "Fonte aggiornata" }), null);
+  assert.equal(reviewedPositionCardSummary({ ...record, id: "unknown" }), null);
+  const landing = readFileSync(new URL("../app/(seo)/[...slug]/page.tsx", import.meta.url), 'utf8');
+  assert.match(landing, /page\.path === "\/posizioni\/dottorati" \? reviewedPositionCardSummary\(position\) : null/);
+});
+
 test("November 7 copy matches its review registry and uses matching source fields", () => {
   const batch = JSON.parse(readFileSync(new URL("../docs/growth/copy-review-2026-11-07.json", import.meta.url))).cards;
   assert.ok(batch.length > 0 && batch.length <= 10);
@@ -296,6 +306,23 @@ test("November 7 copy matches its review registry and uses matching source field
     assert.deepEqual(reviewedCardCopy.find(review => review.source.id === card.id), { source: card.source, ...card.proposal });
     assert.equal(positionCardPresentation(source).title, card.proposal.title);
     assert.equal(positionCardPresentation(source).summary, card.proposal.summary);
+  }
+});
+
+test("December 2 priority copy matches its registry and preserves November 30", () => {
+  const batch = JSON.parse(readFileSync(new URL("../docs/growth/copy-review-2026-12-02.json", import.meta.url))).cards;
+  const prior = JSON.parse(readFileSync(new URL("../docs/growth/copy-review-2026-11-30.json", import.meta.url))).cards;
+  assert.equal(batch.length, 10);
+  for (const card of [...prior, ...batch]) {
+    assert.deepEqual(reviewedCardCopy.find(review => review.source.id === card.id), { source: card.source, ...card.proposal });
+  }
+  for (const card of batch) {
+    const source = applyVerifiedPositionEnrichment(positions.find(position => position.id === card.id));
+    for (const [key, value] of Object.entries(card.source)) assert.equal(source[key], value, card.id + ":" + key);
+    assert.equal(positionCardPresentation(source).title, card.proposal.title);
+    assert.equal(reviewedPositionCardSummary(source), card.proposal.summary);
+    assert.ok(card.proposal.summary.length <= 230);
+    assert.equal(reviewedPositionCardSummary({ ...source, title: "Fonte aggiornata" }), null);
   }
 });
 

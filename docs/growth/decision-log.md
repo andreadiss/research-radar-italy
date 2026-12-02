@@ -228,3 +228,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 30/11 — Copy LOW RISK su 10 opportunità in evidenza; fonti MUR live e snapshot verificati; dettagli riservati preservati, aree generali per bandi multidisciplinari. Manifesto #93 registrato. Non cambiare dato, tassonomia, layout, badge o tracking; GSC non ritentato per payment_required.
 
 01/12 — Recupero PR #94 (10 copy già revisionati 30/11) su main aggiornato; 10/10 fingerprint invariati, otto ancora esposti. Aggiornamento aggregati GSC da export utente, mantenere file grezzo fuori repo. Nessuna chiamata a pagamento, GA4 o tracking.
+
+02/12 — Solo Dottorati cambia la presentazione: riuso span/CSS/clamp già usati in Postdoc; guard source match, fallback nessun sommario. Nessun cambio tassonomia, scadenze, algoritmo, filtri, badge, tracking. Manifest #94 registrato dal deploy; 10 proposte su fonte MUR verificata. GSC non ritentato (payment_required); #67 richiede approvazione separata.
