@@ -230,3 +230,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 01/12 — Recupero PR #94 (10 copy già revisionati 30/11) su main aggiornato; 10/10 fingerprint invariati, otto ancora esposti. Aggiornamento aggregati GSC da export utente, mantenere file grezzo fuori repo. Nessuna chiamata a pagamento, GA4 o tracking.
 
 02/12 — Solo Dottorati cambia la presentazione: riuso span/CSS/clamp già usati in Postdoc; guard source match, fallback nessun sommario. Nessun cambio tassonomia, scadenze, algoritmo, filtri, badge, tracking. Manifest #94 registrato dal deploy; 10 proposte su fonte MUR verificata. GSC non ritentato (payment_required); #67 richiede approvazione separata.
+
+03/12 — Riconvalidato lotto #95 senza aggiungere altre revisioni prima del deploy. Nessuna modifica fonti, workflow o tracking. #67 separata.

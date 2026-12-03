@@ -259,3 +259,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 01/12 — Ripresa #94 sul main 50e6544 prima di nuovi lavori. GSC fornito dall’utente 02–29/11: 112 clic, 2702 impression; ultima settimana 44/1042 vs 23/702. Snapshot 3629, +36 nuovi ID e 4 fingerprint mutati, home ruotata; copertura attesa post recupero 28/92, home 0/6, arretrato 64. Dieci proposte riconvalidate; nessun nuovo lotto fino a verifica deploy. #67 distinta.
 
 02/12 — Bilancio settimanale registrato: #92–94 25 revisioni pubblicate, collegamento guida→incarichi; export 01/12 con 44/1042 vs23/702 (23–29 vs16–22/11), data fino al 29/11, nessuna attribuzione. Main abaf4e7, #94 verificata, sola #67 aperta. Snapshot 3674 +45 ID/6 mutati; lotto 10 candidato, 23→33/101 (home2/6), backlog68. Dottorati 0→5/8 descrizioni fonte-guardate previste, Postdoc invariato. Gate prima del merge.
+
+03/12 — Main a80c112, ripresa #95; 10/10 fonti e fingerprint invariati, 7 ancora esposti, 3 ruotati. Catalogo 3718 +44, 1 mutato. Copertura prevista 26/89, home1/6, arretrato63. Dottorati 5/8 sommari previsti; nessun nuovo lotto fino al gate. GSC non ritentato.

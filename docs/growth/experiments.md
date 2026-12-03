@@ -219,3 +219,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 01/12 — Nessun A/B: crescita osservata su finestre uguali ma nessun controllo causale. Ripetere confronto su dati consolidati, verificare esposizione delle card. Priorità editoriale alle landing con domanda osservata.
 
 02/12 — Nessun A/B. Ipotesi: sommari editoriali validi in Dottorati permettono giudizio di pertinenza senza aprire ogni scheda; misura tecnica 0→5/8, verifica mobile 390px e guard a fonte mutata. Nessuna causalità da Search Console.
+
+03/12 — Nessun A/B; ripetere test su main aggiornato e verificare rendering mobile, link e titoli ufficiali. Nessuna attribuzione SEO.
