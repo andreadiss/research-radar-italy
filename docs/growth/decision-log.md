@@ -232,3 +232,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 02/12 — Solo Dottorati cambia la presentazione: riuso span/CSS/clamp già usati in Postdoc; guard source match, fallback nessun sommario. Nessun cambio tassonomia, scadenze, algoritmo, filtri, badge, tracking. Manifest #94 registrato dal deploy; 10 proposte su fonte MUR verificata. GSC non ritentato (payment_required); #67 richiede approvazione separata.
 
 03/12 — Riconvalidato lotto #95 senza aggiungere altre revisioni prima del deploy. Nessuna modifica fonti, workflow o tracking. #67 separata.
+
+04/12 — Gate mobile indisponibile; non aggirarlo. Scindiamo #95: dieci copy approvati e verificati, helper guard e test, nessun nuovo rendering nella landing; proposta conservata nel precedente head 8e319b3. Non toccare dati o workflow.

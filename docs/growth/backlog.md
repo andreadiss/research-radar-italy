@@ -257,3 +257,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 02/12 — Impact 9, Confidence 9 utilità/3 traffico, Effort 3, Risk 1: Dottorati 49 clic/1439 impression (export 02–29/11), mostrare soltanto descrizioni editoriali valide nei primi otto link; Postdoc già le mostra, invariato. 10 nuovi copy (9 nuovi ID, 1 arretrato); quattro home differite. #67 separata, non approvata; milestone 9/12 a rischio.
 
 03/12 — Impact 9, Confidence 9 utilità/3 traffico, Effort 2, Risk 1: completare gate #95 prima di nuovo lavoro. Prossimi candidati benigni 321327 (bibliografia open data), 321341 (appalti pubblici); non pubblicare classificazioni ambigue.
+
+04/12 — Impact 8, Confidence 9 fedeltà/3 traffico, Effort 2, Risk 1. Sbloccare copy #95 senza modifica landing Dottorati, mantenere la proposta per verifica mobile. Prossimo lotto 321373, 321375, 321395 se fonti sufficienti.

@@ -9,7 +9,7 @@ import { isAvailableGrant, isOpenPosition } from "@/lib/opportunity-status";
 import { absoluteUrl, jsonLd } from "@/lib/seo";
 import { getSeoLandingPage, seoLandingPages, type SeoLandingPage } from "@/lib/seo-landing-pages";
 import { positionTitleContext } from "@/lib/position-title-context.mjs";
-import { positionCardPresentation, reviewedPositionCardSummary } from "@/lib/position-card-copy.mjs";
+import { positionCardPresentation } from "@/lib/position-card-copy.mjs";
 
 type PageProps = { params: { slug: string[] } };
 const openPositions = positions.filter((position) => isOpenPosition(position));
@@ -292,7 +292,7 @@ function landingItems(page: SeoLandingPage) {
         title: positionCardPresentation(position, positionTitleContext(position, openPositions).heading).title,
         summary: page.path === "/posizioni/postdoc" && position.summary.trim() !== position.title.trim()
           ? positionCardPresentation(position).summary
-          : page.path === "/posizioni/dottorati" ? reviewedPositionCardSummary(position) : null,
+          : null,
         meta: [
           position.institution,
           position.discipline,

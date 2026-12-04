@@ -355,3 +355,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 02/12 — PR #94 (2ce02ec; Pages 46645654636) verificata 01/12: 10 dettagli/H1 fonte e otto schede esposte, home e 4 asset 200; main abaf4e7 Pages 46802000593 success, smoke 7/7. Dottorati: 0/8 descrizioni visibili, 3/8 già con copy verificato; riuso del pattern Postdoc solo con guard esatto, nessun cambio layout o routing.
 
 03/12 — Recupero #95 su main a80c112, 10/10 source guard e fingerprint invariati; Dottorati conserva 5/8 sommari editoriali validi. Verifica precedente #94 già positiva; mobile e controlli remoti richiesti prima del merge.
+
+04/12 — PR #95 recuperata su main 114aff8; dieci copy validi. Verifica mobile del nuovo rendering non disponibile; separato il rilascio esclusivamente testuale, nessun markup/layout modificato. Patch landing conservata nell'head storico 8e319b3, da riaprire dopo gate mobile.

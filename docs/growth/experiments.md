@@ -221,3 +221,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 02/12 — Nessun A/B. Ipotesi: sommari editoriali validi in Dottorati permettono giudizio di pertinenza senza aprire ogni scheda; misura tecnica 0→5/8, verifica mobile 390px e guard a fonte mutata. Nessuna causalità da Search Console.
 
 03/12 — Nessun A/B; ripetere test su main aggiornato e verificare rendering mobile, link e titoli ufficiali. Nessuna attribuzione SEO.
+
+04/12 — Nessun A/B. Rilascio copy-only: verifica guard fonte, titoli originali, link e build. Nessuna modifica di presentazione strutturale; distinto gate visuale mobile per la landing.

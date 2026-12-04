@@ -285,14 +285,12 @@ test("priority batch matches its registry and both discovery surfaces reuse guar
   assert.match(landing, /positionCardPresentation\(position\)\.summary/);
 });
 
-test("Dottorati exposes only exact-source reviewed summaries", () => {
+test("Reviewed summaries are available only for exact-source records", () => {
   const record = applyVerifiedPositionEnrichment(positions.find(p => p.id === "mur-doctorates-320570"));
   assert.equal(reviewedPositionCardSummary(record), positionCardPresentation(record).summary);
   assert.ok(reviewedPositionCardSummary(record));
   assert.equal(reviewedPositionCardSummary({ ...record, summary: "Fonte aggiornata" }), null);
   assert.equal(reviewedPositionCardSummary({ ...record, id: "unknown" }), null);
-  const landing = readFileSync(new URL("../app/(seo)/[...slug]/page.tsx", import.meta.url), 'utf8');
-  assert.match(landing, /page\.path === "\/posizioni\/dottorati" \? reviewedPositionCardSummary\(position\) : null/);
 });
 
 test("November 7 copy matches its review registry and uses matching source fields", () => {
