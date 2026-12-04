@@ -1,5 +1,7 @@
 import type { Position } from "./types";
 
+export function reviewedPositionCardSummary(position: Position): string | null;
+
 export function positionCardPresentation(
   position: Position,
   fallbackTitle?: string

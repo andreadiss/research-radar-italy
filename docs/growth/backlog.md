@@ -253,3 +253,9 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 30/11 — Impact 8/10, Confidence 9/10 fedeltà (3 traffico), Effort 2, Risk 1. Nessun nuovo ID, recupero 10 esposte, 1 home; tre home tecniche differite. Prossimo task UX/discoverability: valutare descrizioni nelle landing non-Postdoc (14/32 già disponibili), senza cambiare layout durante copy. #67 resta separata.
 
 01/12 — Priorità recupero #94 (Impact 8, Confidence 9 fedeltà/3 traffico, Effort 2, Risk 1). +36 ID, 4 modifiche fingerprint; home ruotata, 6 da valutare. GSC: Dottorati 49 clic/1439 impression, Postdoc 22/660, RTT 6/310, Contratti 6/70; dare precedenza a comprensione e discoverability di Dottorati/Postdoc. #67 separata.
+
+02/12 — Impact 9, Confidence 9 utilità/3 traffico, Effort 3, Risk 1: Dottorati 49 clic/1439 impression (export 02–29/11), mostrare soltanto descrizioni editoriali valide nei primi otto link; Postdoc già le mostra, invariato. 10 nuovi copy (9 nuovi ID, 1 arretrato); quattro home differite. #67 separata, non approvata; milestone 9/12 a rischio.
+
+03/12 — Impact 9, Confidence 9 utilità/3 traffico, Effort 2, Risk 1: completare gate #95 prima di nuovo lavoro. Prossimi candidati benigni 321327 (bibliografia open data), 321341 (appalti pubblici); non pubblicare classificazioni ambigue.
+
+04/12 — Impact 8, Confidence 9 fedeltà/3 traffico, Effort 2, Risk 1. Sbloccare copy #95 senza modifica landing Dottorati, mantenere la proposta per verifica mobile. Prossimo lotto 321373, 321375, 321395 se fonti sufficienti.

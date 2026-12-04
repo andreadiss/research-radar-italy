@@ -1,0 +1,243 @@
+{
+  "reviewDate": "2026-12-02",
+  "sourceSnapshot": {
+    "commit": "abaf4e7",
+    "lastSuccessfulCheckAt": "2026-12-02T00:00:45.233Z",
+    "limitation": "Snapshot MUR e 10 verifiche live; non nuova attestazione generale di apertura. Quattro home differite."
+  },
+  "reviewedCards": 10,
+  "publishedCards": 0,
+  "cards": [
+    {
+      "id": "mur-research-assignments-321208",
+      "source": {
+        "id": "mur-research-assignments-321208",
+        "title": "Costruzione giuridica dello spazio urbano: colonie, metropoli e politiche abitative tra Otto e Novecento",
+        "summary": "Il progetto di ricerca intende ricostruire, in chiave storico-giuridica, il contributo offerto dal diritto alla definizione dello spazio urbano tra XIX e XX secolo. L’indagine assumerà la prospettiva rappresentata dal rapporto tra metropoli e colonia – che saranno considerate parti di un medesimo processo di produzione di categorie giuridiche, tecniche amministrative e modelli di governo dello spazio – al fine di es...",
+        "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321208",
+        "positionType": "Incarico di ricerca",
+        "institution": "Università del Salento",
+        "ssd": "GIUR-16/A - Storia del diritto medievale e moderno",
+        "location": "LECCE"
+      },
+      "fingerprint": "aee690b20298afb3025a96c0f9f41956751ea5641aca16df03577134f02464a0",
+      "proposal": {
+        "title": "Diritto e trasformazioni dello spazio urbano tra Otto e Novecento",
+        "summary": "Ricerca storico-giuridica sul rapporto tra metropoli e colonie, sull’organizzazione della convivenza cittadina e sulle forme storiche di segregazione residenziale."
+      },
+      "evidence": "MUR live 200: dimensioni esplicite; non promettere casi studio.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "home"
+      ]
+    },
+    {
+      "id": "mur-research-assignments-321264",
+      "source": {
+        "id": "mur-research-assignments-321264",
+        "title": "Robot sociali adattivi per l’assistenza sanitaria personalizzata",
+        "summary": "Il progetto di ricerca riguarderà lo sviluppo di sistemi di robotica sociale assistiva per il supporto personalizzato a persone anziane e fragili in contesti sanitari e domestici. Lo studio si concentrerà sulla capacità dei robot di percepire, riconoscere e interpretare persone e piccoli oggetti di uso quotidiano tramite sistemi di visione RGB e di profondità. Verranno sviluppate pipeline di percezione geometrica ch...",
+        "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321264",
+        "positionType": "Incarico di ricerca",
+        "institution": "Università degli Studi di Roma Tor Vergata - Dipartimento di Ingegneria dell'Impresa",
+        "ssd": "IIET-01/A - Elettrotecnica",
+        "location": "ROMA, RM"
+      },
+      "fingerprint": "003bf8926311cb78508b035cbe8749823cebd6a8599ad92f8528a9726ce198a7",
+      "proposal": {
+        "title": "Robot sociali per l’assistenza a persone anziane e fragili",
+        "summary": "Ricerca sulla robotica assistiva per il supporto personalizzato nelle attività quotidiane, in ambiente domestico e sanitario."
+      },
+      "evidence": "MUR live 200: obiettivo esplicito, nessun dettaglio tecnico.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "home"
+      ]
+    },
+    {
+      "id": "mur-doctorates-321281",
+      "source": {
+        "id": "mur-doctorates-321281",
+        "title": "BANDO DI CONCORSO PER L’AMMISSIONE AL CORSO DI DOTTORATO IN “LA COMPOSIZIONE MUSICALE COME ECOSISTEMA SONORO: PROCESSI CREATIVI TRA SCRITTURA STRUMENTALE, TECNOLOGIE DIGITALI E INTELLIGENZA ARTIFICIALE” (DOT2684YBC)",
+        "summary": "È indetta la procedura selettiva per l’ammissione al corso di dottorato di ricerca AFAM in “La composizione musicale come ecosistema sonoro: processi creativi tra scrittura strumentale, tecnologie digitali e intelligenza artificiale” (DOT2684YBC), XLII Ciclo (2026/2027 – 2028/2029), con sede amministrativa presso il Conservatorio di Musica “Giovanni Pierluigi da Palestrina” di Cagliari. Il corso di dottorato è istit...",
+        "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321281",
+        "positionType": "PhD",
+        "institution": "MUR e Conservatorio di Musica di Cagliari",
+        "ssd": "- Composizione",
+        "location": "Cagliari"
+      },
+      "fingerprint": "59f1cd03f67dd340db8041f9d28ee4911c2cf32a4d1ded210c5208517c1e2014",
+      "proposal": {
+        "title": "Dottorato in Composizione musicale, tecnologie digitali e IA",
+        "summary": "Percorso AFAM del XLII ciclo al Conservatorio di Cagliari: processi creativi nella composizione tra scrittura strumentale e tecnologie digitali."
+      },
+      "evidence": "MUR live 200: titolo, ciclo e sede; nessun numero posti inferito.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/dottorati",
+        "related:mur-doctorates-320570"
+      ]
+    },
+    {
+      "id": "mur-doctorates-321300",
+      "source": {
+        "id": "mur-doctorates-321300",
+        "title": "Bando Dottorato di ricerca",
+        "summary": "Il corso di dottorato di ricerca AFAM in “Intersezioni tra vocalità di tradizione orale, linguaggi improvvisativi jazz e modelli didattici contemporanei: analisi e metodologie di trasmissione” (DOT26SHLAN), è un percorso di alta formazione e ricerca artistica avanzata che esplora le intersezioni formali, estetiche e performative tra le tecniche fonatorie del canto di tradizione orale in Sardegna e i linguaggi improv...",
+        "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321300",
+        "positionType": "PhD",
+        "institution": "MUR e Conservatorio di Musica di Cagliari",
+        "ssd": "- Canto jazz",
+        "location": "Cagliari"
+      },
+      "fingerprint": "11cc6466cd7bfd38937ceaaa598127b7730969a26a61c40eac544f4de18b7a36",
+      "proposal": {
+        "title": "Dottorato in Canto di tradizione orale e improvvisazione jazz",
+        "summary": "Percorso AFAM al Conservatorio di Cagliari: studio della vocalità della tradizione orale sarda e del jazz contemporaneo, per sviluppare metodologie didattiche innovative."
+      },
+      "evidence": "MUR live 200: tema e obiettivo nel testo completo.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ]
+    },
+    {
+      "id": "mur-fixed-term-researchers-154870",
+      "source": {
+        "id": "mur-fixed-term-researchers-154870",
+        "title": "Processi psicodinamici, costruzione del sé e dinamiche relazionali nei contesti della contemporaneità lungo l’arco di vita",
+        "summary": "Il progetto prevede attività di ricerca nell’ambito della psicologia dinamica, finalizzate allo studio dei processi di costruzione e trasformazione della soggettività, delle rappresentazioni del sé e dell’altro e delle dinamiche intrapsichiche e interpersonali lungo l’arco di vita, con attenzione ai cambiamenti dei contesti relazionali, sociali e culturali contemporanei. La ricerca sarà orientata alla comprensione d...",
+        "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154870",
+        "positionType": "RTT",
+        "institution": "Università degli Studi di Perugia",
+        "ssd": "PSIC-04/A - Psicologia dinamica",
+        "location": "Perugia"
+      },
+      "fingerprint": "d8b634e3b90915805e56c4bfcee993cd08765e538c893e7a813d445c722d9313",
+      "proposal": {
+        "title": "RTT in Psicologia dinamica: costruzione del sé e relazioni",
+        "summary": "Studio dello sviluppo, dell’adattamento e del cambiamento psicologico lungo l’arco di vita nei contesti sociali e culturali contemporanei."
+      },
+      "evidence": "MUR live 200: tema esplicito; nessuna diagnosi o beneficio.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/psicologia"
+      ]
+    },
+    {
+      "id": "mur-fixed-term-researchers-154904",
+      "source": {
+        "id": "mur-fixed-term-researchers-154904",
+        "title": "2 Ricercatori a tempo determinato in Tenure Track (RTT)",
+        "summary": "Procedura selettiva di chiamata per n. 2 posti di Ricercatore a tempo determinato in Tenure Track (RTT) indetta ai sensi dell’art. 24, c. 3, della L. 30 dicembre 2010, n. 240 - cod. concorso 2026RTTA012",
+        "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154904",
+        "positionType": "RTT",
+        "institution": "Sapienza Università di Roma",
+        "ssd": "ANGL-01/C - Lingua, traduzione e linguistica inglese\nPSIC-03/A - Psicologia sociale",
+        "location": "Roma"
+      },
+      "fingerprint": "7c67c32746ea76e1e9f821351564e3d5982668898159ff2cbce49cb618202ba6",
+      "proposal": {
+        "title": "Due RTT in Lingua inglese e Psicologia sociale — Sapienza",
+        "summary": "Settori ANGL-01/C (lingua, traduzione e linguistica inglese) e PSIC-03/A (psicologia sociale). Il riepilogo MUR non specifica i singoli progetti; codice 2026RTTA012."
+      },
+      "evidence": "MUR live 200: due posti, codice e SSD; non inferire ripartizione.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ]
+    },
+    {
+      "id": "mur-postdoc-assignments-321128",
+      "source": {
+        "id": "mur-postdoc-assignments-321128",
+        "title": "Analisi di dati ambientali eterogenei per applicazioni di IA e Digital Twin per la conservazione di ecosistemi",
+        "summary": "PEAT-GENIE svilupperà una piattaforma di intelligenza artificiale modulare e interoperabile per rendere accessibili e utilizzabili grandi quantità di dati ambientali provenienti da infrastrutture di ricerca (Copernicus, Destination Earth e fonti nazionali). Il sistema integra Digital Twin dedicati alle torbiere, in grado di simulare e prevedere dinamiche idrologiche, emissioni di gas serra, biodiversità e cambiament...",
+        "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321128",
+        "positionType": "Postdoc",
+        "institution": "Università di Parma",
+        "ssd": "STAT-02/A - Statistica economica",
+        "location": "Parma"
+      },
+      "fingerprint": "1944ce16ffed2b77103084cf4f7e393ae10bdbe30abdb83aa077cc0f3454ac69",
+      "proposal": {
+        "title": "Dati ambientali e gemelli digitali per la conservazione delle torbiere",
+        "summary": "Progetto PEAT-GENIE: analisi di dati ambientali per studiare gli ecosistemi delle torbiere, con l’obiettivo di supportarne la conservazione."
+      },
+      "evidence": "MUR live 200: progetto e obiettivo; senza dettaglio tecnico.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ]
+    },
+    {
+      "id": "mur-postdoc-assignments-321282",
+      "source": {
+        "id": "mur-postdoc-assignments-321282",
+        "title": "“Connessione tra interazioni stellari, proprietà stellari, e chimica superficiale”",
+        "summary": "L’attività di ricerca verrà svolta nell'ambito del progetto ERC Advanced Grant “StarDance: the noncanonical evolution of stars in clusters” (https://stardance.inaf.it). Nello specifico, la ricerca investigherà le connessioni tra stelle binarie, le loro proprietà fondamentali come massa ed età (derivate tramite astrosismologia, grandi survey e cataloghi esistenti), e la loro chimica superficiale, derivata dalle grand...",
+        "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321282",
+        "positionType": "Postdoc",
+        "institution": "INAF – Osservatorio Astrofisico di Arcetri",
+        "ssd": "-",
+        "location": "Firenze"
+      },
+      "fingerprint": "2e380c35b98b0d7ca14e005b7f05b8320bc131ef8d8b14ba1530e05a8985d349",
+      "proposal": {
+        "title": "Stelle binarie ed evoluzione chimica negli ammassi stellari",
+        "summary": "Progetto ERC StarDance: studio del rapporto tra interazioni stellari, massa, età e composizione chimica superficiale delle stelle."
+      },
+      "evidence": "MUR live 200: titolo e riepilogo.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ]
+    },
+    {
+      "id": "mur-research-contracts-321209",
+      "source": {
+        "id": "mur-research-contracts-321209",
+        "title": "Logica e metafisica nella farmacologia teorica tardomedievale",
+        "summary": "Nell’ambito del progetto ERC ReMedY – Reassessing Late Medieval Pharmacology, l’attività di ricerca sarà dedicata allo studio delle tradizioni logiche e metafisiche che hanno contribuito allo sviluppo del sapere farmacologico nella scolastica tardomedievale, con particolare attenzione alla ricezione e alla rielaborazione delle fonti filosofiche. L’indagine approfondirà l’impiego degli strumenti concettuali della log...",
+        "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321209",
+        "positionType": "Contratto di ricerca",
+        "institution": "Università degli Studi di Palermo",
+        "ssd": "PHIL-05/C - Storia della filosofia medievale",
+        "location": "Palermo"
+      },
+      "fingerprint": "24a2896eba3ba942cc3a824d79646d375bb6fb246cd694e2b916a901b69d426f",
+      "proposal": {
+        "title": "Filosofia e storia della farmacologia tardomedievale",
+        "summary": "Progetto ERC ReMedY: analisi delle fonti filosofiche latine per ricostruire il ruolo di logica e metafisica nello sviluppo del sapere farmacologico medievale."
+      },
+      "evidence": "MUR live 200: esclusivamente ricerca storica.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ]
+    },
+    {
+      "id": "mur-research-contracts-321148",
+      "source": {
+        "id": "mur-research-contracts-321148",
+        "title": "SINAM - Studio degli Impatti naturali e antropici in ambiente marino",
+        "summary": "La figura selezionata opererà presso l’Ufficio Progetti IRBIM, supportando l’intero ciclo di vita dei progetti nel settore degli Impatti naturali e antropici in ambiente marino mediante attività di studio, analisi e sviluppo metodologico finalizzate a integrare la programmazione scientifica con gli aspetti tecnico-gestionali e organizzativi della ricerca, coordinamento operativo e pianificazione strategica. Collabor...",
+        "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321148",
+        "positionType": "Contratto di ricerca",
+        "institution": "CNR-IRBIM",
+        "ssd": "ECON-07/A - Economia e gestione delle imprese\nIEGE-01/A - Ingegneria economico-gestionale\nGSPS-02/A - Scienza politica",
+        "location": "Genova"
+      },
+      "fingerprint": "095c4030861499e35711d66ff120c82aa928df0a3a273df2fa264b47b9871eff",
+      "proposal": {
+        "title": "SINAM: coordinamento di progetti di ricerca sull’ambiente marino",
+        "summary": "Supporto all’Ufficio Progetti IRBIM nella pianificazione, nel monitoraggio e nella rendicontazione tecnico-scientifica e finanziaria, in raccordo con i partner."
+      },
+      "evidence": "MUR live 200: profilo gestionale nel testo completo.",
+      "outcome": "revisionata-pending-deploy",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ]
+    }
+  ]
+}
