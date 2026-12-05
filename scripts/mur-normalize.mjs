@@ -215,10 +215,33 @@ function inferRegion(...values) {
 }
 
 function formatAmount(amount, currency) {
-  if (!amount) return "Da bando ufficiale";
-  const number = Number(String(amount).replace(/[^\d.,]/g, "").replace(",", "."));
-  const label = Number.isFinite(number) ? new Intl.NumberFormat("it-IT").format(number) : amount;
-  return currency ? `${label} ${currency}` : label;
+  if (amount == null || String(amount).trim() === "") return "Da bando ufficiale";
+  const text = String(amount).trim();
+  const token = text.replace(/^(?:€|EUR|euro)\s*/i, "").replace(/\s*(?:€|EUR|euro)$/i, "");
+  const number = typeof amount === "number" ? amount : parseAmountToken(token);
+  const label = Number.isFinite(number)
+    ? new Intl.NumberFormat("it-IT").format(number)
+    : text;
+  if (!currency || (!Number.isFinite(number) && /(?:€|\bEUR\b|\beuro\b)/i.test(label))) return label;
+  return `${label} ${currency}`;
+}
+
+function parseAmountToken(token) {
+  // MUR uses dots for thousands and commas for cents. Accept unambiguous
+  // international and space-grouped input as well; do not strip arbitrary text.
+  if (/^[+-]?\d{1,3}(?:\.\d{3})+(?:,\d{1,2})?$/.test(token)) {
+    return Number(token.replace(/\./g, "").replace(",", "."));
+  }
+  if (/^[+-]?\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?$/.test(token)) {
+    return Number(token.replace(/,/g, ""));
+  }
+  if (/^[+-]?\d{1,3}(?:[ \u00a0\u202f]\d{3})+(?:[.,]\d{1,2})?$/.test(token)) {
+    return Number(token.replace(/[ \u00a0\u202f]/g, "").replace(",", "."));
+  }
+  if (/^[+-]?\d+(?:[.,]\d{1,2})?$/.test(token)) {
+    return Number(token.replace(",", "."));
+  }
+  return NaN;
 }
 
 function inferProfessorRank(record) {
