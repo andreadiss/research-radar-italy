@@ -263,3 +263,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 03/12 — Main a80c112, ripresa #95; 10/10 fonti e fingerprint invariati, 7 ancora esposti, 3 ruotati. Catalogo 3718 +44, 1 mutato. Copertura prevista 26/89, home1/6, arretrato63. Dottorati 5/8 sommari previsti; nessun nuovo lotto fino al gate. GSC non ritentato.
 
 04/12 — Main 114aff8, ripresa #95 copy-only; fonti e fingerprint 10/10 invariati. +52 ID, 1 mutato; copertura prevista 21/89, home0/6, residuo68. Rendering Dottorati differito per test mobile non disponibile; patch conservata, nessun altro lotto prima del deploy. GSC non ritentato.
+
+05/12 — Main 344a931; #95 verificata (Pages 47299530961), 10 dettagli/H1 e 5 occorrenze del build, core e asset 200. Catalogo 3770: 0 nuovi/0 mutati, 4 invalidazioni; 10 proposte su fonte MUR live, copertura attesa 20→30/88, home0→2/6, arretrato58. #67 unica PR aperta e separata; nessun nuovo GSC.
