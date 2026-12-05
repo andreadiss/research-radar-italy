@@ -259,3 +259,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 03/12 — Impact 9, Confidence 9 utilità/3 traffico, Effort 2, Risk 1: completare gate #95 prima di nuovo lavoro. Prossimi candidati benigni 321327 (bibliografia open data), 321341 (appalti pubblici); non pubblicare classificazioni ambigue.
 
 04/12 — Impact 8, Confidence 9 fedeltà/3 traffico, Effort 2, Risk 1. Sbloccare copy #95 senza modifica landing Dottorati, mantenere la proposta per verifica mobile. Prossimo lotto 321373, 321375, 321395 se fonti sufficienti.
+
+05/12 — Impact 8, Confidence 9 fedeltà/3 traffico, Effort 2, Risk 1. Dieci revisioni esposte: 2 home, 4 Psicologia, 2 ulteriori Contratti e 2 Postdoc; quattro home tecniche differite. #67 resta separata e non approvata; rendering Dottorati ancora subordinato a QA mobile.
