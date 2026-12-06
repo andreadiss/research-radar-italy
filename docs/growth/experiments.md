@@ -223,3 +223,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 03/12 — Nessun A/B; ripetere test su main aggiornato e verificare rendering mobile, link e titoli ufficiali. Nessuna attribuzione SEO.
 
 04/12 — Nessun A/B. Rilascio copy-only: verifica guard fonte, titoli originali, link e build. Nessuna modifica di presentazione strutturale; distinto gate visuale mobile per la landing.
+
+05/12 — Nessun A/B. Ipotesi editoriale: chiarire tema, tipo e contesto di 10 opportunità esposte con copy deterministico; misure solo su copertura, integrità fonte e fallback, non su CTR o causalità.
