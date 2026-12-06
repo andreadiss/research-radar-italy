@@ -98166,7 +98166,8 @@
     "reviewReasons": [
       "multiple_scientific_sectors"
     ],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-06T14:26:56.351Z"
   },
   {
     "id": "mur-research-contracts-319770",
@@ -98197,7 +98198,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-06T14:26:56.351Z"
   },
   {
     "id": "mur-research-assignments-319603",
@@ -98228,7 +98230,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-06T14:26:56.351Z"
   },
   {
     "id": "mur-postdoc-assignments-319590",
@@ -98259,7 +98262,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-06T14:26:56.351Z"
   },
   {
     "id": "mur-postdoc-assignments-319592",
@@ -98290,7 +98294,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-06T14:26:56.351Z"
   },
   {
     "id": "mur-postdoc-assignments-319597",
@@ -98321,7 +98326,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-06T14:26:56.351Z"
   },
   {
     "id": "mur-postdoc-assignments-319797",
@@ -98352,7 +98358,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-06T14:26:56.351Z"
   },
   {
     "id": "mur-postdoc-assignments-320454",
@@ -98383,7 +98390,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-18T14:00:38.003Z"
+    "updatedAt": "2026-11-18T14:00:38.003Z",
+    "archivedAt": "2026-12-06T14:26:56.351Z"
   },
   {
     "id": "mur-research-assignments-320649",
@@ -98414,7 +98422,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-20T14:02:15.539Z"
+    "updatedAt": "2026-11-20T14:02:15.539Z",
+    "archivedAt": "2026-12-06T14:26:56.351Z"
   },
   {
     "id": "mur-postdoc-assignments-320658",
@@ -98445,7 +98454,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-20T14:02:15.539Z"
+    "updatedAt": "2026-11-20T14:02:15.539Z",
+    "archivedAt": "2026-12-06T14:26:56.351Z"
   },
   {
     "id": "mur-research-assignments-320662",
@@ -98476,7 +98486,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-06T14:26:56.351Z"
   },
   {
     "id": "mur-research-contracts-320940",
@@ -98507,7 +98518,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-26T15:19:22.292Z"
+    "updatedAt": "2026-11-26T15:19:22.292Z",
+    "archivedAt": "2026-12-06T14:26:56.351Z"
   },
   {
     "id": "mur-postdoc-assignments-321073",
@@ -98538,7 +98550,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-12-05T10:48:48.861Z"
+    "updatedAt": "2026-12-05T10:48:48.861Z",
+    "archivedAt": "2026-12-06T14:26:56.351Z"
   },
   {
     "id": "mur-research-assignments-319825",
