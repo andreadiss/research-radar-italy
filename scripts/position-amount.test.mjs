@@ -1,0 +1,28 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import test from "node:test";
+import ts from "typescript";
+
+const source = readFileSync(new URL("../lib/position-amount.ts", import.meta.url), "utf8");
+const { outputText } = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext } });
+const { positionAmountLabel } = await import(`data:text/javascript;base64,${Buffer.from(outputText).toString("base64")}`);
+const positions = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
+const find = (id) => positions.find((row) => row.id === id);
+
+test("verified annual amount preserves the official figure and only adds its unit", () => {
+  const record = find("mur-postdoc-assignments-321525");
+  assert.equal(positionAmountLabel(record), "48.548 € annui");
+  assert.equal(positionAmountLabel({ ...record, salaryOrAmount: "48.549 Euro" }), null);
+  assert.equal(positionAmountLabel({ ...record, sourceUrl: "https://example.org" }), null);
+});
+
+test("a new record without complete evidence omits the amount, even if the cache later provides one", () => {
+  const record = find("mur-research-contracts-321531");
+  assert.equal(positionAmountLabel(record), null);
+  assert.equal(positionAmountLabel({ ...record, salaryOrAmount: "10.000 Euro" }), null);
+});
+
+test("records outside the reviewed batch keep their existing presentation", () => {
+  const historical = find("mur-research-assignments-321500");
+  assert.equal(positionAmountLabel(historical), historical.salaryOrAmount);
+});

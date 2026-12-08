@@ -8,6 +8,7 @@ import { getPositionById, positions } from "@/lib/positions";
 import { absoluteUrl, jsonLd, truncateText } from "@/lib/seo";
 import { meaningfulRequirements } from "@/lib/requirements.mjs";
 import { positionMetadataTitle } from "@/lib/position-metadata-title.mjs";
+import { positionAmountLabel } from "@/lib/position-amount";
 import { positionTitleContext } from "@/lib/position-title-context.mjs";
 import { positionCardPresentation } from "@/lib/position-card-copy.mjs";
 import { positionTopicPresentation } from "@/lib/position-topic.mjs";
@@ -72,6 +73,7 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
     page.kind === "positions" && page.filter.type === position.positionType
   );
   const requirements = meaningfulRequirements(position.requirements);
+  const amountLabel = positionAmountLabel(position);
   const related = relatedPositions(position, positions, italyToday());
   const modifiedTime = validModifiedTime(position.publishedAt, position.updatedAt);
   const titleContext = positionTitleContext(position, openPositions);
@@ -140,7 +142,7 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
             <DetailItem label="Settore scientifico-disciplinare (SSD)" value={position.ssd} />
             {position.gsd ? <DetailItem label="Gruppo scientifico-disciplinare (GSD)" value={position.gsd} /> : null}
             <DetailItem label="Durata" value={position.duration} />
-            <DetailItem label="Importo" value={position.salaryOrAmount} />
+            {amountLabel !== null ? <DetailItem label="Importo" value={amountLabel} /> : null}
             <DetailItem label="Lingua" value={position.language} />
           </div>
 

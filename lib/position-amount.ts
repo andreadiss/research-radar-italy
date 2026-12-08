@@ -1,0 +1,31 @@
+type AmountEvidence = { raw: string; label: string; source: string };
+
+// First observed in the 7 December 2026 MUR sync, compared by ID.
+// Official pages checked on 8 December: "Importo annuale" and "Valuta".
+// Null means the official record did not show a complete amount.
+const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined>> = {
+  "mur-postdoc-assignments-321529": { raw: "38.531 Euro", label: "38.531 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321529" },
+  "mur-research-contracts-321520": { raw: "48.548 Euro", label: "48.548 € annui", source: "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321520" },
+  "mur-postdoc-assignments-321521": { raw: "40.824 Euro", label: "40.824 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321521" },
+  "mur-postdoc-assignments-321522": { raw: "40.824 Euro", label: "40.824 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321522" },
+  "mur-postdoc-assignments-321523": { raw: "48.548 Euro", label: "48.548 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321523" },
+  "mur-postdoc-assignments-321524": { raw: "48.548 Euro", label: "48.548 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321524" },
+  "mur-postdoc-assignments-321525": { raw: "48.548 Euro", label: "48.548 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321525" },
+  "mur-postdoc-assignments-321526": { raw: "40.824 Euro", label: "40.824 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321526" },
+  "mur-postdoc-assignments-321527": { raw: "48.548 Euro", label: "48.548 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321527" },
+  "mur-postdoc-assignments-321528": { raw: "56.271 Euro", label: "56.271 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321528" },
+  "mur-research-contracts-321533": null,
+  "mur-research-contracts-321531": null,
+  "mur-research-assignments-321530": null,
+  "mur-research-assignments-321532": null,
+  "mur-postdoc-assignments-320923": null,
+  "mur-postdoc-assignments-320925": null,
+  "mur-postdoc-assignments-321347": null,
+};
+
+export function positionAmountLabel(position: { id: string; salaryOrAmount: string; sourceUrl: string }): string | null {
+  if (!Object.hasOwn(verifiedAmounts, position.id)) return position.salaryOrAmount;
+  const evidence = verifiedAmounts[position.id];
+  if (!evidence || evidence.raw !== position.salaryOrAmount || evidence.source !== position.sourceUrl) return null;
+  return evidence.label;
+}

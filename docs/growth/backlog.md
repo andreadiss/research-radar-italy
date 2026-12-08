@@ -261,3 +261,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 04/12 — Impact 8, Confidence 9 fedeltà/3 traffico, Effort 2, Risk 1. Sbloccare copy #95 senza modifica landing Dottorati, mantenere la proposta per verifica mobile. Prossimo lotto 321373, 321375, 321395 se fonti sufficienti.
 
 05/12 — Impact 8, Confidence 9 fedeltà/3 traffico, Effort 2, Risk 1. Dieci revisioni esposte: 2 home, 4 Psicologia, 2 ulteriori Contratti e 2 Postdoc; quattro home tecniche differite. #67 resta separata e non approvata; rendering Dottorati ancora subordinato a QA mobile.
+
+08/12 — Impact 8, Confidence 9 (fedeltà), Effort 2, Risk 2: esplicitare la periodicità annua verificata nelle nuove schede; omettere il campo quando incompleto. Cinque proposte copy distinte non applicate; lotto del 07/12 ancora locale. La guida #67 resta separata.

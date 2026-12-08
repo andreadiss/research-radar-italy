@@ -236,3 +236,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 04/12 — Gate mobile indisponibile; non aggirarlo. Scindiamo #95: dieci copy approvati e verificati, helper guard e test, nessun nuovo rendering nella landing; proposta conservata nel precedente head 8e319b3. Non toccare dati o workflow.
 
 05/12 — Lotto copy LOW RISK su snapshot invariato: solo presentazione testuale con guard esatto; titoli ufficiali, dati, filtri, badge, tassonomia e workflow invariati. Le home molecolari/cyber/sottosuolo restano differite. Manifesto #95 allineato al deploy verificato; nessun retry GSC a pagamento.
+
+08/12 — Importo solo con cifra, valuta e periodicità esplicite nel record MUR. Validazione per ID e corrispondenza di valore e URL; nessuna conversione o deduzione lordo/netto. Fonte ufficiale, archivio e integrazione invariati. Nessun retry GSC.
