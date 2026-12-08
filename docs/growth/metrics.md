@@ -261,3 +261,5 @@ Snapshot 27/11: 3.533 ID, +51 rispetto al 26 (totale +173 dal 24), 20 fingerprin
 04/12 — Catalogo 3770 (+52), un fingerprint mutato (319850), 4 invalidazioni; cache 04/12 06:05 UTC. Esposizione 18→21/89 dopo recupero, home0/6, arretrato71→68; 3/10 esposti, 7 ruotati. Dottorati 0/8 sommari pubblici, 6 validi restano potenziali dopo gate mobile. Nessun nuovo GSC.
 
 05/12 — Catalogo 3770, +0 ID e 0 fingerprint mutati rispetto al 04/12; 4 invalidazioni storiche. Campione deduplicato home6, prime8 di cinque landing e correlate: 20→30/88 attese, home0→2/6, arretrato68→58. Cache 04/12 06:05 UTC. Nessun nuovo GSC/GA4 e nessuna attribuzione.
+
+08/12 — 3826 ID: +17, di cui 10 esposti, e un fingerprint mutato (321374, scadenza) rispetto al controllo locale 07/12. Cache MUR 07/12 17:09 UTC. Copertura copy 27/91 sulle superfici deduplicate home, prime otto di cinque landing e correlate; home 0/6, arretrato esposto 64. 10/17 importi con evidenza completa. Nessun nuovo GSC/GA4.

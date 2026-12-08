@@ -1,0 +1,292 @@
+{
+  "asOf": "2026-12-08",
+  "sourceCommit": "e86b737",
+  "previousObservation": "2026-12-07",
+  "newIds": [
+    {
+      "id": "mur-postdoc-assignments-321529",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "c8b2ef4ae0c5f0bd7920f4c1a9129ff8b4e6a2caa0c9d053cb5af0969b3f62c2",
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "priority": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321529",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-assignments-321532",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "e6b60c75bf4ce4a1625e11ee29ed34cbab62b766de4d6be8aa468a30efb4beb6",
+      "surfaces": [
+        "home"
+      ],
+      "priority": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321532",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-contracts-321531",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "54f9890531d86f4480776214a233faf646b1e17031d45052b72594078da641b6",
+      "surfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "priority": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321531",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321521",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "b02ae10d8cc00988af06206bd1b342f50ed1493ac49309873164c4dd9b9e07f6",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321521",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321522",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "f2fbb364ac9ebcac330092c41822d2879a3a6614ca10388a7ee9240eddd4d6de",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321522",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321523",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "f044f787d4c324ef00c20c3e9483854e23c5f38172eb035fb7e7959e98c91e8c",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321523",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321524",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "79e52475557d32ac1c703395be69317586f66718f47c413a953395c8bcb6c89f",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321524",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321525",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "6378bc8df3f584d9e3306054e2c84a00cf0db2ec447d86ab85a75a67f5d33cde",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321525",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321526",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "4fb9f7be5d64b9368bda77665f3a6c8c31f87daca30962d4ca8d5cadad219a18",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321526",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-contracts-321520",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "991bec82e363fdd8f9ced585212ef39232d5e12064e88d20c323a9aca29b2aa0",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca",
+        "related:mur-research-contracts-321444",
+        "related:mur-research-contracts-321445"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321520",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-320923",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "c698426b3cdf9f71bca0f8addbe9996bba362d41db16e99b3b9a00bdf8243b6d",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320923",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-320925",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "3f5e401c84ca9de4b3c02bfa8b00dabdfcaa3607ad0b7ee4d1bd285bc17e567b",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320925",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321347",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "1673c4976ec8b42010dd520f4f14251636979c147477d6a2f970c721c98a3d29",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321347",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321527",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "e2b31d3e919fdfbcfb9a13214cfaf0408a9c50d83f1ba57dae985bc7370fecbc",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321527",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321528",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "f4ec46f0ffd9c7501edafd6196b087dd34462bb61eb7782e2f5fab0712596f6d",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321528",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-assignments-321530",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "611e046ad5c6f7b2269184048d865da6c361126150e252894c9150925cc0bce1",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321530",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-contracts-321533",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "fca2ebab88915a8f1e22de617600d0688dd3813103d036a74e51933b66074b06",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321533",
+      "status": "da_revisionare"
+    }
+  ],
+  "changed": [
+    {
+      "id": "mur-doctorates-321374",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "b5aff6642d44cb15d89e2c78e817a743bad5ac81502fe27a263a928a73b5065c",
+      "surfaces": [
+        "home",
+        "/posizioni/dottorati"
+      ],
+      "priority": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321374",
+      "previousFingerprint": "cde892bba0caf84f54553e3b7c7606a153d050663771bcedcf485e6d17144fe0"
+    }
+  ],
+  "cards": [
+    {
+      "id": "mur-research-contracts-321531",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "54f9890531d86f4480776214a233faf646b1e17031d45052b72594078da641b6",
+      "surfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "priority": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321531",
+      "originalTitle": "Modelli e strategie di consulenza pedagogica e clinica della formazione per le epistemologie professionali degli insegnanti.",
+      "originalSummaryRef": "lib/generated/mur-positions.json#mur-research-contracts-321531",
+      "status": "revisionata-non-pubblicata",
+      "proposal": {
+        "title": "Consulenza pedagogica per la formazione iniziale degli insegnanti",
+        "summary": "Studio del ruolo docente attraverso colloqui, interviste e laboratori riflessivi, per elaborare un modello di consulenza professionale."
+      },
+      "evidence": "Scheda MUR ufficiale leggibile l’8 dicembre; nessun importo inserito nel testo editoriale."
+    },
+    {
+      "id": "mur-research-assignments-321532",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "e6b60c75bf4ce4a1625e11ee29ed34cbab62b766de4d6be8aa468a30efb4beb6",
+      "surfaces": [
+        "home"
+      ],
+      "priority": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321532",
+      "originalTitle": "Scrolling literacies. Adolescenti piattaforme audiovisive e intelligenza artificiale: mappatura della letteratura, analisi dei consumi informali e costruzione di strumenti di ricerca per la media education.",
+      "originalSummaryRef": "lib/generated/mur-positions.json#mur-research-assignments-321532",
+      "status": "revisionata-non-pubblicata",
+      "proposal": {
+        "title": "Adolescenti, piattaforme audiovisive e IA nella media education",
+        "summary": "Progetto LUM.IA: mappatura della letteratura, studio degli usi informali e sviluppo di strumenti di ricerca per l’educazione ai media."
+      },
+      "evidence": "Scheda MUR ufficiale leggibile l’8 dicembre; nessun importo inserito nel testo editoriale."
+    },
+    {
+      "id": "mur-postdoc-assignments-321525",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "6378bc8df3f584d9e3306054e2c84a00cf0db2ec447d86ab85a75a67f5d33cde",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321525",
+      "originalTitle": "Incarico post- doc di durata annuale",
+      "originalSummaryRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-321525",
+      "status": "revisionata-non-pubblicata",
+      "proposal": {
+        "title": "PatriFem: diritti patrimoniali delle donne nella Sicilia bassomedievale",
+        "summary": "Ricerca all’Archivio di Stato di Palermo sulle fonti del tardo Trecento e del Quattrocento; ente del bando: Università di Genova."
+      },
+      "evidence": "Scheda MUR ufficiale leggibile l’8 dicembre; nessun importo inserito nel testo editoriale."
+    },
+    {
+      "id": "mur-fixed-term-researchers-154707",
+      "firstSeen": "2026-11-26T10:00:00+01:00",
+      "fingerprint": "5126e3cda27150afd51d59f9db5f00bc386243b8957f6b09aa33e2ac01a51b27",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-154690",
+        "related:mur-fixed-term-researchers-154704"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154707",
+      "originalTitle": "13/ECON-01 ECONOMIA POLITICA",
+      "originalSummaryRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-154707",
+      "status": "revisionata-non-pubblicata",
+      "proposal": {
+        "title": "RTT in Economia politica: capitale umano e formazione delle competenze",
+        "summary": "Ricerca sulle decisioni individuali, familiari e istituzionali legate a produttività, mobilità e distribuzione del reddito."
+      },
+      "evidence": "Scheda MUR ufficiale leggibile l’8 dicembre; nessun importo inserito nel testo editoriale."
+    },
+    {
+      "id": "mur-postdoc-assignments-319837",
+      "firstSeen": "2026-11-13T08:03:41Z",
+      "fingerprint": "3b8f58c8cae12a7c7c5f14e57188e464a27b1bf9bc511921875e5210652faf5a",
+      "surfaces": [
+        "related:mur-postdoc-assignments-321525"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/319837",
+      "originalTitle": "Analisi delle industrie litiche del Paleolitico medio della Grotta della Ciota Ciara, supporto alla direzione delle tesi in tecnologia litica degli studenti del master IMQP, gestione delle collezioni, CUP F71I24000220006",
+      "originalSummaryRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-319837",
+      "status": "revisionata-non-pubblicata",
+      "proposal": {
+        "title": "Paleolitico medio: reperti litici della Grotta della Ciota Ciara",
+        "summary": "Analisi dei reperti, gestione delle collezioni e supporto alle tesi in tecnologia litica del master IMQP."
+      },
+      "evidence": "Scheda MUR ufficiale leggibile l’8 dicembre; nessun importo inserito nel testo editoriale."
+    }
+  ]
+}

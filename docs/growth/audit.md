@@ -359,3 +359,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 04/12 — PR #95 recuperata su main 114aff8; dieci copy validi. Verifica mobile del nuovo rendering non disponibile; separato il rilascio esclusivamente testuale, nessun markup/layout modificato. Patch landing conservata nell'head storico 8e319b3, da riaprire dopo gate mobile.
 
 05/12 — #95 verificata su main 344a931: Pages 47299530961 success, 10 dettagli 200/H1 fonte e 5 occorrenze editoriali sulle superfici del build; home, 4 asset e core smoke 200. Nuovo lotto di 10 copy fonte-guardati su superfici esposte, senza layout, dati o tassonomia.
+
+08/12 — #96 verificata sul sito: 10 dettagli/H1, 8 titoli ancora esposti, core e 4 asset 200. Nei 17 ID nuovi, 10 importi MUR avevano cifra e valuta ma la pagina non indicava l’unità annua; 7 senza evidenza completa. Correzione limitata a questi ID.

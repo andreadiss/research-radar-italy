@@ -225,3 +225,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 04/12 — Nessun A/B. Rilascio copy-only: verifica guard fonte, titoli originali, link e build. Nessuna modifica di presentazione strutturale; distinto gate visuale mobile per la landing.
 
 05/12 — Nessun A/B. Ipotesi editoriale: chiarire tema, tipo e contesto di 10 opportunità esposte con copy deterministico; misure solo su copertura, integrità fonte e fallback, non su CTR o causalità.
+
+08/12 — Nessun A/B. Ipotesi: esplicitare “annui” evita di scambiare l’importo annuale per il totale del contratto. Check deterministici: valore verificato, assenza quando incompleto o fonte divergente, comportamento storico invariato.
