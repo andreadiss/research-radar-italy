@@ -303,3 +303,29 @@ test("bare postdoc summaries retain verified topic context after sync", () => {
     position.summary.includes(position.title) && position.summary.includes(position.ssd)
   ));
 });
+
+test("uses the verified INFN work site, not the funder's city, for two specific calls", () => {
+  const cases = [
+    ["mur-postdoc-assignments-321529", "incarichipostdoc.php", "Catania", "Sicilia", "29403"],
+    ["mur-research-assignments-321408", "incarichidiricerca.php", "Bari", "Puglia", "29381"]
+  ];
+  for (const [id, endpoint, city, region, pdf] of cases) {
+    const sourceUrl = `https://bandi.mur.gov.it/${endpoint}/public/fellowship/id_fellow/${id.split("-").pop()}`;
+    const current = { id, sourceUrl, location: "Frascati", region, title: "Titolo ufficiale" };
+    const position = applyVerifiedPositionEnrichment(current);
+    assert.equal(position.location, city);
+    assert.equal(position.region, region);
+    assert.equal(position.sourceUrl, sourceUrl);
+    assert.equal(position.title, current.title);
+    assert.equal(position.verificationUrl, `https://jobs.dsi.infn.it/borseassegni/pdf/getfile.php?filename=${pdf}.pdf`);
+    for (const alternate of [
+      { ...current, archivedAt: "2027-01-01" },
+      { ...current, sourceUrl: "https://example.org/" },
+      { ...current, region: "Lazio" },
+      { ...current, id: "mur-postdoc-assignments-other" },
+      { ...current, location: city }
+    ]) {
+      assert.equal(applyVerifiedPositionEnrichment(alternate), alternate);
+    }
+  }
+});

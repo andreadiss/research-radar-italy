@@ -26,3 +26,7 @@ test("records outside the reviewed batch keep their existing presentation", () =
   const historical = find("mur-research-assignments-321500");
   assert.equal(positionAmountLabel(historical), historical.salaryOrAmount);
 });
+
+test("omits a new amount when the two official records disagree", () => {
+  assert.equal(positionAmountLabel(find("mur-postdoc-assignments-321529")), null);
+});
