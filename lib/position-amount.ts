@@ -4,7 +4,8 @@ type AmountEvidence = { raw: string; label: string; source: string };
 // Official pages checked on 8 December: "Importo annuale" and "Valuta".
 // Null means the official record did not show a complete amount.
 const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined>> = {
-  "mur-postdoc-assignments-321529": { raw: "38.531 Euro", label: "38.531 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321529" },
+  // Official MUR and INFN figures differ in precision: withhold the amount.
+  "mur-postdoc-assignments-321529": null,
   "mur-research-contracts-321520": { raw: "48.548 Euro", label: "48.548 € annui", source: "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321520" },
   "mur-postdoc-assignments-321521": { raw: "40.824 Euro", label: "40.824 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321521" },
   "mur-postdoc-assignments-321522": { raw: "40.824 Euro", label: "40.824 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321522" },
