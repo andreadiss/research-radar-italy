@@ -98952,7 +98952,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-03T12:49:08.378Z"
+    "updatedAt": "2026-11-03T12:49:08.378Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-contracts-319784",
@@ -98983,7 +98984,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-contracts-319815",
@@ -99017,7 +99019,8 @@
     "possibleDuplicateSourceIds": [
       "mur-postdoc-assignments-319819"
     ],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-contracts-319855",
@@ -99048,7 +99051,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-12-05T10:48:48.861Z"
+    "updatedAt": "2026-12-05T10:48:48.861Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-319759",
@@ -99079,7 +99083,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-319824",
@@ -99110,7 +99115,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-319849",
@@ -99141,7 +99147,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-319860",
@@ -99172,7 +99179,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-postdoc-assignments-319757",
@@ -99203,7 +99211,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-postdoc-assignments-319819",
@@ -99237,7 +99246,8 @@
       "possible_duplicate"
     ],
     "possibleDuplicateOf": "mur-research-contracts-319815",
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-postdoc-assignments-319861",
@@ -99268,7 +99278,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-07T09:14:54.805Z"
+    "updatedAt": "2026-11-07T09:14:54.805Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-fixed-term-researchers-153863",
@@ -99299,7 +99310,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-09T13:55:57.841Z"
+    "updatedAt": "2026-11-09T13:55:57.841Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-fixed-term-researchers-153864",
@@ -99330,7 +99342,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-09T13:55:57.841Z"
+    "updatedAt": "2026-11-09T13:55:57.841Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-fixed-term-researchers-153865",
@@ -99361,7 +99374,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-09T13:55:57.841Z"
+    "updatedAt": "2026-11-09T13:55:57.841Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-fixed-term-researchers-153866",
@@ -99392,7 +99406,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-09T13:55:57.841Z"
+    "updatedAt": "2026-11-09T13:55:57.841Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-fixed-term-researchers-153867",
@@ -99423,7 +99438,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-09T13:55:57.841Z"
+    "updatedAt": "2026-11-09T13:55:57.841Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-fixed-term-researchers-153868",
@@ -99454,7 +99470,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-09T13:55:57.841Z"
+    "updatedAt": "2026-11-09T13:55:57.841Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-fixed-term-researchers-153869",
@@ -99485,7 +99502,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-09T13:55:57.841Z"
+    "updatedAt": "2026-11-09T13:55:57.841Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-professor-calls-153843",
@@ -99516,7 +99534,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-09T13:55:57.841Z"
+    "updatedAt": "2026-11-09T13:55:57.841Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-postdoc-assignments-320056",
@@ -99547,7 +99566,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-10T13:29:44.573Z"
+    "updatedAt": "2026-11-10T13:29:44.573Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-320054",
@@ -99578,7 +99598,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-320260",
@@ -99609,7 +99630,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-13T13:08:25.849Z"
+    "updatedAt": "2026-11-13T13:08:25.849Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-postdoc-assignments-320400",
@@ -99640,7 +99662,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-17T14:26:39.467Z"
+    "updatedAt": "2026-11-17T14:26:39.467Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-320704",
@@ -99671,7 +99694,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-23T16:00:32.740Z"
+    "updatedAt": "2026-11-23T16:00:32.740Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-320862",
@@ -99702,7 +99726,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-27T15:07:25.897Z"
+    "updatedAt": "2026-11-27T15:07:25.897Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-321020",
@@ -99733,7 +99758,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-26T15:19:22.292Z"
+    "updatedAt": "2026-11-26T15:19:22.292Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-contracts-320864",
@@ -99766,7 +99792,8 @@
     "reviewReasons": [
       "multiple_scientific_sectors"
     ],
-    "updatedAt": "2026-11-27T15:07:25.897Z"
+    "updatedAt": "2026-11-27T15:07:25.897Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-contracts-320880",
@@ -99799,7 +99826,8 @@
     "reviewReasons": [
       "multiple_scientific_sectors"
     ],
-    "updatedAt": "2026-11-27T15:07:25.897Z"
+    "updatedAt": "2026-11-27T15:07:25.897Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-contracts-321040",
@@ -99832,7 +99860,8 @@
     "reviewReasons": [
       "generic_title"
     ],
-    "updatedAt": "2026-12-05T10:48:48.861Z"
+    "updatedAt": "2026-12-05T10:48:48.861Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-contracts-321041",
@@ -99863,7 +99892,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-12-05T10:48:48.861Z"
+    "updatedAt": "2026-12-05T10:48:48.861Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-contracts-321079",
@@ -99894,7 +99924,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-28T14:13:43.138Z"
+    "updatedAt": "2026-11-28T14:13:43.138Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-321080",
@@ -99927,7 +99958,8 @@
     "reviewReasons": [
       "multiple_scientific_sectors"
     ],
-    "updatedAt": "2026-11-28T14:13:43.138Z"
+    "updatedAt": "2026-11-28T14:13:43.138Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-321125",
@@ -99958,7 +99990,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-30T16:57:15.818Z"
+    "updatedAt": "2026-11-30T16:57:15.818Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-contracts-321329",
@@ -99989,7 +100022,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-12-05T10:48:48.861Z"
+    "updatedAt": "2026-12-05T10:48:48.861Z",
+    "archivedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-320484",
@@ -111789,7 +111823,7 @@
     "title": "Messa in opera e gestione sistemi di calcolo low power a supporto dei Digital Twinenabled Smart Ecosystems",
     "institution": "INFN - Istituto Nazionale di Fisica Nucleare",
     "department": "Da bando ufficiale",
-    "location": "Frascati",
+    "location": "Catania",
     "region": "Sicilia",
     "positionType": "Postdoc",
     "professorRank": "",
@@ -111815,7 +111849,8 @@
     "reviewReasons": [
       "multiple_scientific_sectors"
     ],
-    "updatedAt": "2026-12-07T17:02:05.410Z"
+    "verificationUrl": "https://jobs.dsi.infn.it/borseassegni/pdf/getfile.php?filename=29403.pdf",
+    "updatedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-319448",
@@ -116329,6 +116364,37 @@
     "updatedAt": "2026-12-05T10:48:48.861Z"
   },
   {
+    "id": "mur-research-assignments-321540",
+    "title": "Narrazioni del complotto e immaginario della storia: rappresentazioni degli anni Settanta nel romanzo italiano contemporaneo",
+    "institution": "Università degli Studi dell'Aquila",
+    "department": "Da bando ufficiale",
+    "location": "L'Aquila",
+    "region": "Lazio",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Filosofia, storia, lingue e pedagogia",
+    "ssd": "LICO-01/A - Letteratura italiana contemporanea",
+    "gsd": "10/LICO-01 - LETTERATURA ITALIANA CONTEMPORANEA",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-21",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-04",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321540",
+    "salaryOrAmount": "27.754 Euro",
+    "duration": "mensile",
+    "language": "IT/EN",
+    "summary": "Il programma, in raccordo tematico con il progetto CRIMESPIRACY, intende indagare le forme dell’immaginario complottistico nella narrativa italiana contemporanea che ricostruisce o rielabora gli eventi politici e sociali degli anni Settanta. Attraverso gli strumenti della critica letteraria, della narratologia e degli studi culturali, la ricerca esaminerà il rapporto tra finzione e documentazione storica, i disposit...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "narrazioni complotto e immaginario storia rappresentazioni anni settanta nel romanzo italiano contemporaneo|studi dell aquila|2026-12-21",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-08T16:45:17.316Z"
+  },
+  {
     "id": "mur-postdoc-assignments-319446",
     "title": "BANDO PER INCARICO POST DOC - ID 133/2026 - n. 1 incarico per",
     "institution": "SAPIENZA Università di Roma",
@@ -116342,7 +116408,7 @@
     "gsd": "12/GIUR-06 - DIRITTO AMMINISTRATIVO E PUBBLICO",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-03",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/319446",
@@ -116373,7 +116439,7 @@
     "gsd": "12/GIUR-06 - DIRITTO AMMINISTRATIVO E PUBBLICO",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-03",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/319447",
@@ -116404,7 +116470,7 @@
     "gsd": "09/ICHI-01 - SISTEMI, METODI E TECNOLOGIE DELL'INGEGNERIA CHIMICA E DI PROCESSO",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-10-14",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/318906",
@@ -116467,7 +116533,7 @@
     "gsd": "08/CEAR-12 - PIANIFICAZIONE E PROGETTAZIONE URBANISTICA E TERRITORIALE",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-16",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/320349",
@@ -116498,7 +116564,7 @@
     "gsd": "03/CHEM-08 - TECNOLOGIA, SOCIOECONOMIA E NORMATIVA DEI MEDICINALI E DEI PRODOTTI PER IL BENESSERE E PER LA SALUTE",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-13",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/320361",
@@ -116529,7 +116595,7 @@
     "gsd": "12/GIUR-17 - FILOSOFIA DEL DIRITTO",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-19",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320650",
@@ -116560,7 +116626,7 @@
     "gsd": "04/GEOS-01 - MINERALOGIA, PETROLOGIA, GEOCHIMICA, VULCANOLOGIA, GEORISORSE E APPLICAZIONI\n14/GSPS-06 - SOCIOLOGIA DEI PROCESSI CULTURALI E COMUNICATIVI",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-27",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320904",
@@ -116593,7 +116659,7 @@
     "gsd": "03/CHEM-03 - CHIMICA GENERALE E INORGANICA\n12/GIUR-02 - DIRITTO COMMERCIALE E DELLA NAVIGAZIONE\n12/GIUR-07 - DIRITTO E RELIGIONE\n06/MEDS-08 - ENDOCRINOLOGIA, NEFROLOGIA E SCIENZE DELL'ALIMENTAZIONE E DEL BENESSERE\n12/GIUR-17 - FILOSOFIA DEL DIRITTO\n01/INFO-01 - INFORMATICA\n06/MEDS-26 - SCIENZE TECN. DI MEDICINA DI LABOR., SC. DELLE PROF. SANIT. TECN. DIAGNOSTICHE, ASSIST. E DELLA PREVENZIONE, SC. DELLE PROF. SANIT. DELLA RIABILITAZIONE, SC. TECN. MED. E CHIRURG. AVANZATE",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-27",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320902",
@@ -116626,7 +116692,7 @@
     "gsd": "02/PHYS-03 - FISICA SPERIMENTALE DELLA MATERIA E APPLICAZIONI",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-12-02",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321346",
@@ -116657,7 +116723,7 @@
     "gsd": "09/IINF-05 - SISTEMI DI ELABORAZIONE DELLE INFORMAZIONI",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-12-02",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321348",
@@ -116688,7 +116754,7 @@
     "gsd": "09/IEGE-01 - INGEGNERIA ECONOMICO-GESTIONALE",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-12-02",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321341",
@@ -116719,7 +116785,7 @@
     "gsd": "11/GEOG-01 - GEOGRAFIA",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-12-01",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321533",
@@ -116750,7 +116816,7 @@
     "gsd": "11/PAED-01 - PEDAGOGIA E STORIA DELLA PEDAGOGIA E DELL'EDUCAZIONE",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-12-07",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321531",
@@ -116781,7 +116847,7 @@
     "gsd": "10/PEMM-01 - ARTI PERFORMATIVE, MUSICALI, CINEMATOGRAFICHE E MEDIALI",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-12-22",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321530",
@@ -116812,7 +116878,7 @@
     "gsd": "10/PEMM-01 - ARTI PERFORMATIVE, MUSICALI, CINEMATOGRAFICHE E MEDIALI",
     "fundingType": "Non specificato",
     "deadline": "2026-12-22",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-12-07",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321532",
@@ -120294,7 +120360,7 @@
     "title": "Sviluppo e caratterizzazione di camere a proiezione temporale (TPC) ad alta pressione con lettura ottica per la misura di sezioni d’urto neutrino nucleo ad alta precisione",
     "institution": "INFN - Istituto Nazionale di Fisica Nucleare",
     "department": "Da bando ufficiale",
-    "location": "Frascati",
+    "location": "Bari",
     "region": "Puglia",
     "positionType": "Incarico di ricerca",
     "professorRank": "",
@@ -120318,7 +120384,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-12-04T05:58:58.744Z"
+    "verificationUrl": "https://jobs.dsi.infn.it/borseassegni/pdf/getfile.php?filename=29381.pdf",
+    "updatedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-321413",
@@ -121397,7 +121464,7 @@
   {
     "id": "mur-doctorates-321374",
     "title": "PATRIMONIO MUSICALE: RICERCA ARTISTICA, FONTI, MEMORIE E INNOVAZIONI",
-    "institution": "Conservatorio di Musica Lorenzo Perosi",
+    "institution": "Conservatorio Statale di Musica Lorenzo Perosi",
     "department": "Da bando ufficiale",
     "location": "Campobasso",
     "region": "Molise",
@@ -121419,13 +121486,13 @@
     "requirements": [
       "Requisiti indicati nel bando ufficiale"
     ],
-    "dedupeKey": "patrimonio musicale ricerca artistica fonti memorie e innovazioni|conservatorio musica lorenzo perosi|2027-01-05",
+    "dedupeKey": "patrimonio musicale ricerca artistica fonti memorie e innovazioni|conservatorio statale musica lorenzo perosi|2027-01-05",
     "reviewStatus": "needs_review",
     "confidenceScore": 0.83,
     "reviewReasons": [
       "multiple_scientific_sectors"
     ],
-    "updatedAt": "2026-12-07T17:02:05.410Z"
+    "updatedAt": "2026-12-08T16:45:17.316Z"
   },
   {
     "id": "mur-research-assignments-321381",
