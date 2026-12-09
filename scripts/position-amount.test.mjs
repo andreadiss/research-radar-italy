@@ -36,3 +36,10 @@ test("records outside the reviewed batch keep their existing presentation", () =
 test("omits a new amount when the two official records disagree", () => {
   assert.equal(positionAmountLabel(find("mur-postdoc-assignments-321529")), null);
 });
+
+test("does not display the INFN Lecce employer cost as the award", () => {
+  const record = find("mur-research-assignments-321025");
+  assert.equal(positionAmountLabel(record), null);
+  assert.equal(positionAmountLabel({ ...record, archivedAt: "2026-12-12" }), record.salaryOrAmount);
+  assert.equal(positionAmountLabel({ ...record, sourceUrl: "https://example.org/" }), record.salaryOrAmount);
+});
