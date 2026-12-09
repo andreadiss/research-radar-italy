@@ -304,9 +304,10 @@ test("bare postdoc summaries retain verified topic context after sync", () => {
   ));
 });
 
-test("uses the verified INFN work site, not the funder's city, for two specific calls", () => {
+test("uses the verified INFN work site, not the funder's city, for specific calls", () => {
   const cases = [
     ["mur-postdoc-assignments-321529", "incarichipostdoc.php", "Catania", "Sicilia", "29403"],
+    ["mur-research-assignments-321025", "incarichidiricerca.php", "Lecce", "Puglia", "29373"],
     ["mur-research-assignments-321408", "incarichidiricerca.php", "Bari", "Puglia", "29381"]
   ];
   for (const [id, endpoint, city, region, pdf] of cases) {

@@ -26,7 +26,11 @@ const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined
   "mur-research-assignments-321540": { raw: "27.754 Euro", label: "27.754 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321540" },
 };
 
-export function positionAmountLabel(position: { id: string; salaryOrAmount: string; sourceUrl: string }): string | null {
+export function positionAmountLabel(position: { id: string; salaryOrAmount: string; sourceUrl: string; archivedAt?: string | null }): string | null {
+  // INFN 29373/2026: the MUR value is the employer cost, not the gross award.
+  if (!position.archivedAt &&
+      position.id === "mur-research-assignments-321025" &&
+      position.sourceUrl === "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321025") return null;
   if (!Object.hasOwn(verifiedAmounts, position.id)) return position.salaryOrAmount;
   const evidence = verifiedAmounts[position.id];
   if (!evidence || evidence.raw !== position.salaryOrAmount || evidence.source !== position.sourceUrl) return null;
