@@ -9,6 +9,12 @@ const { positionAmountLabel } = await import(`data:text/javascript;base64,${Buff
 const positions = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
 const find = (id) => positions.find((row) => row.id === id);
 
+test("the 8 December intake displays the confirmed annual value, not a monthly figure", () => {
+  const record = find("mur-research-assignments-321540");
+  assert.equal(positionAmountLabel(record), "27.754 € annui");
+  assert.equal(positionAmountLabel({ ...record, salaryOrAmount: "27.755 Euro" }), null);
+});
+
 test("verified annual amount preserves the official figure and only adds its unit", () => {
   const record = find("mur-postdoc-assignments-321525");
   assert.equal(positionAmountLabel(record), "48.548 € annui");

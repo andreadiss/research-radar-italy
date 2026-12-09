@@ -22,6 +22,8 @@ const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined
   "mur-postdoc-assignments-320923": null,
   "mur-postdoc-assignments-320925": null,
   "mur-postdoc-assignments-321347": null,
+  // First observed in the 8 December sync; official fields checked on 9 December.
+  "mur-research-assignments-321540": { raw: "27.754 Euro", label: "27.754 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321540" },
 };
 
 export function positionAmountLabel(position: { id: string; salaryOrAmount: string; sourceUrl: string }): string | null {

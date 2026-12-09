@@ -238,3 +238,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 05/12 — Lotto copy LOW RISK su snapshot invariato: solo presentazione testuale con guard esatto; titoli ufficiali, dati, filtri, badge, tassonomia e workflow invariati. Le home molecolari/cyber/sottosuolo restano differite. Manifesto #95 allineato al deploy verificato; nessun retry GSC a pagamento.
 
 08/12 — Importo solo con cifra, valuta e periodicità esplicite nel record MUR. Validazione per ID e corrispondenza di valore e URL; nessuna conversione o deduzione lordo/netto. Fonte ufficiale, archivio e integrazione invariati. Nessun retry GSC.
+
+09/12 — Nessuna nuova landing, nessun invio a Google o retry GSC a pagamento. 321540: cifra annua distinta dalla periodicità, nessuna conversione. Tre proposte copy documentate ma non integrate; mantenuti separati i lotti non pubblicati. #67 richiede approvazione editoriale separata.

@@ -361,3 +361,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 05/12 — #95 verificata su main 344a931: Pages 47299530961 success, 10 dettagli 200/H1 fonte e 5 occorrenze editoriali sulle superfici del build; home, 4 asset e core smoke 200. Nuovo lotto di 10 copy fonte-guardati su superfici esposte, senza layout, dati o tassonomia.
 
 08/12 — #96 verificata sul sito: 10 dettagli/H1, 8 titoli ancora esposti, core e 4 asset 200. Nei 17 ID nuovi, 10 importi MUR avevano cifra e valuta ma la pagina non indicava l’unità annua; 7 senza evidenza completa. Correzione limitata a questi ID.
+
+09/12 — #99 e #100 verificate: nove importi annui del lotto precedente restano visibili, 321529 omessa dopo divergenza MUR/INFN; sedi Catania e Bari confermate. Guida esistente priva di ritorno diretto all’indice (0 link); aggiunto un collegamento. MUR 321540 fonte HTTP 200: 27.754 Euro annui, periodicità riportata separatamente.

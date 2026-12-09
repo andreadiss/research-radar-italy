@@ -227,3 +227,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 05/12 — Nessun A/B. Ipotesi editoriale: chiarire tema, tipo e contesto di 10 opportunità esposte con copy deterministico; misure solo su copertura, integrità fonte e fallback, non su CTR o causalità.
 
 08/12 — Nessun A/B. Ipotesi: esplicitare “annui” evita di scambiare l’importo annuale per il totale del contratto. Check deterministici: valore verificato, assenza quando incompleto o fonte divergente, comportamento storico invariato.
+
+09/12 — Nessun A/B e nessuna attribuzione SEO. Misure deterministiche: importo confermato con unità annua, un link nuovo verso l’indice da una guida esistente, URL e canonical invariati.
