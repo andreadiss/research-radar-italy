@@ -267,3 +267,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 05/12 — Main 344a931; #95 verificata (Pages 47299530961), 10 dettagli/H1 e 5 occorrenze del build, core e asset 200. Catalogo 3770: 0 nuovi/0 mutati, 4 invalidazioni; 10 proposte su fonte MUR live, copertura attesa 20→30/88, home0→2/6, arretrato58. #67 unica PR aperta e separata; nessun nuovo GSC.
 
 08/12 — Main e86b737, copertura e salute verificate. Preparata correzione di presentazione per 17 nuovi ID: 10 valori verificati, 7 omessi. Cinque proposte copy in revisione: non conteggiate come pubblicate; nessun tentativo di ritrasferire il lotto bloccato del 07/12.
+
+09/12 — Bilancio settimanale registrato, crescita della settimana non misurabile senza export aggiornato. Main f1dc154; Pages #99 48016231138 e #100 48044112288 verificati. 1 ID nuovo, 3 fonti cambiate, 3 proposte copy non pubblicate. Preparata correzione per l’importo di 321540 e esempio nella guida verso l’indice. Roadmap #67 non pubblicata; proposta ridotta nel backlog.

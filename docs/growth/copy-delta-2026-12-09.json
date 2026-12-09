@@ -1,0 +1,111 @@
+{
+  "asOf": "2026-12-09",
+  "sourceCommit": "f1dc154",
+  "previousObservation": "2026-12-08",
+  "newIds": [
+    {
+      "id": "mur-research-assignments-321540",
+      "firstSeen": "2026-12-09T09:00:00+01:00",
+      "fingerprint": "1d650db2746b361d01e2d1259861ee749e646b901b5e017d770a13c0700dbad1",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321540",
+      "status": "da_revisionare"
+    }
+  ],
+  "changed": [
+    {
+      "id": "mur-doctorates-321374",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "0f3bb9ba08a3728c14a37f972571f2c8e0aaf0758a567fe08a6d619f8ae4eb78",
+      "surfaces": [
+        "home",
+        "/posizioni/dottorati"
+      ],
+      "priority": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321374",
+      "previousFingerprint": "b5aff6642d44cb15d89e2c78e817a743bad5ac81502fe27a263a928a73b5065c",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321529",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "874a365b624864dbb79d4217239d81722e4e7ef04ab163a2b1dd5c8fc6fad2b2",
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "priority": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321529",
+      "previousFingerprint": "c8b2ef4ae0c5f0bd7920f4c1a9129ff8b4e6a2caa0c9d053cb5af0969b3f62c2",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-assignments-321408",
+      "firstSeen": "2026-12-04T09:00:00+01:00",
+      "fingerprint": "a116d307a940ea0020cebcc160eb9fc063d062a1b38cd6de5705d0c25b063f48",
+      "surfaces": [],
+      "priority": 4,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321408",
+      "previousFingerprint": "42799dd10e5302168cee7b82a8e946f0cb1f4dfb41e4e6b7981168b773642860",
+      "status": "da_revisionare"
+    }
+  ],
+  "cards": [
+    {
+      "id": "mur-fixed-term-researchers-154708",
+      "firstSeen": "2026-11-29T11:17:00+01:00",
+      "fingerprint": "89b764ca025ef719fc0c1f3492acf24235ad64b77f1a79597fe0da304f4351dd",
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154708",
+      "originalTitle": "Selezione pubblica per ricercatore a tempo determinato riservata ai sensi del D.M. 5 marzo 2026, n. 193",
+      "originalSummaryRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-154708",
+      "status": "revisionata-non-pubblicata",
+      "proposal": {
+        "title": "RTT riservato in Fisica sperimentale delle interazioni fondamentali",
+        "summary": "Un posto alla Milano-Bicocca nel settore PHYS-01/A. Accesso riservato ai sensi del D.M. 5 marzo 2026 n. 193; il riepilogo non indica un progetto specifico."
+      },
+      "evidence": "Scheda MUR ufficiale leggibile il 9 dicembre, nessun importo nel testo editoriale."
+    },
+    {
+      "id": "mur-fixed-term-researchers-154163",
+      "firstSeen": "2026-11-13T08:03:41Z",
+      "fingerprint": "906e98bab80f2faaa36bf30049db4c90b371d69fd715e419b961f4c67ebde973",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-154703",
+        "related:mur-fixed-term-researchers-154708"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154163",
+      "originalTitle": "Selezione pubblica per il reclutamento di un ricercatore in tenure track RTT con contratto di lavoro subordinato a tempo determinato ai sensi dell’art. 24, L. 240/2010 (Rif. 2679)",
+      "originalSummaryRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-154163",
+      "status": "revisionata-non-pubblicata",
+      "proposal": {
+        "title": "RTT in Fisica teorica delle interazioni fondamentali e gravità",
+        "summary": "Ricerca sulle estensioni del Modello Standard e della relatività generale, con applicazioni all’universo primordiale, ai buchi neri e alle onde gravitazionali."
+      },
+      "evidence": "Scheda MUR ufficiale leggibile il 9 dicembre, nessun importo nel testo editoriale."
+    },
+    {
+      "id": "mur-research-contracts-320865",
+      "firstSeen": "2026-11-26T10:00:00+01:00",
+      "fingerprint": "acce599355ed4d5418a8fcda1d2a4faa3145353da5acd4bbdb8f57c742981469",
+      "surfaces": [
+        "related:mur-research-contracts-321411"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320865",
+      "originalTitle": "Analisi stocastica",
+      "originalSummaryRef": "lib/generated/mur-positions.json#mur-research-contracts-320865",
+      "status": "revisionata-non-pubblicata",
+      "proposal": {
+        "title": "Analisi stocastica e modelli matematici",
+        "summary": "Ricerca alla SISSA su equazioni alle derivate parziali e applicazioni dell’analisi stocastica alla fisica matematica."
+      },
+      "evidence": "Scheda MUR ufficiale leggibile il 9 dicembre, nessun importo nel testo editoriale."
+    }
+  ]
+}

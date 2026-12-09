@@ -28,10 +28,13 @@ export default function ReadingCallGuide() {
     </ol>
     <h2>Un esempio: l’ora cambia la scadenza</h2>
     <p>La procedura UniMi 700059 indicava il <strong>5 ottobre 2026 alle 12:00</strong> e l’invio online tramite Sicon. Il Postdoc UniFi D.R. 1297/2026 riportava invece il <strong>21 ottobre 2026 alle 13:00</strong>. Sono esempi già scaduti, non opportunità attualmente aperte: mostrano perché controllare ogni singola procedura, senza assumere un orario universale.</p>
+    <h2>Un esempio: importo annuo e periodicità</h2>
+    <p>Nel <a href="https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321540">bando MUR 321540</a>, consultato il 9 dicembre 2026, l’importo indicato è <strong>27.754 € annui</strong>; la scheda riporta separatamente una periodicità mensile. Non leggere quella cifra come rata mensile o totale dell’incarico. Cerca nel bando la durata, il trattamento lordo o netto e le modalità di pagamento prima di confrontare le offerte.</p>
     <aside className="editorial-method"><h2>Fonti e limiti</h2>
       <p>Fonti ufficiali consultate il 28 ottobre 2026: <a href="https://www.unimi.it/it/ateneo/lavora-con-noi/reclutamento-ricercatori/selezioni-ricercatori/incarico-post-doc-gsd-10/asia-01-ssd-asia-01/codice-700059">UniMi, codice 700059: bando, allegati e partecipazione</a>; <a href="https://www.unifi.it/it/ateneo/lavora-con-noi/reclutamento-bandi-di-concorso/1-incarico-post-doc-dr-12972026">UniFi, D.R. 1297/2026: documenti e termine</a>.</p>
       <p>Questa è una checklist orientativa, non una verifica di ammissibilità né consulenza legale. Fanno fede il bando ufficiale, gli allegati e le successive comunicazioni dell’ente.</p>
     </aside>
     <p>Devi ancora scegliere cosa cercare? <Link href="/guide/cercare-opportunita-ricerca">Esplora anche le tipologie diverse dai Postdoc</Link>.</p>
+    <p>Hai già individuato i criteri che ti interessano? <Link href="/posizioni/indice">Confronta le opportunità aperte per scadenza</Link>.</p>
   </EditorialArticle>;
 }
