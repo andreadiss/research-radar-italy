@@ -240,3 +240,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 08/12 — Importo solo con cifra, valuta e periodicità esplicite nel record MUR. Validazione per ID e corrispondenza di valore e URL; nessuna conversione o deduzione lordo/netto. Fonte ufficiale, archivio e integrazione invariati. Nessun retry GSC.
 
 09/12 — Nessuna nuova landing, nessun invio a Google o retry GSC a pagamento. 321540: cifra annua distinta dalla periodicità, nessuna conversione. Tre proposte copy documentate ma non integrate; mantenuti separati i lotti non pubblicati. #67 richiede approvazione editoriale separata.
+
+10/12 — 26 ID delimitati per differenza tra snapshot, non data di pubblicazione. Non interpretato 321601, dove la notazione della cifra è ambigua; nessuna conversione né deduzione fiscale. Nessun retry GSC. Testi in proposta, non attivati sul sito.
