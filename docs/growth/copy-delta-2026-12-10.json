@@ -1,0 +1,375 @@
+{
+  "asOf": "2026-12-10",
+  "sourceCommit": "0fe2e4a",
+  "previousObservation": "2026-12-09",
+  "newIds": [
+    {
+      "id": "mur-postdoc-assignments-321601",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "d8750e0ec4aecd6cedcd6ef06d18775a36cf4983f893ca7d07547517a99c554f",
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "priority": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321601",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-assignments-321561",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "f3de0b5d03d887f88dae726e3f4921c75951a3d722848127a436d05a47c1e8ac",
+      "surfaces": [
+        "home"
+      ],
+      "priority": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321561",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321565",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "a337129db8c2ebb854466a4b1332cc1539cebbd3e7cbf8a63b9372b2b1adeda2",
+      "surfaces": [
+        "/posizioni/psicologia",
+        "/posizioni/postdoc"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321565",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321600",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "306b885067e77124f9e6cf83f958c9ce373e82bdb2f09b7fe5cada11c373a942",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321600",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321603",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "f62e023106d0d4f9f641d88242974e938749c8f859bfacee742b0e4bb06f4dca",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321603",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-contracts-321453",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "a56c411282dfed58da72ac2f8aaa22c2b7040d004e07877c324dc29746b0a492",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321453",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-contracts-321560",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "7726407fd413c4794481960ccfb5d13a3666086fe75ee525d8e3ebbb588c62d5",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321560",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-contracts-321563",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "1e0f090e7e805960cae59f2c552c01d0007286643c7a309bae18494989890d66",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321563",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-contracts-321580",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "0a65cacefaced9229d1be65b64047d3a4ead5508484c77048f5a826a8bd391a9",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321580",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321604",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "40d0510993919d63da74d1c422b6d94e16eaab2c1900b648c923ba34e48fac2f",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321604",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-postdoc-assignments-321620",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "0222a7bf2b3c9cae3c717aaa8b6696f122170929168e31a644f7bf307dbd9eec",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321620",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-professor-calls-144045",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "7cad5f4e321a00460f0e2e19189b48e2ee7e2da72e0b82965c9dc8e047476dbf",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/144045",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-professor-calls-155223",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "86df9558fa4092c3928bfc4f5a77eb5212ae3c6c05ee11ddfd19901d89f1ce15",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155223",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-professor-calls-155224",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "a0da3672dbb73d0dbeefa07b8a0f0c210abd5958e81a3ed63ed7c9e3e6bd246b",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155224",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-assignments-320014",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "109c3108eeb57b0eeb5afb213f30d11e1c697e47a5681a14f4c468f6c9b0a785",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/320014",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-assignments-321564",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "99e846b6ad29684de56193a4d1cca2adebf18c707d0297593afe37b9588840f8",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321564",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-assignments-321566",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "2a29d5cfc513c04ef7224b52129ed74610dfecb9bb0da83f80036a2cef80b638",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321566",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-assignments-321567",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "f47a6336a4f840d0f043cd0c061314ad1d33ded73ff268bacaf5b18efdc9d966",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321567",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-assignments-321602",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "55a7caa0209f1450caabc177d307f26565f990a93d43604af589f8fa24d3be72",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321602",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-assignments-321621",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "96d396f0654b5184be9e65abf91342daabf0a68dc801021dc5f31634df078c2d",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321621",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-assignments-321622",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "8ea0abb3c60d6a0a65b2055131b64615d5131e9c2fed92e767ecd345000832c0",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321622",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-assignments-321623",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "2d818f700283e809166dfb311f3e148ef38b1faa39548f192a30506c768a5115",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321623",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-assignments-321640",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "583c6cba636ebfa05792d74aef3e8d4873653df9dc12cdb400c4b3309e6af225",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321640",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-contracts-321562",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "1642bb7e2b8092083a5e534b4d331d704f902f7c62bc2dfc54e585c98a683e81",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321562",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-contracts-321581",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "4e169b70681af2d0cb512b7742c881bb7da2000ef78f49340aef7f1618f404ae",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321581",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-contracts-321605",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "1a4e5f927ccec6b74956cb2238527eab4f48a3ebeeeea7c2bdcd1e5656f90781",
+      "surfaces": [],
+      "priority": 3,
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321605",
+      "status": "da_revisionare"
+    }
+  ],
+  "changed": [
+    {
+      "id": "mur-research-assignments-321025",
+      "firstSeen": "2026-11-27T09:00:00+01:00",
+      "fingerprint": "ce457eebeefd20eb72291e188bbdf694c33ef2110dfef8c54a3f628772d2a76d",
+      "surfaces": [],
+      "priority": 4,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321025",
+      "previousFingerprint": "9df7551bcce3807d0c8e7916ff460cd0850ff7da4de4ec2ab90d8654dddd20ff",
+      "status": "da_revisionare"
+    },
+    {
+      "id": "mur-research-contracts-320705",
+      "firstSeen": "2026-11-26T10:00:00+01:00",
+      "fingerprint": "34396dae1faa61df5a4f784d2328ec10912140ca73601a68a4ba1e2b4d2ea037",
+      "surfaces": [],
+      "priority": 4,
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320705",
+      "previousFingerprint": "04147d987926e290ce835307b457919b099d3943c06265df7e8189c1d7dec4a0",
+      "status": "da_revisionare"
+    }
+  ],
+  "cards": [
+    {
+      "id": "mur-research-assignments-321443",
+      "firstSeen": "2026-12-09T09:00:00+01:00",
+      "fingerprint": "82a4ebb62e392e0e676d0dd3264a72378609cb82cd00b5b437ffcaf24d38dbad",
+      "surfaces": [
+        "home"
+      ],
+      "priority": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321443",
+      "originalTitle": "HUBVELO: REALIZZAZIONE DI VELOSTAZIONI A SUPPORTO DELLA MOBILITA’ COLLETTIVA",
+      "originalSummaryRef": "lib/generated/mur-positions.json#mur-research-assignments-321443",
+      "status": "revisionata-non-pubblicata",
+      "proposal": {
+        "title": "HUBVELO: velostazioni per collegare bici e trasporto pubblico",
+        "summary": "Il progetto sostiene i collegamenti ciclabili tra stazioni ferroviarie e destinazioni locali, anche attraverso velostazioni e parcheggi sicuri per biciclette."
+      },
+      "evidence": "Scheda MUR ufficiale leggibile il 10 dicembre; nessun importo aggiunto nel testo editoriale."
+    },
+    {
+      "id": "mur-research-assignments-321442",
+      "firstSeen": "2026-12-09T09:00:00+01:00",
+      "fingerprint": "563d7092bd4d40a2a6cef243711d12e635719b6acbce9ca7a7cd2306f2c1d134",
+      "surfaces": [
+        "home"
+      ],
+      "priority": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321442",
+      "originalTitle": "Nuove soluzioni per impasti e processi ceramici sostenibili",
+      "originalSummaryRef": "lib/generated/mur-positions.json#mur-research-assignments-321442",
+      "status": "revisionata-non-pubblicata",
+      "proposal": {
+        "title": "Impasti ceramici con scarti industriali",
+        "summary": "Ricerca su formulazioni per piastrelle che integrino scarti industriali, valutandone la compatibilità con i processi produttivi e il colore del prodotto."
+      },
+      "evidence": "Scheda MUR ufficiale leggibile il 10 dicembre; nessun importo aggiunto nel testo editoriale."
+    },
+    {
+      "id": "mur-research-assignments-321441",
+      "firstSeen": "2026-12-09T09:00:00+01:00",
+      "fingerprint": "cd88183a9b598e6d3227f73c26d98dbcf15d32f83d973ffec5c8bcfd1f5673dd",
+      "surfaces": [
+        "home"
+      ],
+      "priority": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321441",
+      "originalTitle": "Indagini numerico-idrauliche dell’interazione tra acqua ed opere infrastrutturali",
+      "originalSummaryRef": "lib/generated/mur-positions.json#mur-research-assignments-321441",
+      "status": "revisionata-non-pubblicata",
+      "proposal": {
+        "title": "Simulazioni idrauliche per ponti e opere costiere",
+        "summary": "Modelli numerici per studiare la risposta dei flussi vicino alle strutture, con possibili applicazioni fluviali e costiere."
+      },
+      "evidence": "Scheda MUR ufficiale leggibile il 10 dicembre; nessun importo aggiunto nel testo editoriale."
+    },
+    {
+      "id": "mur-research-assignments-321440",
+      "firstSeen": "2026-12-09T09:00:00+01:00",
+      "fingerprint": "db63ab44f969a3078da383eb2d132dd97db695376890938e692c03df84f9894b",
+      "surfaces": [
+        "home"
+      ],
+      "priority": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321440",
+      "originalTitle": "Valutazione geostatistica del rischio associato alle miniere di carbone chiuse e relative attività di public engagement",
+      "originalSummaryRef": "lib/generated/mur-positions.json#mur-research-assignments-321440",
+      "status": "revisionata-non-pubblicata",
+      "proposal": {
+        "title": "MINERVA: rischi ambientali delle miniere di carbone dismesse",
+        "summary": "Analisi di casi studio sui rischi per aria, suolo e acque, con attività di sensibilizzazione pubblica."
+      },
+      "evidence": "Scheda MUR ufficiale leggibile il 10 dicembre; nessun importo aggiunto nel testo editoriale."
+    },
+    {
+      "id": "mur-postdoc-assignments-321603",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "f62e023106d0d4f9f641d88242974e938749c8f859bfacee742b0e4bb06f4dca",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "priority": 2,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321603",
+      "originalTitle": "Procedura pubblica di selezione per 1 incarico post-doc",
+      "originalSummaryRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-321603",
+      "status": "revisionata-non-pubblicata",
+      "proposal": {
+        "title": "Postdoc in Economia degli intermediari finanziari a Bergamo",
+        "summary": "Un incarico al Dipartimento di Scienze Aziendali, settore ECON-09/B. Il riepilogo MUR non specifica il progetto di ricerca; codice PICA 26PD012."
+      },
+      "evidence": "Scheda MUR ufficiale leggibile il 10 dicembre; nessun importo aggiunto nel testo editoriale."
+    }
+  ]
+}

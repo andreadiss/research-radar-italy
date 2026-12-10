@@ -269,3 +269,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 08/12 — Main e86b737, copertura e salute verificate. Preparata correzione di presentazione per 17 nuovi ID: 10 valori verificati, 7 omessi. Cinque proposte copy in revisione: non conteggiate come pubblicate; nessun tentativo di ritrasferire il lotto bloccato del 07/12.
 
 09/12 — Bilancio settimanale registrato, crescita della settimana non misurabile senza export aggiornato. Main f1dc154; Pages #99 48016231138 e #100 48044112288 verificati. 1 ID nuovo, 3 fonti cambiate, 3 proposte copy non pubblicate. Preparata correzione per l’importo di 321540 e esempio nella guida verso l’indice. Roadmap #67 non pubblicata; proposta ridotta nel backlog.
+
+10/12 — Main 0fe2e4a; verificati #101/#102, aggiornato registro: 26 nuovi ID, 2 modificati, 5 proposte editoriali non rilasciate. Preparata correzione importi: 5 con evidenza MUR, 21 omissioni; archivio invariato.

@@ -265,3 +265,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 08/12 — Impact 8, Confidence 9 (fedeltà), Effort 2, Risk 2: esplicitare la periodicità annua verificata nelle nuove schede; omettere il campo quando incompleto. Cinque proposte copy distinte non applicate; lotto del 07/12 ancora locale. La guida #67 resta separata.
 
 09/12 — Impact 8, Confidence 9 (fedeltà e percorso), Effort 2, Risk 2: esempio verificato su importo annuo/periodicità e ritorno all’indice. Milestone #67 non raggiunta: guida non pubblicata, tre collegati non pubblicati. Proposta separata da approvare: 1) tradurre attività di ricerca in competenze dimostrabili; 2) riscrivere il CV per una posizione R&D; 3) preparare due esempi da colloquio senza usare dati riservati. Collegarli dalla guida solo dopo revisione editoriale; nessun merge di #67.
+
+10/12 — Impact 8, Confidence 9 (fedeltà), Effort 2, Risk 2: regola importi limitata ai 26 ID del nuovo lotto; 5 proposte copy restano separate dalla pubblicazione. #67 separata.
