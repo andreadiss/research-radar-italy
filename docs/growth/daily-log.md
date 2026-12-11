@@ -271,3 +271,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 09/12 — Bilancio settimanale registrato, crescita della settimana non misurabile senza export aggiornato. Main f1dc154; Pages #99 48016231138 e #100 48044112288 verificati. 1 ID nuovo, 3 fonti cambiate, 3 proposte copy non pubblicate. Preparata correzione per l’importo di 321540 e esempio nella guida verso l’indice. Roadmap #67 non pubblicata; proposta ridotta nel backlog.
 
 10/12 — Main 0fe2e4a; verificati #101/#102, aggiornato registro: 26 nuovi ID, 2 modificati, 5 proposte editoriali non rilasciate. Preparata correzione importi: 5 con evidenza MUR, 21 omissioni; archivio invariato.
+
+11/12 — Main c02815f; #103 (13dccfe, Pages 48501151815) verificata. Registro copy-delta-2026-12-11.json: 167 nuovi, 10 proposte non attivate per blocco sul modulo storico. Preparata verifica importi del lotto.

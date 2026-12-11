@@ -9,6 +9,18 @@ const { positionAmountLabel } = await import(`data:text/javascript;base64,${Buff
 const positions = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
 const find = (id) => positions.find((row) => row.id === id);
 
+test("10 December intake: preserve cents, withhold ambiguous amounts and placeholders", () => {
+  const record = find("mur-research-contracts-321864");
+  assert.equal(positionAmountLabel(record), "34.147,78 € annui");
+  assert.equal(positionAmountLabel({ ...record, salaryOrAmount: "34.147 Euro" }), null);
+  assert.equal(positionAmountLabel(find("mur-doctorates-321863")), "16.243 € annui");
+  for (const id of ["mur-research-contracts-321811", "mur-research-contracts-321810",
+    "mur-postdoc-assignments-321666", "mur-research-assignments-321803",
+    "mur-research-assignments-321663", "mur-postdoc-assignments-321345"]) {
+    assert.equal(positionAmountLabel(find(id)), null, id);
+  }
+});
+
 test("the 9 December intake annotates verified amounts and suppresses incomplete or ambiguous evidence", () => {
   const record = find("mur-research-assignments-321561");
   assert.equal(positionAmountLabel(record), "22.500 € annui");

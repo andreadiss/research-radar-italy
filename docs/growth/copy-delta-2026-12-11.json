@@ -1,0 +1,1802 @@
+{
+  "asOf": "2026-12-11",
+  "sourceCommit": "c02815f8d7145029b82b667e74daf5222bfa0216",
+  "previousObservation": "2026-12-10",
+  "changedIds": [],
+  "removedIds": [],
+  "newIds": [
+    {
+      "id": "mur-postdoc-assignments-321345",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "446127d8a218dae110a764eadb0bc2e4ebe77166ccaba2d6574a18c165b55252",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321345",
+      "original": {
+        "title": "Management e sviluppo sostenibile delle imprese culturali, creative e del turismo",
+        "summary": "Il programma analizza le condizioni organizzative/economiche che favoriscono l’integrazione tra valorizzazione del patrimonio,competitività delle imprese,sostenibilità dello sviluppo locale.La ricerca,con principale riferimento al territorio mantovano e attraverso confronti con altre esperienze territoriali,approfondirà modelli di business,turismo sostenibile,strategie di marketing territoriale e del Made in Italy,v..."
+      },
+      "proposal": {
+        "title": "Imprese culturali, creative e turistiche nel Mantovano",
+        "summary": "La ricerca confronta il territorio mantovano con altre realtà per capire come conciliare valorizzazione del patrimonio, competitività e sviluppo sostenibile."
+      },
+      "evidence": "MUR cache title + summary; MUR page checked by copy reviewer",
+      "published": false
+    },
+    {
+      "id": "mur-postdoc-assignments-321480",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "700fe82808c3dedbcabf55db9502f0572f958fdcaf340eba3ef1dea8d2543c90",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc",
+        "related:mur-postdoc-assignments-321481"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321480",
+      "original": {
+        "title": "Messa a punto di criteri per la mappatura del capitale naturale, l'analisi dei servizi ecosistemici e l'individuazione di rischi climatici per la trasformazione sostenibile delle aree rurali",
+        "summary": "Il progetto di ricerca ha l'obiettivo di costruire una visione territoriale per facilitare la trasformazione sostenibile delle aree rurali europee. Le attività di ricerca riguardano la raccolta, l'organizzazione e l'analisi dei dati per la pianificazione strategica della resilienza climatica, dei servizi ecosistemici, delle infrastrutture verdi e blu e delle nature-based solutions, nonché la definizione di indicator..."
+      },
+      "proposal": {
+        "title": "Rischi climatici e capitale naturale nelle aree rurali europee",
+        "summary": "Il progetto analizza dati sui servizi ecosistemici e sulle infrastrutture verdi e blu per pianificare interventi di adattamento al clima."
+      },
+      "evidence": "MUR cache title + summary; MUR page checked by copy reviewer",
+      "published": false
+    },
+    {
+      "id": "mur-postdoc-assignments-321786",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "ba0980bfe9b5478b42fae1c9a6c948b44aa253c07fa0487c174668e9e141dfc9",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321786",
+      "original": {
+        "title": "Caratterizzazione della falda costiera e definizione di scenari di impaludamento costiero connessi alle variazioni del livello del mare per il 2050, il 2100 e il 2150",
+        "summary": "Il ricercatore sarà impegnato per definire: 1 - andamento della falda superficiale attuale lungo la fascia costiera estesa da Bari Sud a Torre a Mare; 2 – definizione delle caratteristiche fisiche del corpo idrico; 3 – costruzione di scenari di variazione della falda in funzione dell’impatto di mareggiate nell’attuale regime meteomarino; 4 – costruzione di scenari di variazione della falda in funzione dell’innalzame..."
+      },
+      "proposal": {
+        "title": "Falda costiera e rischio di impaludamento tra Bari Sud e Torre a Mare",
+        "summary": "Lo studio esamina come le mareggiate e l’innalzamento del livello del mare possono modificare la falda."
+      },
+      "evidence": "MUR cache title + summary; MUR page checked by copy reviewer",
+      "published": false
+    },
+    {
+      "id": "mur-research-assignments-321865",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "2e9c3caf8849ef8ec2adb5d0aadf8fd6d3bd727bd0db27868dea407d2a6d86cd",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321865",
+      "original": {
+        "title": "Metodi di valutazione e misurazione per promuovere la sostenibilità dei sistemi agroalimentari",
+        "summary": "Le attività di ricerca riguarderanno lo sviluppo e l’applicazione di metodologie e strumenti per l’analisi della sostenibilità dei sistemi agroalimentari, con attenzione agli impatti ambientali, economici e sociali, all’innovazione e alle strategie di transizione sostenibile. In particolare, le attività comprenderanno: - la raccolta, gestione e analisi di dati quantitativi e qualitativi; - lo sviluppo e l’applicazio..."
+      },
+      "proposal": {
+        "title": "Come misurare la sostenibilità dei sistemi agroalimentari",
+        "summary": "La ricerca combina dati quantitativi e qualitativi per valutare gli impatti ambientali, economici e sociali."
+      },
+      "evidence": "MUR cache title + summary",
+      "published": false
+    },
+    {
+      "id": "mur-research-assignments-321866",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "81833c7b10d1205888bd733179778b54cd1ecb0883b9769a16f4f40dd45a9844",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321866",
+      "original": {
+        "title": "Misurazione e analisi delle cause delle perdite e degli sprechi alimentari",
+        "summary": "Le attività di ricerca si focalizzeranno sullo sviluppo e sull’applicazione di strumenti per l’analisi delle perdite e degli sprechi alimentari a livello nazionale. Lo studio sarà condotto attraverso metodologie quantitative e qualitative per la raccolta, armonizzazione e analisi dei dati In particolare, le attività di ricerca si concentreranno su: • L’adattamento di metodologie per misurare e interpretare perdite e..."
+      },
+      "proposal": {
+        "title": "Perdite e sprechi alimentari in Italia",
+        "summary": "Il progetto armonizza dati quantitativi e qualitativi per misurare il fenomeno e studiarne le cause a livello nazionale."
+      },
+      "evidence": "MUR cache title + summary",
+      "published": false
+    },
+    {
+      "id": "mur-research-contracts-321813",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "ce8999b8335f93dd9dd5ea13d1827c3913d016aaae8a10070db651d2b32001bb",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321813"
+    },
+    {
+      "id": "mur-doctorates-321674",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "bef87f255a9c449c96eb626b01fa0731ef7e2719efda70c45f4b20cdaa6f17a5",
+      "priority": 2,
+      "surfaces": [
+        "related:mur-doctorates-321706"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321674"
+    },
+    {
+      "id": "mur-doctorates-321679",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "47ee790a7c7258f54903cff8de1cfc823e338c053246ac0e9dbe20c8ef235b6a",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321679"
+    },
+    {
+      "id": "mur-doctorates-321697",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "863f6a6d322e8e3b33d93fa9f50c617a5e805446c68cec7aa23e85ef3375accd",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321697"
+    },
+    {
+      "id": "mur-doctorates-321698",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "741980f417e3c5a035b2ca1a9a19d198aa0468d1525a5952f988c79bc71fff67",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321698"
+    },
+    {
+      "id": "mur-doctorates-321699",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "e035e2102c8a021b48a0a820c7af388b1a351b65cf6a5fa922f8850ad7682d7b",
+      "priority": 2,
+      "surfaces": [
+        "related:mur-doctorates-321706"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321699"
+    },
+    {
+      "id": "mur-doctorates-321706",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "a26f6778206291824c594c6c6659b0528458c9dfd4fe9e771829803d2462ef86",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321706"
+    },
+    {
+      "id": "mur-doctorates-321707",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "be8022ad4d8b95adcbbc7a4b1f5be12b4f7bcefbdb1394d7996f45d2b0c48310",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321707"
+    },
+    {
+      "id": "mur-doctorates-321863",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "3aee0114aa821f41aae3f0f19891a32b2a395c7140b2358742df6c8364357cb5",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321863"
+    },
+    {
+      "id": "mur-postdoc-assignments-321481",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "6e5e698a5a5bb0e0a9b6a1b193155d43ad11554e72034b05ef05f6bbc08fb0e6",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc",
+        "related:mur-postdoc-assignments-321480"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321481",
+      "original": {
+        "title": "Sviluppo di metodologie e modelli GIS-based per la pianificazione integrata dei sistemi di mobilità sostenibile a scala urbana e territoriale",
+        "summary": "Le attività di ricerca si concentrano sullo sviluppo di metodologie e strumenti per la pianificazione della mobilità sostenibile a scala urbana e territoriale, integrando pianificazione dei trasporti e urbanistica. Comprendono modelli GIS-based per l'analisi dell'accessibilità pedonale e ciclabile, la valutazione e localizzazione di infrastrutture e servizi per la mobilità (es. ricarica elettrica e TPL), l'analisi s..."
+      },
+      "proposal": {
+        "title": "Mobilità sostenibile: percorsi a piedi e in bicicletta",
+        "summary": "I modelli GIS servono a valutare l’accessibilità e a individuare dove collocare servizi di trasporto pubblico e punti di ricarica elettrica."
+      },
+      "evidence": "MUR cache title + summary; MUR page checked by copy reviewer",
+      "published": false
+    },
+    {
+      "id": "mur-postdoc-assignments-321815",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "8503215bad03f61835fc80d758e0e059a2f512c9b095ba86d9d04d285087606f",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321815"
+    },
+    {
+      "id": "mur-research-contracts-321806",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "1335f0416d9e640f6c6b25b015df549851e3f4fca3e191e366df6525f40d1a9f",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321806",
+      "original": {
+        "title": "Università Ca' Foscari Venezia - Contratto di ricerca - Diversità vegetale e strategie ecologiche negli ambienti urbani",
+        "summary": "La persona selezionata svolgerà attività di ricerca nell'ambito della biologia e dell'ecologia vegetale, con particolare riferimento allo studio della diversità tassonomica e funzionale delle comunità vegetali e delle strategie ecologiche delle specie in ambito urbano. Le attività comprenderanno la raccolta e l'elaborazione di dati floristici, vegetazionali, funzionali e fenologici, la caratterizzazione delle condiz..."
+      },
+      "proposal": {
+        "title": "Diversità e strategie ecologiche delle piante in città",
+        "summary": "Lo studio confronta le specie e le loro caratteristiche funzionali attraverso la raccolta e l’analisi di dati sulla vegetazione urbana."
+      },
+      "evidence": "MUR cache title + summary; MUR page checked by copy reviewer",
+      "published": false
+    },
+    {
+      "id": "mur-research-contracts-321810",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "3a1ead5909be4b4a29badf1782014c4f90355c3ab048662e5b79fbe9557f1797",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321810",
+      "original": {
+        "title": "Dinamiche territoriali del PNRR: governance, sviluppo locale e capacità amministrativa",
+        "summary": "La ricerca analizza le dinamiche di sviluppo territoriale associate agli interventi del PNRR, con particolare attenzione alle complementarità tra investimenti pubblici e sistemi produttivi locali. L’obiettivo è comprendere se le sinergie tra infrastrutture, servizi pubblici e investimenti privati favoriscano processi di specializzazione territoriale e amplifichino l’efficacia degli interventi, anche al di là dei tra..."
+      },
+      "proposal": {
+        "title": "PNRR e sviluppo dei sistemi produttivi locali",
+        "summary": "La ricerca esamina se infrastrutture, servizi pubblici e investimenti privati si rafforzano a vicenda."
+      },
+      "evidence": "MUR cache title + summary; MUR page checked by copy reviewer",
+      "published": false
+    },
+    {
+      "id": "mur-research-contracts-321811",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "dcbbe9dddf5d57a2822dc4169cf91a974ce435c9e819316c467376c6399a04c0",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321811",
+      "original": {
+        "title": "Studio paleografico dei commenti e glosse all’Eneide nei manoscritti dei secoli IV-XI",
+        "summary": "Individuazione e descrizione paleografica delle mani principali e secondarie attive nella copia di glosse e commenti all’Eneide nei manoscritti dei secoli IV-XI"
+      },
+      "proposal": {
+        "title": "Le annotazioni all’Eneide nei manoscritti dal IV all’XI secolo",
+        "summary": "L’analisi paleografica distingue e descrive le grafie dei copisti che hanno trascritto glosse e commenti."
+      },
+      "evidence": "MUR cache title + summary; MUR page checked by copy reviewer",
+      "published": false
+    },
+    {
+      "id": "mur-research-contracts-321864",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "f2aac61bb513419cc3f28468faaaf9516164f20793c9a0adbecae9a14edb1b33",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321864",
+      "original": {
+        "title": "Ricostruzione e studio della sezione giuridica della biblioteca di Hernando Colón",
+        "summary": "Ricostruzione della sezione giuridica della biblioteca di Hernando Colón sulla base degli indici e dei cataloghi storici della raccolta; svolgimento di ricerche di provenienza sulle copie sopravvissute pertinenti per ambito tematico e creazione dei relativi record nel database Book of Books. Collaborazione con il progetto IVS Commune online, per rinvio dai relativi record agli esemplari della Colombina e eventuale c..."
+      },
+      "proposal": {
+        "title": "I libri di diritto nella biblioteca di Hernando Colón",
+        "summary": "Indici e cataloghi storici guidano la ricostruzione della raccolta. La ricerca indaga la provenienza delle copie superstiti e le registra in Book of Books."
+      },
+      "evidence": "MUR cache title + summary; MUR page checked by copy reviewer",
+      "published": false
+    },
+    {
+      "id": "mur-doctorates-321664",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "c48f3dbc35ec89e78a1931394023988df09d0a742ebe317991cb9e619dbc053b",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321664"
+    },
+    {
+      "id": "mur-doctorates-321665",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "584983bac0d99ab9d4ee6c086aabe067e13afc26f8f2ca558fef0a9527023928",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321665"
+    },
+    {
+      "id": "mur-doctorates-321667",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "e887afb1a7b077687f6d91d2a2d5bec465a24ebbfecd7c1bdda7ddc6c4260623",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321667"
+    },
+    {
+      "id": "mur-doctorates-321668",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "14f5a73edf51668b87ca44ce869b2273282110ab13872e8634d9a2415f542753",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321668"
+    },
+    {
+      "id": "mur-doctorates-321669",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "e4cfb1c0a26d78c824c91e7bb60dfcd27329499021fdbeed4a80a0ac1041e8a5",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321669"
+    },
+    {
+      "id": "mur-doctorates-321670",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "c2dac95a60ab1577d8728bd0fe4f204d874896d3e170d75faf0c07c6fd13a24e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321670"
+    },
+    {
+      "id": "mur-doctorates-321671",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "a706b1fece4ca85c2b15e1639edf4103d74260e71571e8e6276955edbf95bf8b",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321671"
+    },
+    {
+      "id": "mur-doctorates-321672",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "c4f715172d20bc3f5f9b9b0bbb0fa7737184b50f2909a7dbc61611ad11b880bd",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321672"
+    },
+    {
+      "id": "mur-doctorates-321673",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "19bbbed966e872932125acdba327e82e814d5999fd128fe840913052013768ef",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321673"
+    },
+    {
+      "id": "mur-doctorates-321675",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "051bd74ce424a59411b899d1a3916504392a520e60703a0ab8bfb2145e79cb73",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321675"
+    },
+    {
+      "id": "mur-doctorates-321676",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "6600543d308ce4c785d1a9d41e058e419c49449ad1ff8d0997b89254d7634bd8",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321676"
+    },
+    {
+      "id": "mur-doctorates-321677",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "a933d43fcaddd48f57c6c17a6198b0948d3aea5426638a1ae0e555e8e2154367",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321677"
+    },
+    {
+      "id": "mur-doctorates-321678",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "54bca7fccf27d30758629d24169f49181b0c0fe02fb6f76acb7f654cb77fa41c",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321678"
+    },
+    {
+      "id": "mur-doctorates-321680",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "83d29b9ad0e1cf8a0ba18ebe9898b6758c6125a8e50b22456b44210e3eac6b3c",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321680"
+    },
+    {
+      "id": "mur-doctorates-321681",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "fe73837ce97a10de5467183dc363c7c3f1a4b20365eff513870717306235e206",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321681"
+    },
+    {
+      "id": "mur-doctorates-321682",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "71c726ce76f8919e9b36ac9823f9ce744a1e16272b0737ec4f7e84076292b91b",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321682"
+    },
+    {
+      "id": "mur-doctorates-321683",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "28d80eef1c9aa459a99818acc4743af00bb56068de8aa99a6ea4c5c6be5cf62b",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321683"
+    },
+    {
+      "id": "mur-doctorates-321684",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "6b8b012341d23aca78d7c9e7040840bbbc80d16a7bce9ab48493f1a82ff87c0f",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321684"
+    },
+    {
+      "id": "mur-doctorates-321685",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "b846b5da6cdcb16260c20fdc3d286e5b1f6ba5219158f87844e5bca5aa8588ec",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321685"
+    },
+    {
+      "id": "mur-doctorates-321686",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "033aac2eef8383b0c5bd4f53871da97c400bc4c5c16be1152e4635b7e1eb54da",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321686"
+    },
+    {
+      "id": "mur-doctorates-321687",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "ca4888137f6e10588f3683976854ec0da3a6238374aba5dacdcf7d3b326b2890",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321687"
+    },
+    {
+      "id": "mur-doctorates-321688",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "dfd518058f7009702555265a006a4cd0a7fd44bdfcf51e37ef1bb8b50b8b1519",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321688"
+    },
+    {
+      "id": "mur-doctorates-321689",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "3647a21a48d9ef07addf3565f80f29c296fd7fb69b5a46d29e0fb77779093446",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321689"
+    },
+    {
+      "id": "mur-doctorates-321690",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "6c16de4b197508009d182a3b29de66a55f7b05c5179ca2b38b6b826b9bb4024c",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321690"
+    },
+    {
+      "id": "mur-doctorates-321691",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "c5f5316c70a524edfb188e74e4997d6833d837c6f8b34429ae65c33dd8a7a160",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321691"
+    },
+    {
+      "id": "mur-doctorates-321692",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "43c739fd903fd65a53ae3a6efef6cea6890195470ff6eef33e27a04ebe8f28df",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321692"
+    },
+    {
+      "id": "mur-doctorates-321693",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "625dc0853ab9bec3b555811c55c932efdca72114e49d338cafb565187ab02ef6",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321693"
+    },
+    {
+      "id": "mur-doctorates-321694",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "92caa18b6acc741ce403528a016059e22aa05f945347121385772689c4d12b00",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321694"
+    },
+    {
+      "id": "mur-doctorates-321695",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "573d5c839f4f0831deab66bdf748c0abfd5e00c10c6cb44250ce57f9701b3c36",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321695"
+    },
+    {
+      "id": "mur-doctorates-321696",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "5e49c0e2fe3d38d9915b61330777101bfbf1533a7fdee8a06ad6a9091550d706",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321696"
+    },
+    {
+      "id": "mur-doctorates-321700",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "9b802b5ff683e9621533d2ad4b8f421897c115bf7e28187620ba5938aa69fdcf",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321700"
+    },
+    {
+      "id": "mur-doctorates-321701",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "bea9f43fca0bb7cb54dd28c15c1139244e538a13d6b2bc7286423d8ccfdc44a6",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321701"
+    },
+    {
+      "id": "mur-doctorates-321702",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "98627e0b433bdae5302c8cfeaf86942eff8221d10ef736208b4de46a68aba0c5",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321702"
+    },
+    {
+      "id": "mur-doctorates-321703",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "87c9337513a81b5afe14b4fde1254a0a33bba168526c7e38b4f6a7112111e7e0",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321703"
+    },
+    {
+      "id": "mur-doctorates-321704",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "fa7493cc1f03000cd26415cb3fece3c343c0c8608be4ff968581bbde4dc6adba",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321704"
+    },
+    {
+      "id": "mur-doctorates-321705",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "a65b733424cb6fc2ea86887fb93df55826388f9d76e2708e0020b74d40a97932",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321705"
+    },
+    {
+      "id": "mur-doctorates-321708",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "a4c44f1172eb326db8a156e6f17e2b49c9a0379bd10380c81dfb9b861f0eb9d6",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321708"
+    },
+    {
+      "id": "mur-doctorates-321709",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "bd1df4e4264dc4e18133db29841320fe27db8b59c1253c4e94c1408740ff4379",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321709"
+    },
+    {
+      "id": "mur-doctorates-321710",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "4116f88fe82f5c9c0f1ecacd2542a0457bce345540eea10af3ed9903974698bb",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321710"
+    },
+    {
+      "id": "mur-doctorates-321711",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "e6fa14ef458de06df87c0b0d6f06e41e2321ae0af213214c44f6c828286a1e06",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321711"
+    },
+    {
+      "id": "mur-doctorates-321712",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "d08403b10045de131f49013e73278585f77dc907e1f2debc1df6568855ffc79f",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321712"
+    },
+    {
+      "id": "mur-doctorates-321713",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "58fe979a31fabef3c8f3246ec73e9aedf55b39e68ddfab990ae769d82708314a",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321713"
+    },
+    {
+      "id": "mur-doctorates-321714",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "5a886085614d5addb263ad3ee5de2e5dd983e322580f62c607387b23480a6e49",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321714"
+    },
+    {
+      "id": "mur-doctorates-321715",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "0b6b468f9486a5d8ae551bc27e0e26d589446f336a489e4c66727c070a4d63cd",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321715"
+    },
+    {
+      "id": "mur-doctorates-321716",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "99b04d489ef935715a8d3b29adeabca328eded13c57612f247d9399f929d0c58",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321716"
+    },
+    {
+      "id": "mur-doctorates-321717",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "dd0b648ced4e40bf44d6aa8aa0c6cb159777eddc00d23ce43abfb4df07b7e6ce",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321717"
+    },
+    {
+      "id": "mur-doctorates-321718",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "c946871e5031fb1fc1996cf3fdb2e23de539b3830e0396775bd8eb5591d40cc7",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321718"
+    },
+    {
+      "id": "mur-doctorates-321719",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "139f8294041033160f4648918695ae1490af98b89fb62bd5005064c4a09cf1c9",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321719"
+    },
+    {
+      "id": "mur-doctorates-321720",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "c87f1d46cdb97fcbbe073155aa0940915f62862b02b39f24fe72f1ec7c8e5f88",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321720"
+    },
+    {
+      "id": "mur-doctorates-321721",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "83b5c1f345375e4b7448aced8ed1c74a2c2573a66943ad10455b44ea0ff7584e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321721"
+    },
+    {
+      "id": "mur-doctorates-321722",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "da38ba32ed086cce059eb5960b9cd751dc843d4c777b719c3dbaf6ae635abcf7",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321722"
+    },
+    {
+      "id": "mur-doctorates-321723",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "81e1f144bcdad817362c827eb54df15e5ca2c5755a5f2c2221a0a4b1137a153e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321723"
+    },
+    {
+      "id": "mur-doctorates-321724",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "602bae4a7cac3daabdf7a460f7103683f43c74ac68f3df8cfa0330381a39c146",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321724"
+    },
+    {
+      "id": "mur-doctorates-321725",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "bb576d72d328f6d62df091eab5f5d28b211b92a93f8357edcf5b79130cdb050d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321725"
+    },
+    {
+      "id": "mur-doctorates-321726",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "6ef2b0a48162bb21b2addf852de7365747f41997d9a645811c2c0d29fa831357",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321726"
+    },
+    {
+      "id": "mur-doctorates-321727",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "742cff85a2cea43d8613e385e698e31b2517848db790cdc6914895a3a8fc2b29",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321727"
+    },
+    {
+      "id": "mur-doctorates-321728",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "0227dffb2643459163b36fd3e256cde292549ced321aa4a9049fe882a195768a",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321728"
+    },
+    {
+      "id": "mur-doctorates-321729",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "ec7d9a9d38c32747cbe6e38d4f732689fae5f1125b5b6b50148c6c58975ced3d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321729"
+    },
+    {
+      "id": "mur-doctorates-321730",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "6aee4d9180498d72b898168567a2c23ac1154140a2db3bc6ca8de02ee7ec9881",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321730"
+    },
+    {
+      "id": "mur-doctorates-321731",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "236552879cb62ae02c656101b87a404507cdaaa8830f01c3ae38fcc422830874",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321731"
+    },
+    {
+      "id": "mur-doctorates-321732",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "85d783024812b2c1d37c253ab2842a7bb0ecd10b98cce72f5d2874c0ca713732",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321732"
+    },
+    {
+      "id": "mur-doctorates-321733",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "b45af3acf7bb5f32bc71af786919fadbc1a0ed91040793e81383742b67109fac",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321733"
+    },
+    {
+      "id": "mur-doctorates-321734",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "b1657e4ed8ebcf5febfbefdd287f226e3e87158a70b274099256af010bf0b985",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321734"
+    },
+    {
+      "id": "mur-doctorates-321735",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "bd78e0263cbd922daa4911dd2137ebc44d0dd9aa97260b8d47bbc5c8c662f1a7",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321735"
+    },
+    {
+      "id": "mur-doctorates-321736",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "543a70fb5236de211598094266603e17397266de5afe91cf2bf352c75c75312e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321736"
+    },
+    {
+      "id": "mur-doctorates-321737",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "e0a9b199eddde59e3a99323d5e83a93d65b922618a37a565085b16ac416f180b",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321737"
+    },
+    {
+      "id": "mur-doctorates-321738",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "01ba18c0b930d4b1d9b2c32e74f308c8375a9aee12417e0ae45b6ed4ec77cf04",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321738"
+    },
+    {
+      "id": "mur-doctorates-321739",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "cb2a1da72ec7ebe72c1d3c7b06f81f3e570b8fb2ac954457cfd1a5c1c94af9dc",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321739"
+    },
+    {
+      "id": "mur-doctorates-321740",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "9b0cd03074345803fab4d9efa4e7364ffa422c3e34751bd249ecb81543b2e8bd",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321740"
+    },
+    {
+      "id": "mur-doctorates-321741",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "4155ac15014e6b9d24d2baaf680fbc1dfcb9a9f6cc804a3101fddd3142beb58d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321741"
+    },
+    {
+      "id": "mur-doctorates-321742",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "786fcedd5f3ebfc6e021ce0e3545c0a9a7066ee40c9861a2c9db1964bd1866c6",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321742"
+    },
+    {
+      "id": "mur-doctorates-321743",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "f3995ff4fb883e3154568d34ef971f43a5c3b5c4357f52862dba6bfd566eb605",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321743"
+    },
+    {
+      "id": "mur-doctorates-321744",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "75ef3c5028de3123bfdc0de49e7f3373a894c3fe0eff7d20ea7bb2b7cb15f64b",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321744"
+    },
+    {
+      "id": "mur-doctorates-321745",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "a594ed3ec98473ac39d725c98d45353f461ddd157a8f70aeb5cad8b36fcaa807",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321745"
+    },
+    {
+      "id": "mur-doctorates-321746",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "c913d3f2b75bcdab8208cfbff192b2edfc304414d8b1f1923221f3de39c00a14",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321746"
+    },
+    {
+      "id": "mur-doctorates-321747",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "6e60a278674260dec9af6a1bc461ecae7e09b705ca41f8a7de7a36ff4debffe2",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321747"
+    },
+    {
+      "id": "mur-doctorates-321748",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "d2c5819e0e47eaec9c5a2c903e8692906b64bd269e7411192162014b92a4a88f",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321748"
+    },
+    {
+      "id": "mur-doctorates-321749",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "f5516b717968481296e8919d04b283928523baffda783a375227badef4bcff10",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321749"
+    },
+    {
+      "id": "mur-doctorates-321750",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "51664f42b6c509fa0d8579f4478c0f4238d02a526cf6e5bd1983a9f17684e372",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321750"
+    },
+    {
+      "id": "mur-doctorates-321751",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "5b32c4953f3ad4d6f0a25c3188cbcaaa978f59d4bcddc3055883ae776c92304a",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321751"
+    },
+    {
+      "id": "mur-doctorates-321752",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "9642587775fbdf52e74a454c59f939e2afff8134faaab2e9a735376afc79499f",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321752"
+    },
+    {
+      "id": "mur-doctorates-321753",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "15d4aef88c64f62893cc3f353a94de6e8e6431442e2caf6f31945ca69eda30a7",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321753"
+    },
+    {
+      "id": "mur-doctorates-321754",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "4eabca5726870c8aaa133d1567cda39047eb9f26c5dd1431d0a757463f7066a7",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321754"
+    },
+    {
+      "id": "mur-doctorates-321755",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "e9044e48e9c29c780e1efe0f21fdf3232270455ab34cbd3ca69f3e8cb73c3df2",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321755"
+    },
+    {
+      "id": "mur-doctorates-321756",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "717cb8556b1088c313d307635ff00afeead9d1060f91668dc0ceb3d2e4cf6698",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321756"
+    },
+    {
+      "id": "mur-doctorates-321757",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "599f9abfb521405e1ebb5315a5e6925643f5a73599a6c4a31ad3d2a910d84b6e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321757"
+    },
+    {
+      "id": "mur-doctorates-321758",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "55481d904571dd1eb4321eab98035045d7b0147e71034674889d8bd136440212",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321758"
+    },
+    {
+      "id": "mur-doctorates-321759",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "6eb93ed54a1e530f713d897e75981ebf058a84d5823708326ec4f6bc230da6fb",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321759"
+    },
+    {
+      "id": "mur-doctorates-321760",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "0be54c86d7bc16bfd06053f1b3701c79194e6aff7e77d3629ac4515670839500",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321760"
+    },
+    {
+      "id": "mur-doctorates-321761",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "4e47247a689992af7207f98a61c82eaa98a248cc948f2a47d09cf5781ad6d1be",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321761"
+    },
+    {
+      "id": "mur-doctorates-321762",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "b5f110c56667063af2d65a1891a556c5c270ac26f69b06a3ad43f03bd6909134",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321762"
+    },
+    {
+      "id": "mur-doctorates-321763",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "2c2e59abd0c4863fef72b764d425072d5f4d4200ea5e30957f5a6d9dd4a8a114",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321763"
+    },
+    {
+      "id": "mur-doctorates-321764",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "88645a648d020d6dbddd3b456fd4f4b08007f9068c13167a5d60ebdf8e31b666",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321764"
+    },
+    {
+      "id": "mur-doctorates-321765",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "f1efa443aff8a61f45e87b54a3111790eac2923cdbcb255996f7f40de4c0e527",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321765"
+    },
+    {
+      "id": "mur-doctorates-321766",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "57053ee40d98750602a0b66ef1dc936b253ae9721983a9a3c03f1c1f6eb7cbe0",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321766"
+    },
+    {
+      "id": "mur-doctorates-321767",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "5afa263fed6a68c55fe513123ece4d0b71849875a7f38f35aeae1f1e801880fe",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321767"
+    },
+    {
+      "id": "mur-doctorates-321768",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "64d9fe86e3531a27c70464eb52dc66ebf05d265700911664f42b2714aa2ec43d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321768"
+    },
+    {
+      "id": "mur-doctorates-321769",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "e882c9d00727b46c738f1999dd4d97f0ebd525386f7bd1754354574cb6407358",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321769"
+    },
+    {
+      "id": "mur-doctorates-321770",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "476da5c421c9efe91dc2be2d4ba68201e98657a89d29c4e274ff6506c900f4fc",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321770"
+    },
+    {
+      "id": "mur-doctorates-321771",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "9bd5395f20f4dcbfa2f9bd4e0763b9b472fbdb951b367088b354857144a50775",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321771"
+    },
+    {
+      "id": "mur-doctorates-321772",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "e6f7bf331bec3e73b8d202fb7a366ad2d5728338d64ab442d0e18069d4542621",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321772"
+    },
+    {
+      "id": "mur-doctorates-321773",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "f3a19aab9c258bfdb9061d232ab7f8b84177bf7d6a441fa149b998b35519452e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321773"
+    },
+    {
+      "id": "mur-doctorates-321774",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "04542579e58eb622307b64a3e819d1a45b317ab0e7723f0cfd6fbec27b4e4608",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321774"
+    },
+    {
+      "id": "mur-doctorates-321775",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "59417d99530b66022443056e374522e9a9ac55e1ca85d16b1fa42b178a332266",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321775"
+    },
+    {
+      "id": "mur-doctorates-321776",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "f0c74e1ccefb38c63398b3268f88faed8e9eb4a827ba4411fe680d6e677d268a",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321776"
+    },
+    {
+      "id": "mur-doctorates-321777",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "cdacd618346ee3c6ffd6893312de6af26f94fbd1ea0222e42bc4920427ba938d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321777"
+    },
+    {
+      "id": "mur-doctorates-321778",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "60e9d1947c65b9c6a718fd068b9f5cbb11a6c4a590bf600c252f5d44d77ee43c",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321778"
+    },
+    {
+      "id": "mur-doctorates-321779",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "909d9a799c42be34ac98f316e5127052c4d6d695b2d87b2d869336ab3a43a2d2",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321779"
+    },
+    {
+      "id": "mur-doctorates-321780",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "d19a8fb5f5fc6c480db91e4769dc6f4ee90fa65c2cb4afbb41c2920407204b20",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321780"
+    },
+    {
+      "id": "mur-doctorates-321781",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "12517c4bd0a89442e2ea1183c4f8856db45cdeae5e8a55a86584ddf3469c115b",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321781"
+    },
+    {
+      "id": "mur-doctorates-321782",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "a79debf316029e752571feebfe2ce6f137de3dd47e35a8b6d41f2817c13f14b8",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321782"
+    },
+    {
+      "id": "mur-doctorates-321783",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "17e31656548baa4bf7644065a8b10d94211e0fe7bbc5b1c2bf89949a0e2f089a",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321783"
+    },
+    {
+      "id": "mur-doctorates-321784",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "0e41768bcdb13643a3f6b11d98dccc413bf6b6709757b50d346ae45f43ac0b3b",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321784"
+    },
+    {
+      "id": "mur-doctorates-321832",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "2fa805aaee4d4c3499359fc893c4aefc22c20580314f581e7a3f4cfbceb08f8e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321832"
+    },
+    {
+      "id": "mur-doctorates-321833",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "891c5ea7e76cc6c747dce0eea81523efa19427351ef2c0e1b6521a5290cc168b",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321833"
+    },
+    {
+      "id": "mur-doctorates-321834",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "f1dd9daa405a68321b0856cf2121544285107511c65d1bbfe18452299aca18c0",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321834"
+    },
+    {
+      "id": "mur-doctorates-321835",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "a03e4f567409f0509d07f88a2426425786e37d700229e6a00486e197e1c04494",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321835"
+    },
+    {
+      "id": "mur-doctorates-321836",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "29936f0a6ba77fbe21d203bca5a913258b396f7038f1cdb421da9bc035e9913a",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321836"
+    },
+    {
+      "id": "mur-doctorates-321837",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "4e120e72f53ada723ab59a8e368f5a26b369e77ee0dafd65795a19ca9130aaf7",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321837"
+    },
+    {
+      "id": "mur-doctorates-321838",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "ddbd0294a54cf0a7057203ecb9227b146dd82e5f658d8bc08ebaa1e67826a0e7",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321838"
+    },
+    {
+      "id": "mur-doctorates-321839",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "17a50540c5a11901a278faeab1941f5c7f6316120729353a24e00ee567ddc049",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321839"
+    },
+    {
+      "id": "mur-doctorates-321840",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "ccd6951d329fa84aebfedb3d8f358ccafcf5ccbb0841f33156fa4acb03b4c395",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321840"
+    },
+    {
+      "id": "mur-doctorates-321841",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "2b2145a90a42032bf160f8195571993ed4ab0efd12535966d76ca2f4a44efd38",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321841"
+    },
+    {
+      "id": "mur-doctorates-321842",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "81e60957daf9f233cfc9883d207012ebc6afe1eb77ac29bfb301c9cb38e95878",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321842"
+    },
+    {
+      "id": "mur-doctorates-321843",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "3c2c37b7251196b38cb089fd33c57dc899c03b40e80df1b0bdbcae4bc9f23024",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321843"
+    },
+    {
+      "id": "mur-doctorates-321844",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "b9412e3c7a37b00897624d24e62532d8bcc1a9c464e9b4cdf66edd3cb4123b9c",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321844"
+    },
+    {
+      "id": "mur-postdoc-assignments-321666",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "e9ee1b07c4ea7e84988eae7e718e18855e9a5b0658f95352ff8d83c0402907f1",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321666"
+    },
+    {
+      "id": "mur-postdoc-assignments-321869",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "e18621d56b4bda52baf61462dc6889bb353ab8c6d4753747cfd85179a1ed5134",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321869"
+    },
+    {
+      "id": "mur-research-assignments-321660",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "c4240e7e8d87018d3d7176460b2dd71efb82dc49720e222d11ccca6b7b3fbab9",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321660"
+    },
+    {
+      "id": "mur-research-assignments-321661",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "24ceb1436de19c34f52d31b34ee93aceb41e0447ab47f9ceec9e240145adb21d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321661"
+    },
+    {
+      "id": "mur-research-assignments-321662",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "f442b83f3bfb49f21e1185d41b31217e2b01599576ecbfa7625e7dfda74d3f18",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321662"
+    },
+    {
+      "id": "mur-research-assignments-321663",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "6bfd5150565d0948b2c7a29ef4a81d89e9b541e01dc0bf527bf3b3988a17d4b4",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321663"
+    },
+    {
+      "id": "mur-research-assignments-321785",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "f2f167086746f550936bd35291c4b17bb6ad8a67d40219cc0886c5a1881f9dcb",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321785"
+    },
+    {
+      "id": "mur-research-assignments-321803",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "5a6a9a9e53b8fc43536aeb999f9658f8b3e2f63dc4d3f1d8d860db1bf134ceb9",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321803"
+    },
+    {
+      "id": "mur-research-assignments-321823",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "6712ff066195cc26e1f0839e026c584e686d7a1538225a09703a3dde44779468",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321823"
+    },
+    {
+      "id": "mur-research-assignments-321824",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "c597db13b8f5812d15d9f2db4aaad0912026ade57fa2c6138143da59fbd2c1f5",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321824"
+    },
+    {
+      "id": "mur-research-assignments-321825",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "557a48a902c5f0168509e12fbafbaa2782074d90b70b55d8589567c25be1be3c",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321825"
+    },
+    {
+      "id": "mur-research-assignments-321826",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "b77a3e5c08535dd8755aa7d5102b86ca26cf5486f6a727d5533a817e19b31142",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321826"
+    },
+    {
+      "id": "mur-research-assignments-321827",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "6b7b5eb0e04c33f42f9550bab9a69fd0d6fa6e3915ad8d906d9be5679e9aac71",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321827"
+    },
+    {
+      "id": "mur-research-assignments-321828",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "5aa220da0a60dedd4bc6a9bddf6d9fe1c26b11c2b201d807de5202c6a03382a3",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321828"
+    },
+    {
+      "id": "mur-research-assignments-321829",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "ce1291c4119b11ccff15eea0417edd377b714b18c8fcd5f352734f79e308e0b8",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321829"
+    },
+    {
+      "id": "mur-research-assignments-321830",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "7e5809ba767a1d0613899c69d3290f1d651ec19a1ebadb8ff827c09f2a6d0c88",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321830"
+    },
+    {
+      "id": "mur-research-assignments-321831",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "15c7dc8e981cf9a8c5f4942e2fb98f299ff8b5ecebd5d5cd6765796273c20db5",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321831"
+    },
+    {
+      "id": "mur-research-contracts-321809",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "3697dabaaa895ae5a4cf3aa3b2b39f2719e2f49bef6c21dc2d20a11d6854090f",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321809"
+    },
+    {
+      "id": "mur-research-contracts-321812",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "04373ab8b6407091736945bf785720f35359af99a5f10ba54c0f368fe31c0e7b",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321812"
+    },
+    {
+      "id": "mur-research-contracts-321867",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "7a793cca432ef19d60d924d6593920714e4d742b8e299f63f127f0c7580aa154",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321867"
+    },
+    {
+      "id": "mur-research-contracts-321868",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "bcccc6872dddce89c77f19773a017a7b31fd713b1bae48257b8f505024b974ba",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321868"
+    }
+  ],
+  "amountReview": {
+    "checked": "2026-12-11",
+    "omittedWithoutNumericCache": 154,
+    "officialFields": [
+      {
+        "id": "mur-research-contracts-321813",
+        "raw": "48.000 Euro",
+        "url": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321813",
+        "fields": {
+          "Importo annuale": "48000",
+          "Valuta": "Euro"
+        },
+        "label": "48.000 € annui"
+      },
+      {
+        "id": "mur-doctorates-321863",
+        "raw": "16.243 Euro",
+        "url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321863",
+        "fields": {
+          "Importo annuale": "16243",
+          "Valuta": "Euro"
+        },
+        "label": "16.243 € annui"
+      },
+      {
+        "id": "mur-postdoc-assignments-321815",
+        "raw": "47.700 Euro",
+        "url": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321815",
+        "fields": {
+          "Periodicità": "yearly",
+          "Importo annuale": "47700",
+          "Valuta": "Euro"
+        },
+        "label": "47.700 € annui"
+      },
+      {
+        "id": "mur-research-contracts-321810",
+        "raw": "28.456 Euro",
+        "url": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321810",
+        "fields": {
+          "Periodicità": "MENSILE",
+          "Importo annuale": "28.456",
+          "Valuta": "Euro"
+        },
+        "label": null
+      },
+      {
+        "id": "mur-research-contracts-321811",
+        "raw": "2.845.648 Euro",
+        "url": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321811",
+        "fields": {
+          "Periodicità": "24",
+          "Importo annuale": "2845648",
+          "Valuta": "Euro"
+        },
+        "label": null
+      },
+      {
+        "id": "mur-research-contracts-321864",
+        "raw": "34.147,78 Euro",
+        "url": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321864",
+        "fields": {
+          "Importo annuale": "34147.78",
+          "Valuta": "Euro"
+        },
+        "label": "34.147,78 € annui"
+      },
+      {
+        "id": "mur-postdoc-assignments-321666",
+        "raw": "29.162",
+        "url": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321666",
+        "fields": {
+          "Periodicità": "12 mesi"
+        },
+        "label": null
+      },
+      {
+        "id": "mur-postdoc-assignments-321869",
+        "raw": "28.456,48 Euro",
+        "url": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321869",
+        "fields": {
+          "Importo annuale": "28456.48",
+          "Valuta": "Euro"
+        },
+        "label": "28.456,48 € annui"
+      },
+      {
+        "id": "mur-research-assignments-321663",
+        "raw": "23.400",
+        "url": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321663",
+        "fields": {
+          "Periodicità": "12 mesi"
+        },
+        "label": null
+      },
+      {
+        "id": "mur-research-assignments-321785",
+        "raw": "23.400 Euro",
+        "url": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321785",
+        "fields": {
+          "Importo annuale": "23400",
+          "Valuta": "Euro"
+        },
+        "label": "23.400 € annui"
+      },
+      {
+        "id": "mur-research-assignments-321803",
+        "raw": "23.400",
+        "url": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321803",
+        "fields": {
+          "Periodicità": "12 mesi"
+        },
+        "label": null
+      },
+      {
+        "id": "mur-research-contracts-321867",
+        "raw": "34.147,78 Euro",
+        "url": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321867",
+        "fields": {
+          "Importo annuale": "34147.78",
+          "Valuta": "Euro"
+        },
+        "label": "34.147,78 € annui"
+      },
+      {
+        "id": "mur-research-contracts-321868",
+        "raw": "34.147,78 Euro",
+        "url": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321868",
+        "fields": {
+          "Importo annuale": "34147.78",
+          "Valuta": "Euro"
+        },
+        "label": "34.147,78 € annui"
+      }
+    ]
+  },
+  "copyRelease": null,
+  "block": "Historical copy module upload blocked; proposals only",
+  "previousRelease": {
+    "pr": 103,
+    "merge": "13dccfeb76263465ecc425aff86c4421e5a95925",
+    "pages": "48501151815",
+    "verified": 26
+  }
+}
