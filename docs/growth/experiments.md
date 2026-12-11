@@ -231,3 +231,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 09/12 — Nessun A/B e nessuna attribuzione SEO. Misure deterministiche: importo confermato con unità annua, un link nuovo verso l’indice da una guida esistente, URL e canonical invariati.
 
 10/12 — Nessun A/B. Check deterministico: importo annuale con valuta esplicita, omissione quando incompleto o ambiguo, link MUR e storico invariati.
+
+11/12 — Niente A/B. Regressione su centesimi, valuta assente, periodicità ambigua e segnaposto. Verificare anche la presenza del link MUR in HTML.
