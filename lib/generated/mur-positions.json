@@ -68361,6 +68361,37 @@
     "archivedAt": "2026-11-07T09:14:54.805Z"
   },
   {
+    "id": "mur-research-assignments-321922",
+    "title": ": “Sviluppo e validazione di tecniche fotografiche per il monitoraggio di frane e beni culturali”",
+    "institution": "università Sapienza di Roma",
+    "department": "Da bando ufficiale",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Ambiente, agraria e veterinaria",
+    "ssd": "GEOS-03/B - Geologia applicata",
+    "gsd": "04/GEOS-03 - GEOGRAFIA FISICA, GEOMORFOLOGIA E GEOLOGIA APPLICATA",
+    "fundingType": "Non specificato",
+    "deadline": "2026-11-06",
+    "deadlineStatus": "expired",
+    "publishedAt": "2026-10-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321922",
+    "salaryOrAmount": "28.471 Euro",
+    "duration": "24 MESI",
+    "language": "IT/EN",
+    "summary": "Il progetto di ricerca è finalizzato allo sviluppo di metodologie avanzate di fotomonitoraggio per frane e beni culturali, con particolare attenzione all’estrazione automatica di informazioni geometriche, cinematiche e morfologiche da immagini 2D multitemporali. La ricerca riguarderà algoritmi di computer vision e intelligenza artificiale per change detection, feature matching e tracking, segmentazione semantica, st...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "sviluppo e validazione tecniche fotografiche per il monitoraggio frane e beni culturali|sapienza roma|2026-11-06",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
     "id": "mur-research-assignments-318640",
     "title": "Analisi dati ecologici con particolare riferimento ai dati spaziali, modellistica macroecologica con particolare riferimento ai modelli di distribuzione (SDM e simili)",
     "institution": "SAPIENZA UNIVERSITA' DI ROMA",
@@ -102281,7 +102312,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-10T13:29:44.573Z"
+    "updatedAt": "2026-11-10T13:29:44.573Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-fixed-term-researchers-154025",
@@ -102312,7 +102344,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-10T13:29:44.573Z"
+    "updatedAt": "2026-11-10T13:29:44.573Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-professor-calls-154044",
@@ -102346,7 +102379,8 @@
       "possible_duplicate"
     ],
     "possibleDuplicateOf": "mur-professor-calls-154043",
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-319961",
@@ -102377,7 +102411,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-10T13:29:44.573Z"
+    "updatedAt": "2026-11-10T13:29:44.573Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-assignments-319732",
@@ -102408,7 +102443,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-10T13:29:44.573Z"
+    "updatedAt": "2026-11-10T13:29:44.573Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320015",
@@ -102439,7 +102475,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-10T13:29:44.573Z"
+    "updatedAt": "2026-11-10T13:29:44.573Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320007",
@@ -102470,7 +102507,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-10T13:29:44.573Z"
+    "updatedAt": "2026-11-10T13:29:44.573Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320057",
@@ -102501,7 +102539,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-10T13:29:44.573Z"
+    "updatedAt": "2026-11-10T13:29:44.573Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-fixed-term-researchers-154125",
@@ -102532,7 +102571,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-fixed-term-researchers-154126",
@@ -102563,7 +102603,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-fixed-term-researchers-154127",
@@ -102594,7 +102635,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-fixed-term-researchers-154128",
@@ -102625,7 +102667,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-professor-calls-154043",
@@ -102659,7 +102702,8 @@
     "possibleDuplicateSourceIds": [
       "mur-professor-calls-154044"
     ],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-professor-calls-154045",
@@ -102690,7 +102734,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-assignments-320055",
@@ -102721,7 +102766,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-assignments-320060",
@@ -102752,7 +102798,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-assignments-320106",
@@ -102783,7 +102830,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320095",
@@ -102814,7 +102862,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-320585",
@@ -102845,7 +102894,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-19T14:27:25.727Z"
+    "updatedAt": "2026-11-19T14:27:25.727Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-320586",
@@ -102876,7 +102926,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-19T14:27:25.727Z"
+    "updatedAt": "2026-11-19T14:27:25.727Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-320588",
@@ -102907,7 +102958,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-19T14:27:25.727Z"
+    "updatedAt": "2026-11-19T14:27:25.727Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320523",
@@ -102938,7 +102990,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-19T14:27:25.727Z"
+    "updatedAt": "2026-11-19T14:27:25.727Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-320587",
@@ -102969,7 +103022,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-20T14:02:15.539Z"
+    "updatedAt": "2026-11-20T14:02:15.539Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-320589",
@@ -103000,7 +103054,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-20T14:02:15.539Z"
+    "updatedAt": "2026-11-20T14:02:15.539Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-320590",
@@ -103031,7 +103086,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-20T14:02:15.539Z"
+    "updatedAt": "2026-11-20T14:02:15.539Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-320591",
@@ -103062,7 +103118,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-20T14:02:15.539Z"
+    "updatedAt": "2026-11-20T14:02:15.539Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-320592",
@@ -103093,7 +103150,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-20T14:02:15.539Z"
+    "updatedAt": "2026-11-20T14:02:15.539Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-320593",
@@ -103124,7 +103182,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-20T14:02:15.539Z"
+    "updatedAt": "2026-11-20T14:02:15.539Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-320595",
@@ -103155,7 +103214,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-20T14:02:15.539Z"
+    "updatedAt": "2026-11-20T14:02:15.539Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320644",
@@ -103186,7 +103246,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-20T14:02:15.539Z"
+    "updatedAt": "2026-11-20T14:02:15.539Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-fixed-term-researchers-154707",
@@ -103219,7 +103280,8 @@
     "reviewReasons": [
       "generic_title"
     ],
-    "updatedAt": "2026-11-24T15:55:06.012Z"
+    "updatedAt": "2026-11-24T15:55:06.012Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-fixed-term-researchers-154709",
@@ -103252,7 +103314,8 @@
     "reviewReasons": [
       "generic_title"
     ],
-    "updatedAt": "2026-11-24T15:55:06.012Z"
+    "updatedAt": "2026-11-24T15:55:06.012Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-320900",
@@ -103283,7 +103346,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-assignments-320792",
@@ -103314,7 +103378,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-assignments-320793",
@@ -103345,7 +103410,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-assignments-320795",
@@ -103376,7 +103442,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-assignments-320796",
@@ -103407,7 +103474,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-assignments-320801",
@@ -103438,7 +103506,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-assignments-320920",
@@ -103469,7 +103538,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320803",
@@ -103502,7 +103572,8 @@
     "reviewReasons": [
       "generic_institution"
     ],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320804",
@@ -103535,7 +103606,8 @@
     "reviewReasons": [
       "generic_institution"
     ],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320806",
@@ -103568,7 +103640,8 @@
     "reviewReasons": [
       "generic_institution"
     ],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320807",
@@ -103601,7 +103674,8 @@
     "reviewReasons": [
       "generic_institution"
     ],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320808",
@@ -103632,7 +103706,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320860",
@@ -103663,7 +103738,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320861",
@@ -103694,7 +103770,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-25T15:37:39.423Z"
+    "updatedAt": "2026-11-25T15:37:39.423Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-321148",
@@ -103727,7 +103804,8 @@
     "reviewReasons": [
       "multiple_scientific_sectors"
     ],
-    "updatedAt": "2026-11-30T16:57:15.818Z"
+    "updatedAt": "2026-11-30T16:57:15.818Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-321143",
@@ -103758,7 +103836,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-12-05T10:48:48.861Z"
+    "updatedAt": "2026-12-05T10:48:48.861Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-assignments-320714",
@@ -103789,7 +103868,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-30T16:57:15.818Z"
+    "updatedAt": "2026-11-30T16:57:15.818Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-assignments-321064",
@@ -103820,7 +103900,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-30T16:57:15.818Z"
+    "updatedAt": "2026-11-30T16:57:15.818Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320785",
@@ -103851,7 +103932,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-30T16:57:15.818Z"
+    "updatedAt": "2026-11-30T16:57:15.818Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320884",
@@ -103882,7 +103964,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-30T16:57:15.818Z"
+    "updatedAt": "2026-11-30T16:57:15.818Z",
+    "archivedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-assignments-319850",
@@ -106457,6 +106540,37 @@
     "confidenceScore": 0.95,
     "reviewReasons": [],
     "updatedAt": "2026-12-01T23:54:36.519Z"
+  },
+  {
+    "id": "mur-professor-calls-155270",
+    "title": "Procedura selettiva per la copertura di n. 1 posto di Professore Associato mediante chiamata ai sensi dell'art. 18, comma 1, della legge n. 240/2010.",
+    "institution": "Università degli Studi Roma Tre",
+    "department": "Da bando ufficiale",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Professore II fascia",
+    "professorRank": "Professore II fascia",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "MATH-05/A - Analisi numerica",
+    "gsd": "01/MATH-05 - ANALISI NUMERICA",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-11",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-11-27",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155270",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Professore II fascia presso Università degli Studi Roma Tre nel settore MATH-05/A - Analisi numerica. Scadenza per le candidature: 11 dicembre 2026.",
+    "requirements": [
+      "Requisiti soggettivi per l'ammissione alla procedura: possono partecipare. a) i candidati che abbiano conseguito l'idoneità ai sensi della legge n. 210/1998 per la fascia dei professori associati, limitatamente al periodo di durata della stessa; b) i professori di seconda fascia già in servizio; c) studiosi stabilmente impegnati all'estero in attività di ricerca o insegnamento a livello universitario in posizione di livello pari a quello della seconda fascia, sulla base delle tabelle di corrispondenza definite dal Ministero d) gli studiosi in possesso dell'abilitazione scientifica nazionale di cui all'art. 16 della legge n. 240/2010 per il settore concorsuale ovvero per uno dei settori concorsuali riconpresi nel medesimo macrosettore e per le funzioni oggetto della procedura stessa, ovvero per funzioni superiori purché non già titolari delle medesime funzioni superiori."
+    ],
+    "dedupeKey": "procedura selettiva per la copertura n 1 posto professore associato mediante chiamata ai sensi dell art 18 comma 1 legge n 240 2010|studi roma tre|2026-12-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-319942",
@@ -113279,6 +113393,99 @@
     "updatedAt": "2026-12-04T05:58:58.744Z"
   },
   {
+    "id": "mur-research-assignments-321917",
+    "title": "Quantificazione biofisica del capitale naturale di habitat marino-costieri, valutazione della sostenibilità di attività antropiche e dei relativi impatti, con particolare riferimento alla subacquea ricreativa",
+    "institution": "Università degli Studi di Genova",
+    "department": "Da bando ufficiale",
+    "location": "Genova",
+    "region": "Liguria",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Biologia, biotech e farmacia",
+    "ssd": "BIOS-05/A - Ecologia",
+    "gsd": "05/BIOS-05 - ECOLOGIA",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-18",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-11-26",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321917",
+    "salaryOrAmount": "27.923 Euro",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Le attività di ricerca saranno realizzate nell’ambito del progetto NEPTUNE EVOLUTION – PatrimoNio natUralE sommerso e gesTione sosteNibile della subacquEa ricreativa – EVOLUTION e riguarderanno la raccolta, il trattamento e l’elaborazione di dati volti alla stima del capitale naturale degli habitat marino-costieri, all’analisi delle sue variazioni anche in relazione agli effetti dei cambiamenti climatici, nonché all...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "quantificazione biofisica capitale naturale habitat marino costieri valutazione sostenibilita attivita antropiche e dei relativi impatti con particolare riferimento alla subacquea ricreativa|studi genova|2026-12-18",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-research-assignments-321919",
+    "title": "Sintesi di materiali a luminescenza persistente",
+    "institution": "Università degli Studi di Genova",
+    "department": "Da bando ufficiale",
+    "location": "Genova",
+    "region": "Liguria",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "CHEM-02/A - Chimica fisica",
+    "gsd": "03/CHEM-02 - CHIMICA FISICA",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-18",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-11-26",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321919",
+    "salaryOrAmount": "30.716 Euro",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Il progetto di ricerca di ricerca prevede la sintesi di materiali sia in forma bulk che nanocristallina a luminescenza persistente e la successiva caratterizzazione tramite tecnico chimico-fisiche (diffrazione a raggi X, misure di luminescenza, microscopia elettronica). Lo studio sarà volto all’ottimizzazione della durata dell’emissione andando a modificare condizione di sintesi, la stechiometria e gli elementi drog...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "sintesi materiali a luminescenza persistente|studi genova|2026-12-18",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-research-assignments-321920",
+    "title": "Sviluppo di soluzioni basate sull’Intelligenza Artificiale per il rilevamento di cyber attacchi in ambito industriale",
+    "institution": "Università degli Studi di Genova",
+    "department": "Da bando ufficiale",
+    "location": "Genova",
+    "region": "Liguria",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Ingegneria, informatica e AI",
+    "ssd": "IINF-03/A - Telecomunicazioni",
+    "gsd": "09/IINF-03 - TELECOMUNICAZIONI",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-18",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-11-30",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321920",
+    "salaryOrAmount": "27.923 Euro",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Studio, definizione e sviluppo di tecniche avanzate basate sull’Intelligenza Artificiale per il rilevamento di cyber attacchi e anomalie in ambito industriale.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "sviluppo soluzioni basate sull intelligenza artificiale per il rilevamento cyber attacchi in ambito industriale|studi genova|2026-12-18",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
     "id": "mur-doctorates-320521",
     "title": "DESIGN E TECNOLOGIE DIGITALI PER IL PATRIMONIO CULTURALE",
     "institution": "ISIA di Pescara",
@@ -116754,6 +116961,132 @@
     "updatedAt": "2026-12-10T20:54:46.517Z"
   },
   {
+    "id": "mur-research-assignments-321787",
+    "title": "Programma di ricerca: Percezione delle Macchine e Sistemi Intelligenti",
+    "institution": "Istituto di Sistemi e Tecnologie Industriali Intelligenti per il Manifatturiero Avanzato - STIIMA CNR",
+    "department": "Da bando ufficiale",
+    "location": "Bari",
+    "region": "Puglia",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Ingegneria, informatica e AI",
+    "ssd": "-",
+    "gsd": "09/IINF-05 - SISTEMI DI ELABORAZIONE DELLE INFORMAZIONI",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-21",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-10",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321787",
+    "salaryOrAmount": "29.000 Euro",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Attività di ricerca finalizzate alla progettazione, implementazione e validazione di sistemi avanzati di percezione e intelligenza artificiale per il controllo qualità automatizzato. Tali attività comprenderanno l'impiego di sistemi di visione 2D/3D per valutare la geometria, la morfologia e l'integrità dei prodotti, nonché il recupero della loro forma a seguito dei processi di lavorazione. Definizione di procedure...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "programma ricerca percezione macchine e sistemi intelligenti|istituto sistemi e tecnologie industriali intelligenti per il manifatturiero avanzato stiima cnr|2026-12-21",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-research-assignments-321903",
+    "title": "Med-AgriPlast-Ridurre l'impatto della plasticoltura sulle risorse idriche e rafforzare la resilienza dell'agricoltura mediterranea .",
+    "institution": "Politecnico di Bari",
+    "department": "Da bando ufficiale",
+    "location": "Bari",
+    "region": "Piemonte",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "CHEM-06/A - Fondamenti chimici delle tecnologie",
+    "gsd": "03/CHEM-06 - FONDAMENTI CHIMICI DELLE TECNOLOGIE",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-21",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-10",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321903",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Il progetto in cui si inserisce l’incarico è Med l'impatto della plasticoltura sulle risorse idriche e rafforzare la resilienza dell'agricoltura mediterranea Il progetto Med-AgriPlast è un'iniziativa di ricerca e innovazione internazionale finanziata nell'ambito della PRIMA Partnership (Programma per la Ricerca e l'Innovazione nell'Are finanziata dall'Unione Europea. L'obiettivo principale del progetto è ridurre l'i...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "med agriplast ridurre l impatto plasticoltura sulle risorse idriche e rafforzare la resilienza dell agricoltura mediterranea|politecnico bari|2026-12-21",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-research-assignments-321905",
+    "title": "Titolo: PIANIFICO – PIANIFIcazione Chirurgica, prOduzione efficiente di protesi custom made e monitoraggio domiciliare con sistemi IoT.",
+    "institution": "Politecnico di Bari",
+    "department": "Da bando ufficiale",
+    "location": "Bari",
+    "region": "Lazio",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Ingegneria, informatica e AI",
+    "ssd": "IIND-04/A - Tecnologie e sistemi di lavorazione",
+    "gsd": "09/IIND-04 - TECNOLOGIE E SISTEMI DI LAVORAZIONE",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-21",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-10",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321905",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Il progetto PIANIFICO mira a sviluppare un Centro Servizi Protesi Avanzate per supportare la progettazione, la produzione e l’impianto di protesi oromaxillofacciali personalizzate, integrando sistemi di supporto alle decisioni (DSS) e tecnologie IoT per il monitoraggio post-operatorio. Il Politecnico di Bari è responsabile dello studio e dello sviluppo di processi innovativi per la produzione di protesi custom\u0002made,...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "titolo pianifico pianificazione chirurgica produzione efficiente protesi custom made e monitoraggio domiciliare con sistemi iot|politecnico bari|2026-12-21",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-postdoc-assignments-321912",
+    "title": "Progettazione e verifica dei sistemi di filtraggio sismico di Einstein Telescope.",
+    "institution": "INFN - Istituto Nazionale di Fisica Nucleare",
+    "department": "Da bando ufficiale",
+    "location": "Frascati",
+    "region": "Umbria",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Altro / interdisciplinare",
+    "ssd": "-",
+    "gsd": "09/IINF-04 - AUTOMATICA\n01/MATH-04 - FISICA MATEMATICA\n02/PHYS-01 - FISICA SPERIMENTALE DELLE INTERAZIONI FONDAMENTALI E APPLICAZIONI\n01/INFO-01 - INFORMATICA",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-21",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-11",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321912",
+    "salaryOrAmount": "38.531 Euro",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Bando n. 2 9 4 1 6 /2026 per il conferimento di n. 1 incarico post-doc per ricerca tecnologica, di Fascia 3 presso la Sezione di Perugia dell'INFN.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "progettazione e verifica dei sistemi filtraggio sismico einstein telescope|infn istituto nazionale fisica nucleare|2026-12-21",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.83,
+    "reviewReasons": [
+      "multiple_scientific_sectors"
+    ],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
     "id": "mur-postdoc-assignments-319446",
     "title": "BANDO PER INCARICO POST DOC - ID 133/2026 - n. 1 incarico per",
     "institution": "SAPIENZA Università di Roma",
@@ -117377,6 +117710,99 @@
     "confidenceScore": 0.95,
     "reviewReasons": [],
     "updatedAt": "2026-12-10T20:54:46.517Z"
+  },
+  {
+    "id": "mur-research-assignments-321804",
+    "title": "Approfondimento e sviluppo di componenti per batterie post Litio-ione - Rif. 133/26/IR",
+    "institution": "Politecnico di Torino",
+    "department": "Da bando ufficiale",
+    "location": "Torino",
+    "region": "Piemonte",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "CHEM-06/A - Fondamenti chimici delle tecnologie",
+    "gsd": "03/CHEM-06 - FONDAMENTI CHIMICI DELLE TECNOLOGIE",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-22",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-11",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321804",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Il progetto di ricerca è finalizzato allo sviluppo e alla caratterizzazione di materiali e componenti innovativi per batterie post-litio-ione, con l'obiettivo di superare le principali limitazioni legate alla cinetica delle reazioni elettrochimiche, alla reversibilità dei processi di carica e scarica e alla stabilità degli elettrodi e degli elettroliti. L'attività prevede lo studio di materiali catalitici, tra cui m...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "approfondimento e sviluppo componenti per batterie post litio ione rif 133 26 ir|politecnico torino|2026-12-22",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-research-assignments-321805",
+    "title": "Sviluppo di metodi di calcolo parallelo per la dinamica strutturale nonlineare - Rif. 134/26/IR",
+    "institution": "Politecnico di Torino",
+    "department": "Da bando ufficiale",
+    "location": "Torino",
+    "region": "Piemonte",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Ingegneria, informatica e AI",
+    "ssd": "IIND-03/A - Progettazione meccanica e costruzione di macchine",
+    "gsd": "09/IIND-03 - PROGETTAZIONE INDUSTRIALE, COSTRUZIONI MECCANICHE E METALLURGIA",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-22",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-11",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321805",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Il progetto mira a sviluppare metodi di calcolo parallelo per la previsione della risposta forzata di strutture con nonlinearità di contatto, quali dischi palettati con giunti ad attrito. Partendo dal metodo FETI (Finite Element Tearing and Interconnecting) si combineranno decomposizione di domini e Harmonic Balance Method per suddividere modelli FE di grandi dimensioni in sottodomini risolti in parallelo. Le attivi...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "sviluppo metodi calcolo parallelo per la dinamica strutturale nonlineare rif 134 26 ir|politecnico torino|2026-12-22",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-research-assignments-321807",
+    "title": "Data analysis sistemi di produzione, trasporto e distribuzione di idrogeno verde - Rif. 135/26/IR",
+    "institution": "Politecnico di Torino",
+    "department": "Da bando ufficiale",
+    "location": "Torino",
+    "region": "Piemonte",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Ingegneria, informatica e AI",
+    "ssd": "IIND-07/A - Fisica tecnica industriale",
+    "gsd": "09/IIND-07 - FISICA TECNICA E INGEGNERIA NUCLEARE",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-22",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-11",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321807",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Il progetto di ricerca prevede l’analisi dei dati raccolti durante una sperimentazione sulla produzione di idrogeno, sulla sua miscelazione con gas naturale e sulla successiva immissione nella rete di distribuzione. L’attività sarà finalizzata a caratterizzare le prestazioni del sistema e a valutare l’influenza delle condizioni operative sulle diverse fasi del processo.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "data analysis sistemi produzione trasporto e distribuzione idrogeno verde rif 135 26 ir|politecnico torino|2026-12-22",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-postdoc-assignments-320724",
@@ -120293,6 +120719,132 @@
     "updatedAt": "2026-12-10T20:54:46.517Z"
   },
   {
+    "id": "mur-research-assignments-321904",
+    "title": "Modelli di allocazione dei dati per la distribuzione dei task su dispositivi edge in scenari di edge-cloud continuum, con applicazione al Polo dell’Innovazione DataLab",
+    "institution": "Dipartimento di Ingegneria dell'Innovazione - Università del Salento",
+    "department": "Da bando ufficiale",
+    "location": "73100",
+    "region": "Italia",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Ingegneria, informatica e AI",
+    "ssd": "-",
+    "gsd": "09/IINF-05 - SISTEMI DI ELABORAZIONE DELLE INFORMAZIONI",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-28",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-10",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321904",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "L’incarico è finalizzato all’introduzione dell’incaricata/o alla ricerca e all’innovazione, sotto la supervisione della tutor, sui temi dell’allocazione dei dati e della distribuzione dei task computazionali in architetture edge-cloud, di interesse per il progetto ECHO TWIN NET.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "modelli allocazione dei dati per la distribuzione dei task su dispositivi edge in scenari edge cloud continuum con applicazione al polo dell innovazione datalab|dipartimento ingegneria dell innovazione salento|2026-12-28",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.83,
+    "reviewReasons": [
+      "unknown_region"
+    ],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-research-assignments-321907",
+    "title": "Rendere le scelte alimentari sane e sostenibili più facili, pratiche e accessibili nella vita quotidiana durante la gravidanza.",
+    "institution": "Università di Parma",
+    "department": "Da bando ufficiale",
+    "location": "Parma",
+    "region": "Emilia-Romagna",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Medicina e salute",
+    "ssd": "MEDS-08/C - Scienza dell'alimentazione e delle tecniche dietetiche applicate",
+    "gsd": "06/MEDS-08 - ENDOCRINOLOGIA, NEFROLOGIA E SCIENZE DELL'ALIMENTAZIONE E DEL BENESSERE",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-28",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-10",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321907",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Molte famiglie affrontano quotidianamente ostacoli nel tentativo di mangiare sano, come la mancanza di tempo, l'accesso limitato a prodotti freschi locali, i prezzi del cibo, la mancanza di pianificazione, la scarsa dimestichezza in cucina o informazioni nutrizionali poco chiare. La gravidanza e la prima genitorialità sono momenti in cui molte famiglie sono particolarmente motivate a migliorare le proprie abitudini....",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "rendere le scelte alimentari sane e sostenibili piu facili pratiche e accessibili nella vita quotidiana durante la gravidanza|parma|2026-12-28",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-postdoc-assignments-321884",
+    "title": "Riqualificazione e potenziamento delle competenze per territori sostenibili e intelligenti nell'ecosistema europeo della viticoltura e delle bevande",
+    "institution": "Università degli Studi di Perugia",
+    "department": "Da bando ufficiale",
+    "location": "Perugia",
+    "region": "Umbria",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Ambiente, agraria e veterinaria",
+    "ssd": "AGRI-03/A - Arboricoltura generale e coltivazioni arboree",
+    "gsd": "07/AGRI-03 - SCIENZE E TECNOLOGIE DEI SISTEMI ARBOREI E FORESTALI",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-28",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-09",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321884",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Il progetto europeo REWINE promuove l'innovazione, la sostenibilità e la transizione digitale nei settori della viticoltura, delle bevande e dell'enoturismo, attraverso una rete di sei Centri di Eccellenza per la Formazione Professionale. Le attività di ricerca riguarderanno l'analisi dei fabbisogni formativi e delle competenze emergenti net settore vitivinicolo, con particolare attenzione ai cambiamenti climatici,...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "riqualificazione e potenziamento competenze per territori sostenibili e intelligenti nell ecosistema europeo viticoltura e bevande|studi perugia|2026-12-28",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-postdoc-assignments-321886",
+    "title": "Validazione biologica di nanoparticelle lipidiche con derivati degli acidi biliari per il veicolamento di mRNA in modelli epatici rilevanti per il carcinoma epatocellulare",
+    "institution": "Università degli Studi di Perugia",
+    "department": "Da bando ufficiale",
+    "location": "Perugia",
+    "region": "Umbria",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Medicina e salute",
+    "ssd": "MEDS-10/A - Gastroenterologia",
+    "gsd": "06/MEDS-10 - GASTROENTEROLOGIA, MALATTIE INFETTIVE E MALATTIE CUTANEE",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-28",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-09",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321886",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Nell’ambito dell’attività IMPACT WP1A4, l’incarico riguarda la caratterizzazione biologica dei prototipi di nanoparticelle lipidiche contenenti derivati degli acidi biliari, selezionati con il Dipartimento di Farmacia di UNINA. Saranno valutate la captazione cellulare, l’espressione della proteina codificata dall’mRNA e la tollerabilità in diverse popolazioni cellulari epatiche. Le formulazioni prioritarie saranno s...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "validazione biologica nanoparticelle lipidiche con derivati acidi biliari per il veicolamento mrna in modelli epatici rilevanti per il carcinoma epatocellulare|studi perugia|2026-12-28",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
     "id": "mur-research-contracts-319552",
     "title": "Punti razionali e gruppi fondamentali",
     "institution": "Università di Pisa - Dipartimento di Matematica",
@@ -121615,6 +122167,103 @@
     "confidenceScore": 0.95,
     "reviewReasons": [],
     "updatedAt": "2026-12-09T18:59:07.599Z"
+  },
+  {
+    "id": "mur-research-assignments-321913",
+    "title": "Progettazione e sviluppo di sistemi per la federazione di data center: architettura federata, orchestrazione dei servizi e monitoraggio.",
+    "institution": "INFN - Istituto Nazionale di Fisica Nucleare",
+    "department": "Da bando ufficiale",
+    "location": "Frascati",
+    "region": "Puglia",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "-",
+    "gsd": "02/PHYS-01 - FISICA SPERIMENTALE DELLE INTERAZIONI FONDAMENTALI E APPLICAZIONI",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-31",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-11",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321913",
+    "salaryOrAmount": "28.500 Euro",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Bando n. 2 9 4 0 8 /2026 per il conferimento di n. 1 incarico di ricerca tecnologica di Fascia 3 presso la Sezione di Bari dell'INFN.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "progettazione e sviluppo sistemi per la federazione data center architettura federata orchestrazione dei servizi e monitoraggio|infn istituto nazionale fisica nucleare|2026-12-31",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-postdoc-assignments-321909",
+    "title": "Supporto alla gestione del progetto, della qualità e dei rapporti con le aziende e il settore privato.",
+    "institution": "INFN - Istituto Nazionale di Fisica Nucleare",
+    "department": "Da bando ufficiale",
+    "location": "Frascati",
+    "region": "Umbria",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Altro / interdisciplinare",
+    "ssd": "-",
+    "gsd": "12/GIUR-06 - DIRITTO AMMINISTRATIVO E PUBBLICO\n12/GIUR-01 - DIRITTO PRIVATO\n12/GIUR-12 - DIRITTO PROCESSUALE CIVILE\n13/ECON-06 - ECONOMIA AZIENDALE\n13/ECON-07 - ECONOMIA E GESTIONE DELLE IMPRESE\n09/IEGE-01 - INGEGNERIA ECONOMICO-GESTIONALE\n13/ECON-03 - SCIENZA DELLE FINANZE\n14/GSPS-02 - SCIENZA POLITICA\n14/GSPS-08 - SOCIOLOGIA DEI PROCESSI ECONOMICI, DEL LAVORO, DELL'AMBIENTE E DEL TERRITORIO\n03/CHEM-08 - TECNOLOGIA, SOCIOECONOMIA E NORMATIVA DEI MEDICINALI E DEI PRODOTTI PER IL BENESSERE E PER LA SALUTE",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-31",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-11",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321909",
+    "salaryOrAmount": "38.531 Euro",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Bando n. 2 9 4 1 3 /2026 per il conferimento di n. 1 incarico post-doc per ricerca tecnologica, di Fascia 3 presso la Sezione di Perugia dell'INFN.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "supporto alla gestione progetto qualita e dei rapporti con le aziende e il settore privato|infn istituto nazionale fisica nucleare|2026-12-31",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.83,
+    "reviewReasons": [
+      "multiple_scientific_sectors"
+    ],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-postdoc-assignments-321910",
+    "title": "Attività di data Steward per i dati di MITI e quelli di Einstein Telescope Italia.",
+    "institution": "INFN - Istituto Nazionale di Fisica Nucleare",
+    "department": "Da bando ufficiale",
+    "location": "Frascati",
+    "region": "Umbria",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Altro / interdisciplinare",
+    "ssd": "-",
+    "gsd": "03/CHEM-02 - CHIMICA FISICA\n09/IIET-01 - ELETTROTECNICA\n01/MATH-04 - FISICA MATEMATICA\n02/PHYS-01 - FISICA SPERIMENTALE DELLE INTERAZIONI FONDAMENTALI E APPLICAZIONI\n01/INFO-01 - INFORMATICA",
+    "fundingType": "Non specificato",
+    "deadline": "2026-12-31",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-11",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321910",
+    "salaryOrAmount": "38.531 Euro",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Bando n. 2 9 4 1 4 /2026 per il conferimento di n. 1 incarico post-doc per ricerca tecnologica, di Fascia 3 presso la Sezione di Perugia dell'INFN.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "attivita data steward per i dati miti e quelli einstein telescope italia|infn istituto nazionale fisica nucleare|2026-12-31",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.83,
+    "reviewReasons": [
+      "multiple_scientific_sectors"
+    ],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-research-contracts-319332",
@@ -124069,6 +124718,231 @@
     "updatedAt": "2026-12-10T20:54:46.517Z"
   },
   {
+    "id": "mur-fixed-term-researchers-155293",
+    "title": "MOSTFUN – Monitoring Strategies and Tools to address knowledge gaps on aquatic FUNgal biodiversity",
+    "institution": "CNR Istituto di Ricerca Sulle Acque",
+    "department": "Da bando ufficiale",
+    "location": "Verbania",
+    "region": "Italia",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Biologia, biotech e farmacia",
+    "ssd": "-",
+    "gsd": "05/BIOS-05 - ECOLOGIA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-09",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-10",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155293",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Indagini morfo-molecolari relative alla diversità conservazione della biodiversità fungina acquatica, terrestre e sotterranea, inclusi riconoscimenti tassonomici, analisi di dati di metagenomica di microfunghi, conservazione di isolati microfungini e valorizzazione proteomica degli estratti dei suddetti",
+    "requirements": [
+      "Diploma di laurea in 6/S Biologia oppure LM-6 Biologia; ovvero Diplomi di Laurea (vecchio ordinamento) equiparati alle predette classi di laurea, ai sensi del Decreto interministeriale 9/7/2009 e successive integrazioni. Saranno inoltre ammessi i titoli di studio dichiarati equipollenti dalla normativa vigente"
+    ],
+    "dedupeKey": "mostfun monitoring strategies tools to address knowledge gaps on aquatic fungal biodiversity|cnr istituto ricerca sulle acque|2027-01-09",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.83,
+    "reviewReasons": [
+      "unknown_region"
+    ],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-postdoc-assignments-321883",
+    "title": "Trascrizione, collazione, ed edizione critica di commenti e glosse all’Eneide",
+    "institution": "Dipartimento di Scienze dell'Antichità",
+    "department": "Da bando ufficiale",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Filosofia, storia, lingue e pedagogia",
+    "ssd": "LATI-01/A - Lingua e letteratura latina",
+    "gsd": "10/LATI-01 - LINGUA E LETTERATURA LATINA",
+    "fundingType": "ERC",
+    "deadline": "2027-01-09",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-10",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321883",
+    "salaryOrAmount": "2.845.648 Euro",
+    "duration": "12",
+    "language": "IT/EN",
+    "summary": "Trascrizione e collazione delle glosse e commenti ad alcuni libri dell’Eneide (integrale per i testimoni sino al X secolo, a campione per loci selecti nei testimoni umanistici). Edizione critica (a stampa e digitale) dei testi analizzati. In tutte le fasi della ricerca saranno impiegati i software Classical Text Editor e Cadmus. È prevista una sperimentazione di trascrizione semiautomatica con software eScriptorium.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "trascrizione collazione ed edizione critica commenti e glosse all eneide|dipartimento scienze dell antichita|2027-01-09",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155290",
+    "title": "1 Ricercatore a tempo determinato in Tenure Track (RTT)",
+    "institution": "Sapienza Università di Roma",
+    "department": "Da bando ufficiale",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Economia, diritto e politica",
+    "ssd": "GSPS-05/A - Sociologia generale",
+    "gsd": "14/GSPS-05 - SOCIOLOGIA GENERALE",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-10",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-01",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155290",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Procedura selettiva di chiamata per n. 1 posto di Ricercatore a tempo determinato in Tenure Track (RTT) indetta ai sensi dell’art. 24, c. 3, della L. 30 dicembre 2010, n. 240 - cod. concorso 2026RTTA013",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "1 ricercatore a tempo determinato in tenure track rtt|sapienza roma|2027-01-10",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155291",
+    "title": "1 Ricercatore a tempo determinato in Tenure Track (RTT)",
+    "institution": "Sapienza Università di Roma",
+    "department": "Da bando ufficiale",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Medicina e salute",
+    "ssd": "MEDS-14/C - Urologia",
+    "gsd": "06/MEDS-14 - CHIRURGIA PLASTICA E RICOSTRUTTIVA, CHIRURGIA PEDIATRICA E INFANTILE E UROLOGIA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-10",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-01",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155291",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Procedura selettiva di chiamata per n. 1 posto di Ricercatore a tempo determinato in Tenure Track (RTT) indetta ai sensi dell’art. 24, c. 3, della L. 30 dicembre 2010, n. 240 - cod. concorso 2026RTTA019",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "1 ricercatore a tempo determinato in tenure track rtt|sapienza roma|2027-01-10",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155292",
+    "title": "1 Ricercatore a tempo determinato in Tenure Track (RTT)",
+    "institution": "Sapienza Università di Roma",
+    "department": "Da bando ufficiale",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Biologia, biotech e farmacia",
+    "ssd": "BIOS-07/A - Biochimica",
+    "gsd": "05/BIOS-07 - BIOCHIMICA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-10",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-01",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155292",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Procedura selettiva di chiamata per n. 1 posto di Ricercatore a tempo determinato in Tenure Track (RTT) indetta ai sensi dell’art. 24, c. 3, della L. 30 dicembre 2010, n. 240 - cod. concorso 2026RTTA020",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "1 ricercatore a tempo determinato in tenure track rtt|sapienza roma|2027-01-10",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "possibleDuplicateSourceIds": [
+      "mur-fixed-term-researchers-155294"
+    ],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155294",
+    "title": "1 Ricercatore a tempo determinato in Tenure Track (RTT)",
+    "institution": "Sapienza Università di Roma",
+    "department": "Da bando ufficiale",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Biologia, biotech e farmacia",
+    "ssd": "BIOS-07/A - Biochimica",
+    "gsd": "05/BIOS-07 - BIOCHIMICA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-10",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-01",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155294",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Procedura selettiva di chiamata per n. 1 posto di Ricercatore a tempo determinato in Tenure Track (RTT) indetta ai sensi dell’art. 24, c. 3, della L. 30 dicembre 2010, n. 240 - cod. concorso 2026RTTA021",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "1 ricercatore a tempo determinato in tenure track rtt|sapienza roma|2027-01-10",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.71,
+    "reviewReasons": [
+      "possible_duplicate"
+    ],
+    "possibleDuplicateOf": "mur-fixed-term-researchers-155292",
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-research-contracts-321906",
+    "title": "CONCORSO A N. 1 CONTRATTO DI RICERCA, GRUPPO 13/ECON-09 ECONOMIA DEGLI INTERMEDIARI FINANZIARI E FINANZA AZIENDALE, CENTRO IGIER, UNIVERSITÀ COMMERCIALE “LUIGI BOCCONI” DI MILANO",
+    "institution": "Bocconi University",
+    "department": "Da bando ufficiale",
+    "location": "Milano",
+    "region": "Lombardia",
+    "positionType": "Contratto di ricerca",
+    "professorRank": "",
+    "discipline": "Economia, diritto e politica",
+    "ssd": "ECON-09/A - Finanza aziendale",
+    "gsd": "13/ECON-09 - ECONOMIA DEGLI INTERMEDIARI FINANZIARI E FINANZA AZIENDALE",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-10",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-11",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321906",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Il progetto studia il ruolo della memoria nelle decisioni finanziarie per capire perché gli scostamenti dalla scelta razionale varino tra investitori, contesti e periodi. L’obiettivo è verificare quali meccanismi della memoria, osservati in studi su piccola scala, operino anche nei mercati reali. Il progetto combina tre metodi: analisi con modelli linguistici (LLM) di milioni di conversazioni tra investitori collega...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "concorso a n 1 contratto ricerca gruppo 13 econ 09 economia intermediari finanziari e finanza aziendale centro igier commerciale luigi bocconi milano|bocconi|2027-01-10",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
     "id": "mur-fixed-term-researchers-153905",
     "title": "Assistant Professor nel Dipartimento di Computing Sciences",
     "institution": "Bocconi University",
@@ -124567,6 +125441,599 @@
     "confidenceScore": 0.95,
     "reviewReasons": [],
     "updatedAt": "2026-12-10T20:54:46.517Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155275",
+    "title": "SELEZIONE PUBBLICA per n. 1 posto RICERCATORE/TRICE A TEMPO DETERMINATO TENURE TRACK (RTT), ai sensi dell’Art.24 Legge 240/2010",
+    "institution": "Universita DI TORINO",
+    "department": "Da bando ufficiale",
+    "location": "TORINO",
+    "region": "Piemonte",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Medicina e salute",
+    "ssd": "MEDS-22/A - Diagnostica per immagini e radioterapia",
+    "gsd": "06/MEDS-22 - DIAGNOSTICA PER IMMAGINI, RADIOTERAPIA E NEURORADIOLOGIA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-11",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155275",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "RTT presso Universita DI TORINO nel settore MEDS-22/A - Diagnostica per immagini e radioterapia. Scadenza per le candidature: 11 gennaio 2027.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "selezione pubblica per n 1 posto ricercatore trice a tempo determinato tenure track rtt ai sensi dell art 24 legge 240 2010|torino|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155269",
+    "title": "Approcci terapeutici innovativi per il trattamento delle infezioni fungine",
+    "institution": "Università degli Studi di Urbino Carlo Bo",
+    "department": "Da bando ufficiale",
+    "location": "URBINO",
+    "region": "Marche",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Biologia, biotech e farmacia",
+    "ssd": "BIOS-07/A - Biochimica",
+    "gsd": "05/BIOS-07 - BIOCHIMICA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-11-16",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155269",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "l’attività di ricerca si inserisce nel settore scientifico-disciplinare BIOS-07/A. Il programma è finalizzato alla produzione di farmaci biologici in forma ricombinante, alla loro caratterizzazione biochimica e biofisica e alla valutazione della loro efficacia antifungina. L'attenzione sarà focalizzata su patogeni di rilevanza internazionale e farmaco-resistenti, con particolare riferimento a Candida auris. L'effica...",
+    "requirements": [
+      "Procedura riservata ai titolari di contratti ex art. 24, comma 3, lettera a), della Legge 30 dicembre 2010, n. 240 nel testo previgente alle modifiche apportate dalla Legge n. 79/2022, con scadenza nell’anno 2026, reclutati nell’ambito di progetti totalmente finanziati su risorse del PNRR."
+    ],
+    "dedupeKey": "approcci terapeutici innovativi per il trattamento infezioni fungine|studi urbino carlo bo|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155271",
+    "title": "Applicazione di metodi computazionali avanzati per l’identificazione di molecole bioattive nelle fasi preliminari della ricerca e sviluppo di farmaci",
+    "institution": "Università degli Studi di Urbino Carlo Bo",
+    "department": "Da bando ufficiale",
+    "location": "URBINO",
+    "region": "Marche",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "CHEM-07/A - Chimica farmaceutica",
+    "gsd": "03/CHEM-07 - CHIMICA FARMACEUTICA, TOSSICOLOGICA, NUTRACEUTICO-ALIMENTARE, DELLE FERMENTAZIONI E DEI PRODOTTI PER IL BENESSERE E PER LA SALUTE",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-11-16",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155271",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "L’attività di ricerca riguarderà tematiche del SSD CHEM-07/A, con riferimento all’applicazione di metodi computazionali avanzati per l’identificazione e la caratterizzazione di molecole bioattive di interesse farmaceutico. In particolare, saranno impiegati approcci di modellistica molecolare, virtual screening, docking molecolare, dinamica molecolare e chemoinformatica per individuare e prioritizzare composti potenz...",
+    "requirements": [
+      "Procedura riservata ai titolari di contratti ex art. 24, comma 3, lettera a), della Legge 30 dicembre 2010, n. 240 nel testo previgente alle modifiche apportate dalla Legge n. 79/2022, con scadenza nell’anno 2026."
+    ],
+    "dedupeKey": "applicazione metodi computazionali avanzati per l identificazione molecole bioattive nelle fasi preliminari ricerca e sviluppo farmaci|studi urbino carlo bo|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155272",
+    "title": "Evoluzione tettonica dei bacini sedimentari",
+    "institution": "Università degli Studi di Urbino Carlo Bo",
+    "department": "Da bando ufficiale",
+    "location": "URBINO",
+    "region": "Marche",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Ambiente, agraria e veterinaria",
+    "ssd": "GEOS-02/C - Geologia strutturale e tettonica",
+    "gsd": "04/GEOS-02 - PALEONTOLOGIA, GEOLOGIA STRATIGRAFICA E SEDIMENTOLOGIA, GEOLOGIA STRUTTURALE E TETTONICA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-11-16",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155272",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "L’obiettivo della ricerca è interpretare l’evoluzione geodinamica degli orogeni, con particolare riferimento all’organizzazione e all’associazione spaziale e temporale delle successioni sedimentarie, alla loro storia tettonica e termica. La ricerca potrà integrare sia i metodi classici del rilevamento geologico e dell’analisi strutturale sia i dati geofisici e di remote sensing. Sarà altresì focalizzata sull’individ...",
+    "requirements": [
+      "Procedura riservata ai titolari di contratti ex art. 24, comma 3, lettera a), della Legge 30 dicembre 2010, n. 240 nel testo previgente alle modifiche apportate dalla Legge n. 79/2022, con scadenza nell’anno 2026."
+    ],
+    "dedupeKey": "evoluzione tettonica dei bacini sedimentari|studi urbino carlo bo|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155274",
+    "title": "sistemi supramolecolari per applicazioni in cambo bio-medico e ambientale",
+    "institution": "Università degli Studi di Urbino Carlo Bo",
+    "department": "Da bando ufficiale",
+    "location": "URBINO",
+    "region": "Marche",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "CHEM-03/A - Chimica generale e inorganica",
+    "gsd": "03/CHEM-03 - CHIMICA GENERALE E INORGANICA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-11-16",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155274",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "L’obiettivo della ricerca è quello di sviluppare sistemi semplici e complessi basati sui principi della chimica di coordinazione e della chimica supramolecolare, che trovino finalizzazioni in campo bio-medico e ambientale. Sviluppo di sistemi basati su centri metallici per il riconoscimento di anioni, cationi, biomolecole e agenti inquinanti, o per applicazioni diagnostiche, teranostiche o farmacologiche. Sono richi...",
+    "requirements": [
+      "Procedura riservata ai titolari di contratti ex art. 24, comma 3, lettera a), della Legge 30 dicembre 2010, n. 240 nel testo previgente alle modifiche apportate dalla Legge n. 79/2022, con scadenza nell’anno 2026, reclutati nell’ambito di progetti totalmente finanziati su risorse del PNRR"
+    ],
+    "dedupeKey": "sistemi supramolecolari per applicazioni in cambo bio medico e ambientale|studi urbino carlo bo|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155276",
+    "title": "Selezione pubblica per ricercatori a tempo determinato in Tenure Track (RTT), legge 240/2010, art. 24.",
+    "institution": "Università degli Studi Roma Tre",
+    "department": "Da bando ufficiale",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Altro / interdisciplinare",
+    "ssd": "PEMM-01/A - Discipline dello spettacolo\nGIUR-15/A - Diritto romano e fondamenti del diritto europeo\nECON-06/A - Economia aziendale\nPHIL-04/A - Estetica\nPHYS-06/B - Didattica e storia della fisica\nGLOT-01/A - Glottologia e linguistica\nHELL-01/C - Civiltà bizantina\nFRAN-01/B - Lingua, traduzione e linguistica francese\nGEOS-01/A - Mineralogia\nECON-02/A - Politica economica\nCEAR-09/A - Composizione architettonica e urbana\nCEAR-11/B - Restauro dell'architettura\nECON-03/A - Scienza delle finanze\nGSPS-02/A - Scienza politica\nIINF-05/A - Sistemi di elaborazione delle informazioni\nGSPS-05/A - Sociologia generale\nSTAT-01/A - Statistica",
+    "gsd": "10/PEMM-01 - ARTI PERFORMATIVE, MUSICALI, CINEMATOGRAFICHE E MEDIALI\n12/GIUR-15 - DIRITTO ROMANO E FONDAMENTI DEL DIRITTO EUROPEO\n13/ECON-06 - ECONOMIA AZIENDALE\n11/PHIL-04 - ESTETICA E FILOSOFIA DEI LINGUAGGI\n02/PHYS-06 - FISICA PER LE SCIENZE DELLA VITA, L'AMBIENTE E I BENI CULTURALI, DIDATTICA E STORIA DELLA FISICA\n10/GLOT-01 - GLOTTOLOGIA E LINGUISTICA\n10/HELL-01 - LINGUA E LETTERATURA GRECA\n10/FRAN-01 - LINGUA, LETTERATURA E CULTURA FRANCESE\n04/GEOS-01 - MINERALOGIA, PETROLOGIA, GEOCHIMICA, VULCANOLOGIA, GEORISORSE E APPLICAZIONI\n13/ECON-02 - POLITICA ECONOMICA\n08/CEAR-09 - PROGETTAZIONE ARCHITETTONICA\n08/CEAR-11 - RESTAURO E STORIA DELL'ARCHITETTURA\n13/ECON-03 - SCIENZA DELLE FINANZE\n14/GSPS-02 - SCIENZA POLITICA\n09/IINF-05 - SISTEMI DI ELABORAZIONE DELLE INFORMAZIONI\n14/GSPS-05 - SOCIOLOGIA GENERALE\n13/STAT-01 - STATISTICA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-11-26",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155276",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Selezione pubblica per la stipula di 18 contratti di lavoro subordinato a tempo determinato per lo svolgimento di attività di ricerca, di didattica, di didattica integrativa e di servizio agli studenti. Il contratto avrà durata di sei anni.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "selezione pubblica per ricercatori a tempo determinato in tenure track rtt legge 240 2010 art 24|studi roma tre|2027-01-11",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.83,
+    "reviewReasons": [
+      "multiple_scientific_sectors"
+    ],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155283",
+    "title": "Studio e caratterizzazione sperimentale dei materiali nanostrutturati e dei biomateriali",
+    "institution": "Università degli Studi di Perugia",
+    "department": "Da bando ufficiale",
+    "location": "PERUGIA",
+    "region": "Umbria",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "PHYS-03/A - Fisica sperimentale della materia e applicazioni",
+    "gsd": "02/PHYS-03 - FISICA SPERIMENTALE DELLA MATERIA E APPLICAZIONI",
+    "fundingType": "PNRR",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-09",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155283",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "L’attività di ricerca riguarda lo studio delle proprietà dei materiali, con particolare riferimento ai materiali nanostrutturati e biomateriali. La ricerca coprirà sia gli aspetti di design dei materiali avanzati che gli aspetti più strettamente sperimentali finalizzati alla loro caratterizzazione. In questa direzione, l’attività di ricerca comprende l’installazione, uso e manutenzione della strumentistica avanzata,...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "studio e caratterizzazione sperimentale dei materiali nanostrutturati e dei biomateriali|studi perugia|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155284",
+    "title": "Sviluppo e ottimizzazione di strategie formulative eco-friendly e scalabili per la realizzazione di sistemi avanzati per la terapia e la diagnostica",
+    "institution": "Università degli Studi di Perugia",
+    "department": "Da bando ufficiale",
+    "location": "PERUGIA",
+    "region": "Umbria",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "CHEM-08/A - Tecnologia, socioeconomia e normativa dei medicinali e dei prodotti per il benessere e per la salute",
+    "gsd": "03/CHEM-08 - TECNOLOGIA, SOCIOECONOMIA E NORMATIVA DEI MEDICINALI E DEI PRODOTTI PER IL BENESSERE E PER LA SALUTE",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-09",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155284",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "L’attività di ricerca propone di sviluppare nuove strategie formulative per la realizzazione di medicinali, dispositivi medici e più in generale prodotti per il benessere e per la salute. Mediante tecnologie avanzate (es. stampa 3D, metodi ad alta energia) verranno sviluppate formulazioni, sia per uso sistemico (micro- e nano-sistemi, gummy tablets) sia locale (patches, sistemi bioadesivi). Con la medicina personali...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "sviluppo e ottimizzazione strategie formulative eco friendly e scalabili per la realizzazione sistemi avanzati per la terapia e la diagnostica|studi perugia|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155285",
+    "title": "Studi negli ambiti di ricerca caratterizzanti del settore scientifico disciplinare CHEM-03/A",
+    "institution": "Università degli Studi di Perugia",
+    "department": "Da bando ufficiale",
+    "location": "PERUGIA",
+    "region": "Umbria",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "CHEM-03/A - Chimica generale e inorganica",
+    "gsd": "03/CHEM-03 - CHIMICA GENERALE E INORGANICA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-09",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155285",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "L’attività di ricerca si potrà focalizzare sulle proprietà chimiche degli elementi e dei loro composti anche in miscele complesse di origine naturale e sintetica, affrontando sia aspetti teorici che applicativi e potrà avere come asse portante lo studio e l'approfondimento del sistema periodico. Argomenti fondamentali potranno essere la progettazione e lo sviluppo di metodologie di sintesi, lo studio della reattivit...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "studi negli ambiti ricerca caratterizzanti settore scientifico disciplinare chem 03 a|studi perugia|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155286",
+    "title": "Studio delle dinamiche spazio-temporali delle comunità di invertebrati acquatici a supporto delle strategie di conservazione degli ambienti umidi",
+    "institution": "Università degli Studi di Perugia",
+    "department": "Da bando ufficiale",
+    "location": "PERUGIA",
+    "region": "Umbria",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Biologia, biotech e farmacia",
+    "ssd": "BIOS-03/A - Zoologia",
+    "gsd": "05/BIOS-03 - ZOOLOGIA E ANTROPOLOGIA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-09",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155286",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "L'attività di ricerca sarà finalizzata allo studio della biodiversità e delle dinamiche spazio-temporali di invertebrati acquatici, con particolare attenzione agli effetti delle pressioni ambientali, dei cambiamenti climatici e delle modificazioni d'uso del suolo. Le indagini comprenderanno il monitoraggio delle comunità, l'analisi della distribuzione di specie indicatrici e lo sviluppo di modelli probabilistici per...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "studio dinamiche spazio temporali comunita invertebrati acquatici a supporto strategie conservazione ambienti umidi|studi perugia|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155287",
+    "title": "Impatto dei nuovi biomarcatori plasmatici sulla diagnosi e prognosi delle malattie neurodegenerative",
+    "institution": "Università degli Studi di Perugia",
+    "department": "Da bando ufficiale",
+    "location": "PERUGIA",
+    "region": "Umbria",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Medicina e salute",
+    "ssd": "MEDS-12/A - Neurologia",
+    "gsd": "06/MEDS-12 - NEUROLOGIA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-09",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155287",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "La diagnosi delle malattie neurodegenerative si basa sempre più su biomarcatori clinico-biologici. Le metodiche ultrasensibili consentono di misurare nel plasma marcatori prima accessibili solo nel liquor, riducendo la necessità di procedure invasive. Il progetto valuterà la performance clinica dei biomarcatori plasmatici e i fattori analitici e preanalitici che ne influenzano l’accuratezza. Gli obiettivi comprendon...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "impatto dei nuovi biomarcatori plasmatici sulla diagnosi e prognosi malattie neurodegenerative|studi perugia|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155288",
+    "title": "Modulazione dei linfociti T regolatori nel trattamento precoce del diabete di tipo 1: sviluppo di una nuova strategia terapeutica per la preservazione della funzione insulare e il ripristino funzionale completo",
+    "institution": "Università degli Studi di Perugia",
+    "department": "Da bando ufficiale",
+    "location": "PERUGIA",
+    "region": "Umbria",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Biologia, biotech e farmacia",
+    "ssd": "BIOS-11/A - Farmacologia",
+    "gsd": "05/BIOS-11 - FARMACOLOGIA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-09",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155288",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Il potenziamento della tolleranza immunologica nei pazienti con diabete di tipo 1 (T1D) potrebbe prevenire la distruzione autoimmune delle cellule β delle insule pancreatiche. L'obiettivo generale del progetto è lo sviluppo di un'immunoterapia innovativa, capace di modulare il sistema immunitario e preservare le cellule β dagli attacchi autoimmuni nei pazienti con segni precoci di malattia, prevenendo lo sviluppo de...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "modulazione dei linfociti t regolatori nel trattamento precoce diabete tipo 1 sviluppo una nuova strategia terapeutica per la preservazione funzione insulare e il ripristino funzionale completo|studi perugia|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-fixed-term-researchers-155289",
+    "title": "Metodi di modellazione geometrica e ricostruzione di forme per la prototipazione virtuale/fisica ed il digital human modelling",
+    "institution": "Università degli Studi di Perugia",
+    "department": "Da bando ufficiale",
+    "location": "PERUGIA",
+    "region": "Umbria",
+    "positionType": "RTT",
+    "professorRank": "",
+    "discipline": "Ingegneria, informatica e AI",
+    "ssd": "IIND-03/B - Disegno e metodi dell'ingegneria industriale",
+    "gsd": "09/IIND-03 - PROGETTAZIONE INDUSTRIALE, COSTRUZIONI MECCANICHE E METALLURGIA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-09",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155289",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "La prototipazione virtuale e/o fisica ed il digital human modeling rivestono un ruolo fondamentale nello sviluppo di prodotti e processi industriali, nonché nelle analisi ergonomiche e forensi. Questi strumenti trovano ampio utilizzo in numerosi settori produttivi quali ad esempio l’autotrasporto, l'aeronautica, la produzione di dispositivi bio-medicali e molti altri. L’attività di ricerca sarà finalizzata allo svil...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "metodi modellazione geometrica e ricostruzione forme per la prototipazione virtuale fisica ed il digital human modelling|studi perugia|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-professor-calls-155266",
+    "title": "Procedura selettiva per la copertura di n. 2 posti di Professore Ordinario mediante chiamata ai sensi dell'art. 18, comma 4-Ter, della legge n. 240/2010, Riservata a studiosi in possesso di A.S.N..",
+    "institution": "Università degli Studi Roma Tre",
+    "department": "Da bando ufficiale",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Professore I fascia",
+    "professorRank": "Professore I fascia",
+    "discipline": "Altro / interdisciplinare",
+    "ssd": "GIUR-05/A - Diritto costituzionale e pubblico\nBIOS-14/A - Genetica",
+    "gsd": "12/GIUR-05 - DIRITTO COSTITUZIONALE E PUBBLICO\n05/BIOS-14 - GENETICA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-11-27",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155266",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Procedura selettiva per la copertura di n. 2 posti di Professore Ordinario mediante chiamata ai sensi dell'art. 18, comma 4-Ter, della legge n. 240/2010 presso l'università degli Studi Roma Tre, Riservata a studiosi in possesso di A.S.N..",
+    "requirements": [
+      "Procedura riservata, ai sensi dell’art. 18 comma 4-ter della Legge 30 dicembre 2010, n. 240, a studiosi in possesso dell'abilitazione scientifica nazionale per il settore concorsuale, ovvero per uno dei settori concorsuali ricompresi nel medesimo macrosettore e per le funzioni oggetto del procedimento. A tale procedimento non sono ammessi a partecipare i professori di prima fascia già in servizio."
+    ],
+    "dedupeKey": "procedura selettiva per la copertura n 2 posti professore ordinario mediante chiamata ai sensi dell art 18 comma 4 ter legge n 240 2010 riservata a studiosi in possesso a s n|studi roma tre|2027-01-11",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.83,
+    "reviewReasons": [
+      "multiple_scientific_sectors"
+    ],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-professor-calls-155273",
+    "title": "Procedura selettiva per la copertura di n. 1 posto di Professore Associato mediante chiamata ai sensi dell'art. 18, comma 4, della legge n. 240/2010, Riservata al personale esterno all'Ateneo.",
+    "institution": "Università degli Studi Roma Tre",
+    "department": "Da bando ufficiale",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Professore II fascia",
+    "professorRank": "Professore II fascia",
+    "discipline": "Filosofia, storia, lingue e pedagogia",
+    "ssd": "ARCH-01/E - Archeologia cristiana, tardoantica e medievale",
+    "gsd": "10/ARCH-01 - ARCHEOLOGIA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-11-27",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155273",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Professore II fascia presso Università degli Studi Roma Tre nel settore ARCH-01/E - Archeologia cristiana, tardoantica e medievale. Scadenza per le candidature: 11 gennaio 2027.",
+    "requirements": [
+      "Requisiti soggettivi per l'ammissione alla procedura: possono partecipare. a) i candidati che abbiano conseguito l'idoneità ai sensi della legge n. 210/1998 per la fascia dei professori associati, limitatamente al periodo di durata della stessa; b) i professori di seconda fascia già in servizio presso altri Atenei italiani; c) studiosi stabilmente impegnati all'estero in attività di ricerca o insegnamento a livello universitario in posizione di livello pari a quello della seconda fascia, sulla base delle tabelle di corrispondenza definite dal Ministero d) gli studiosi in possesso dell'abilitazione scientifica nazionale di cui all'art. 16 della legge n. 240/2010 per il settore concorsuale ovvero per uno dei settori concorsuali riconpresi nel medesimo macrosettore e per le funzioni oggetto della procedura stessa, ovvero per funzioni superiori purché non già titolari delle medesime funzioni superiori che nell'ultimo triennio non abbia prestato servizio o non sia stato titolare di assegni di ricerca ovvero iscritto a corsi universitari nell'Ateneo."
+    ],
+    "dedupeKey": "procedura selettiva per la copertura n 1 posto professore associato mediante chiamata ai sensi dell art 18 comma 4 legge n 240 2010 riservata al personale esterno all ateneo|studi roma tre|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-research-contracts-321924",
+    "title": "CONCORSO A N. 1 CONTRATTO DI RICERCA, GRUPPO 13/STAT-03 DEMOGRAFIA E STATISTICA SOCIALE, CENTRO DONDENA, UNIVERSITA’ BOCCONI",
+    "institution": "Bocconi University",
+    "department": "Da bando ufficiale",
+    "location": "Milano",
+    "region": "Lombardia",
+    "positionType": "Contratto di ricerca",
+    "professorRank": "",
+    "discipline": "Economia, diritto e politica",
+    "ssd": "STAT-03/A - Demografia",
+    "gsd": "13/STAT-03 - DEMOGRAFIA E STATISTICA SOCIALE",
+    "fundingType": "ERC",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-11",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321924",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "ForeverYoung (ERC Advanced Grant 101267032) studia come i giovani definiscono l’età adulta e come queste definizioni orientano le loro scelte demografiche. Esamina il ruolo dei social media e dell’IA, il calo del peso demografico e politico dei giovani, la dipendenza dal patrimonio familiare e dalle eredità e gli ostacoli all’autonomia legati alla casa e al costo della vita. Combina analisi comparative, interviste a...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "concorso a n 1 contratto ricerca gruppo 13 stat 03 demografia e statistica sociale centro dondena bocconi|bocconi|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-research-assignments-321923",
+    "title": "ENergy HArvestiNg CollEctors far Urban ROad PavEment",
+    "institution": "Enhance Europe",
+    "department": "Da bando ufficiale",
+    "location": "Padova",
+    "region": "Veneto",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Architettura, design e territorio",
+    "ssd": "CEAR-03/A - Strade, ferrovie e aeroporti",
+    "gsd": "08/CEAR-03 - INFRASTRUTTURE E SISTEMI DI TRASPORTO, ESTIMO E VALUTAZIONE",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-11",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321923",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Il programma di ricerca riguarda l'installazione e il monitoraggio di sistemi pilota per il recupero del calore dalle pavimentazioni in conglomerato bituminoso, nell'ambito del progetto \"Enhance Europe\". Le attività comprendono la produzione e la posa delle miscele nei tratti pilota, la caratterizzazione dei materiali, la gestione delle apparecchiature di monitoraggio e l'analisi delle prestazioni energetiche e mecc...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "energy harvesting collectors far urban road pavement|enhance europe|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-postdoc-assignments-321921",
+    "title": "Innovazioni Tecnologiche per Allevamenti Sostenibili",
+    "institution": "Università di Camerino",
+    "department": "Da bando ufficiale",
+    "location": "Camerino",
+    "region": "Marche",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Medicina e salute",
+    "ssd": "MEDS-03/A - Microbiologia e microbiologia clinica",
+    "gsd": "06/MEDS-03 - MICROBIOLOGIA E MICROBIOLOGIA CLINICA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-10",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321921",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "La persona selezionata dovrà svolgere valutazioni microbiologiche e microbiomiche di sottoprodotti di digestati anaerobi. Le caratterizzazioni microbiologiche saranno orientate alla sicurezza e alla misura della diversità microbica con tecniche genomiche avanzate con l'ulteriore implementazione di analisi del resistoma batterico presente nei sottoprodotti analizzati.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "innovazioni tecnologiche per allevamenti sostenibili|camerino|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
+  },
+  {
+    "id": "mur-postdoc-assignments-321916",
+    "title": "Criteri metodologici per l'identificazione storico-geografica dei siti dell'Anatolia ittita: il modello di Ortaköy/Šapinuwa nei corpora cuneiformi di Ortaköy/Šapinuwa, Boğazkale/Ḫattuša e negli altri principali archivi ittiti (PRIN 2026 ReHit)",
+    "institution": "Dipartimento di Scienze dell'Antichità",
+    "department": "Da bando ufficiale",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Filosofia, storia, lingue e pedagogia",
+    "ssd": "STAA-01/D - Anatolistica",
+    "gsd": "10/STAA-01 - CULTURE E LINGUE ANTICHE E MODERNE DELL'AFRICA E DELL'ASIA OCCIDENTALE E CENTRALE",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-11",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321916",
+    "salaryOrAmount": "2.845.648 Euro",
+    "duration": "12",
+    "language": "IT/EN",
+    "summary": "Nell'ambito del progetto PRIN 2026 «Reconstructing the Hittite City: Text, Materiality, and Territory (ReHit)», l'attività di ricerca dell'incarico post-doc mira a definire e sistematizzare i criteri filologici, linguistici e storico-geografici per l'identificazione dei siti dell'Anatolia ittita sulla base delle evidenze toponimiche. A tal fine, la ricerca assume come modello di riferimento il caso emblematico di Or...",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "criteri metodologici per l identificazione storico geografica dei siti dell anatolia ittita il modello ortakoy sapinuwa nei corpora cuneiformi ortakoy sapinuwa bogazkale hattusa e negli altri principali archivi ittiti prin 2026 rehit|dipartimento scienze dell antichita|2027-01-11",
+    "reviewStatus": "auto_published",
+    "confidenceScore": 0.95,
+    "reviewReasons": [],
+    "updatedAt": "2026-12-11T21:59:07.082Z"
   },
   {
     "id": "mur-doctorates-319543",
