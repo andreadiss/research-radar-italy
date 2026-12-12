@@ -271,3 +271,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 11/12 — I/C/E/R 9/9/3/2: prima impedire cifre ambigue sui nuovi arrivi. Prossimo: verificare i 10 nuovi esposti restanti, inclusa 321813. #67 separata.
 
 12/12 — I/C/E/R 9/9/2/2: prima impedire cifre ambigue sui 45 nuovi arrivi. Prossimo: verificare i 7 nuovi esposti rimasti e i testi in coda. #67 separata.
+
+12/12 (anticipo 13/12) — I/C/E/R 8/9/2/2 — mostrare solo sintesi PhD verificate. Prima del merge: QA 360/390/1280, focus, tastiera e troncamento. Dal 14/12 verificare allegati Polimi per 321697/8 e 321707; non attribuire temi per data.

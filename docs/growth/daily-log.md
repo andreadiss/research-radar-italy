@@ -275,3 +275,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 11/12 — Main c02815f; #103 (13dccfe, Pages 48501151815) verificata. Registro copy-delta-2026-12-11.json: 167 nuovi, 10 proposte non attivate per blocco sul modulo storico. Preparata verifica importi del lotto.
 
 12/12 — Main 6e0e4ff; #104 (5750ebc, Pages 48742193970) verificata. Delta copy-delta-2026-12-12.json: 45 nuovi, 10 proposte non attivate per blocco sul modulo storico. Preparata verifica importi per il lotto.
+
+12/12 (anticipo 13/12) — Sessione del 13/12 anticipata, non ripetere. Main 948d092 (#105, Pages 48950311002). copy-review-2026-12-12-dottorati.json: 8 verificate, 1 riuso, 2 proposte e 5 astensioni, 0 pubblicate. 335 test, TypeScript, build, audit dati e statico OK. Nessun deploy: QA browser mobile/tastiera non disponibile.

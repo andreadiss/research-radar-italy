@@ -271,3 +271,5 @@ Snapshot 27/11: 3.533 ID, +51 rispetto al 26 (totale +173 dal 24), 20 fingerprin
 11/12 — Cache 10/12 21:00 UTC, 4020 ID (+167, 134 dottorati), 0 mutati vs 10/12. Copy attivo 25/89 (home 6, prime 8 di 5 landing e correlate deduplicate), arretrato 64. Proposte 10/20 nuovi esposti, 5/6 home, 0 pubblicate. Nessun nuovo dato GSC.
 
 12/12 — Cache 11/12 22:06 UTC: 4065 ID, +45, 0 rimossi e 0 fingerprint mutati. 16/90 copy precedenti attivi nel campione deduplicato (home6, prime8 di cinque landing, correlate), arretrato 74, home 0/6. 10 proposte su 17 nuovi esposti, 5/6 home, 0 pubblicate. Nessun aggiornamento GSC.
+
+12/12 (anticipo 13/12) — Rispetto a #105: 4.065 ID, +0/−0, 0 mutati. Copy attivo 16/90, arretrato 74. Anteprime PhD con sintesi: 0/8 live, 1/8 in build (1/1 idonea). GSC Web 13/11–10/12: 261 clic/6.355 impression vs 121/1.695 il 16/10–12/11; export 12/12, 2 gg di ritardo, consolidamento ND. Dottorati 124 clic solo sull’intero 11/09–10/12.

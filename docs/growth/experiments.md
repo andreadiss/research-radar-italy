@@ -235,3 +235,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 11/12 — Niente A/B. Regressione su centesimi, valuta assente, periodicità ambigua e segnaposto. Verificare anche la presenza del link MUR in HTML.
 
 12/12 — Niente A/B. Regressione su unità annua esplicita, periodicità ambigua e fallback senza cifra; presenza del link MUR in HTML.
+
+12/12 (anticipo 13/12) — Confronto senza A/B: controllare in HTML la sintesi esatta di ogni anteprima PhD o la sua assenza. 321281 positiva, 321863 negativa. Nessuna inferenza su traffico o candidature.
