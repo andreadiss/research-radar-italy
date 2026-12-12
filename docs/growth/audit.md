@@ -367,3 +367,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 10/12 — #101 e #102 verificate online: guida→indice, esempio e importo 321540; sede Lecce e importo omesso in 321025. Nelle 26 nuove schede, 5 fonti MUR consentono un importo annuo esplicito, 21 no.
 
 11/12 — #103: 26/26 schede pubbliche con link MUR e importo o omissione attesi. Nel nuovo lotto 13 cifre, incluse 321811 (periodicità 24) e 321810 (mensile vs annuale): entrambe omesse.
+
+12/12 — #104: deploy riuscito, 167/167 verificate ieri; oggi ricontrollate 321864 (centesimi) e 321811 (omissione con link). Nuovi 321883 e 321916: cifra anomala e periodicità «12» non chiarita.

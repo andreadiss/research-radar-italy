@@ -273,3 +273,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 10/12 — Main 0fe2e4a; verificati #101/#102, aggiornato registro: 26 nuovi ID, 2 modificati, 5 proposte editoriali non rilasciate. Preparata correzione importi: 5 con evidenza MUR, 21 omissioni; archivio invariato.
 
 11/12 — Main c02815f; #103 (13dccfe, Pages 48501151815) verificata. Registro copy-delta-2026-12-11.json: 167 nuovi, 10 proposte non attivate per blocco sul modulo storico. Preparata verifica importi del lotto.
+
+12/12 — Main 6e0e4ff; #104 (5750ebc, Pages 48742193970) verificata. Delta copy-delta-2026-12-12.json: 45 nuovi, 10 proposte non attivate per blocco sul modulo storico. Preparata verifica importi per il lotto.
