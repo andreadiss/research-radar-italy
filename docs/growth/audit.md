@@ -369,3 +369,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 11/12 — #103: 26/26 schede pubbliche con link MUR e importo o omissione attesi. Nel nuovo lotto 13 cifre, incluse 321811 (periodicità 24) e 321810 (mensile vs annuale): entrambe omesse.
 
 12/12 — #104: deploy riuscito, 167/167 verificate ieri; oggi ricontrollate 321864 (centesimi) e 321811 (omissione con link). Nuovi 321883 e 321916: cifra anomala e periodicità «12» non chiarita.
+
+12/12 (anticipo 13/12) — Dottorati: 133/150 aperti con la stessa sintesi procedurale, 106/150 in Altro e 4 coppie indistinguibili, non necessariamente duplicate. Prime 8: 5 procedurali, 2 testi troncati, 1 sintesi editoriale attiva. #105 ricontrollata su 321917 e 321883.

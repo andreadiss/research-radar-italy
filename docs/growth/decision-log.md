@@ -246,3 +246,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 11/12 — Solo delta giornaliero: 8 importi annuali MUR conservati senza conversioni; esclusi 5 incerti e 154 senza cifra in cache. Nessuna modifica allo storico.
 
 12/12 — 8 importi con fonte MUR concordante e periodicità chiara; 3 casi numerici ambigui (321883, 321916, 321922), 34 cache senza cifra. Nessuna conversione né modifica allo storico.
+
+12/12 (anticipo 13/12) — Solo sintesi editoriali distinte dal titolo e ancora valide. Niente testo grezzo PhD, fusioni, cambi di classificazione, importi o interventi sul modulo copy bloccato. #67 separata.

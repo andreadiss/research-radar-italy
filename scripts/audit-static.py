@@ -18,6 +18,8 @@ class Page(HTMLParser):
         self.links, self.h1, self.title = [], [], ""
         self.back_links = []
         self.discovery_links = []
+        self.discovery_summaries = {}
+        self.in_summary = False
         self.canonical = None
         self.current_discovery_link = None
         self.in_title = self.in_h1 = False
@@ -30,6 +32,9 @@ class Page(HTMLParser):
                 self.back_links.append(attrs["href"])
             if any(name in attrs.get("class", "").split() for name in ("seo-result-link", "home-recent-card")):
                 self.current_discovery_link = {"href": attrs["href"], "text": ""}
+        if tag == "span" and self.current_discovery_link and "seo-result-summary" in attrs.get("class", "").split():
+            self.in_summary = True
+            self.discovery_summaries[self.current_discovery_link["href"]] = ""
         if tag == "h1":
             self.in_h1 = True
         if tag == "title":
@@ -38,6 +43,7 @@ class Page(HTMLParser):
             self.canonical = attrs.get("href")
 
     def handle_endtag(self, tag):
+        if tag == "span": self.in_summary = False
         if tag == "a" and self.current_discovery_link is not None:
             self.discovery_links.append((self.current_discovery_link["href"], " ".join(self.current_discovery_link["text"].split())))
             self.current_discovery_link = None
@@ -45,6 +51,8 @@ class Page(HTMLParser):
         if tag == "title": self.in_title = False
 
     def handle_data(self, data):
+        if self.in_summary and self.current_discovery_link:
+            self.discovery_summaries[self.current_discovery_link["href"]] += data
         if self.in_title: self.title += data
         if self.in_h1: self.h1.append(data)
         if self.current_discovery_link is not None: self.current_discovery_link["text"] += data
@@ -197,14 +205,20 @@ contextual_titles = {
     and record.get("ssd", "").strip() not in ("", "-")
 }
 contextual_discovery_checks = 0
-card_titles = json.loads(subprocess.run([
+card_copy = json.loads(subprocess.run([
     "node", "--input-type=module", "-e",
-    "import fs from 'node:fs'; import {positionCardPresentation} from './lib/position-card-copy.mjs'; "
+    "import fs from 'node:fs'; import {positionCardPresentation, reviewedPositionCardSummary} from './lib/position-card-copy.mjs'; "
     "import {applyVerifiedPositionEnrichment} from './lib/verified-position-enrichments.mjs'; "
     "const records=JSON.parse(fs.readFileSync('lib/generated/mur-positions.json')); "
     "console.log(JSON.stringify(Object.fromEntries(records.map(raw=>{const p=applyVerifiedPositionEnrichment(raw); "
-    "const title=positionCardPresentation(p).title; return [p.id,title!==p.title?title:null];}))));"
+    "const title=positionCardPresentation(p).title; const summary=reviewedPositionCardSummary(p)?.trim(); "
+    "return [p.id,{title:title!==p.title?title:null,summary:summary && summary!==title.trim()?summary:null}];}))));"
 ], check=True, capture_output=True, text=True).stdout)
+phd_page = pages["/posizioni/dottorati/"]
+for href, _ in phd_page.discovery_links:
+    record_id = unquote(urlsplit(href).path).rstrip("/").split("/")[-1]
+    if phd_page.discovery_summaries.get(href) != card_copy[record_id]["summary"]:
+        errors.append(f"PhD preview must contain only the current reviewed summary: {href}")
 for route, page in pages.items():
     for href, text in page.discovery_links:
         match = re.fullmatch(r"/positions/([^/]+)/?", unquote(urlsplit(href).path))
@@ -215,7 +229,7 @@ for route, page in pages.items():
         ssd = " ".join(records_by_id[match.group(1)]["ssd"].split())
         # A guarded editorial title is allowed on discovery surfaces, but SSD
         # context remains mandatory and the helper validates the source snapshot.
-        card_title = card_titles.get(match.group(1))
+        card_title = card_copy[match.group(1)]["title"]
         reviewed_title = card_title and card_title in text
         title_present = expected in text or reviewed_title
         # Editorial titles spell out the subject; the summary can retain the
