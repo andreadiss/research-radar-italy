@@ -9,6 +9,16 @@ const { positionAmountLabel } = await import(`data:text/javascript;base64,${Buff
 const positions = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
 const find = (id) => positions.find((row) => row.id === id);
 
+test("11 December intake: verify annual amounts, omit conflicting periods and placeholders", () => {
+  const record = find("mur-postdoc-assignments-321909");
+  assert.equal(positionAmountLabel(record), "38.531 € annui");
+  assert.equal(positionAmountLabel({ ...record, salaryOrAmount: "38.532 Euro" }), null);
+  for (const id of ["mur-postdoc-assignments-321883", "mur-postdoc-assignments-321916",
+    "mur-research-assignments-321922", "mur-research-assignments-321804"]) {
+    assert.equal(positionAmountLabel(find(id)), null, id);
+  }
+});
+
 test("10 December intake: preserve cents, withhold ambiguous amounts and placeholders", () => {
   const record = find("mur-research-contracts-321864");
   assert.equal(positionAmountLabel(record), "34.147,78 € annui");

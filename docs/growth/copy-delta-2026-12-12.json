@@ -1,0 +1,700 @@
+{
+  "asOf": "2026-12-12",
+  "sourceCommit": "6e0e4ffead3d1621d23d9616a45b3fedbfa6ac18",
+  "previousObservation": "2026-12-11",
+  "changedIds": [],
+  "removedIds": [],
+  "newIds": [
+    {
+      "id": "mur-postdoc-assignments-321909",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "93f2c57e73d5e5fb6ee0cd09f5a0891964d13b837aebd8cdbfcdae65f5b57576",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321909",
+      "original": {
+        "title": "Supporto alla gestione del progetto, della qualità e dei rapporti con le aziende e il settore privato.",
+        "summary": "Bando n. 2 9 4 1 3 /2026 per il conferimento di n. 1 incarico post-doc per ricerca tecnologica, di Fascia 3 presso la Sezione di Perugia dell'INFN."
+      },
+      "proposal": {
+        "title": "Postdoc INFN: gestione di progetto e rapporti con le imprese",
+        "summary": "Incarico di ricerca tecnologica a supporto della gestione del progetto, dei processi di qualità e dei rapporti con il settore privato. Il bando indica la Sezione INFN di Perugia."
+      },
+      "evidence": [
+        "MUR snapshot e scheda ufficiale"
+      ],
+      "published": false
+    },
+    {
+      "id": "mur-postdoc-assignments-321912",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "af11b0b97d8a6e1a34a920725d6e815136ed65f2e0485be1bc6c1e50f76e24eb",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321912",
+      "original": {
+        "title": "Progettazione e verifica dei sistemi di filtraggio sismico di Einstein Telescope.",
+        "summary": "Bando n. 2 9 4 1 6 /2026 per il conferimento di n. 1 incarico post-doc per ricerca tecnologica, di Fascia 3 presso la Sezione di Perugia dell'INFN."
+      },
+      "proposal": {
+        "title": "Einstein Telescope: filtri per le vibrazioni sismiche",
+        "summary": "Il postdoc progetta e verifica i sistemi di filtraggio sismico. Il bando indica la Sezione INFN di Perugia."
+      },
+      "evidence": [
+        "MUR snapshot e scheda ufficiale"
+      ],
+      "published": false
+    },
+    {
+      "id": "mur-research-assignments-321804",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "991b085530e75fd0488ac35bc34f782d6bb50a3f6eae6f6803b2d257bc2aab66",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321804",
+      "original": {
+        "title": "Approfondimento e sviluppo di componenti per batterie post Litio-ione - Rif. 133/26/IR",
+        "summary": "Il progetto di ricerca è finalizzato allo sviluppo e alla caratterizzazione di materiali e componenti innovativi per batterie post-litio-ione, con l'obiettivo di superare le principali limitazioni legate alla cinetica delle reazioni elettrochimiche, alla reversibilità dei processi di carica e scarica e alla stabilità degli elettrodi e degli elettroliti. L'attività prevede lo studio di materiali catalitici, tra cui m..."
+      },
+      "proposal": {
+        "title": "Materiali e componenti per batterie post litio-ione",
+        "summary": "Il progetto sviluppa e caratterizza materiali per migliorare la reversibilità di carica e scarica e la stabilità di elettrodi ed elettroliti."
+      },
+      "evidence": [
+        "MUR snapshot",
+        "https://careers.polito.it/default.aspx?id=13%2F25%2FTI (ruolo e tema)"
+      ],
+      "published": false
+    },
+    {
+      "id": "mur-research-assignments-321805",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "8d2b869ddba2a41bcf19dd582fb5660d665665467ff0c4a690b37ea572499d2d",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321805",
+      "original": {
+        "title": "Sviluppo di metodi di calcolo parallelo per la dinamica strutturale nonlineare - Rif. 134/26/IR",
+        "summary": "Il progetto mira a sviluppare metodi di calcolo parallelo per la previsione della risposta forzata di strutture con nonlinearità di contatto, quali dischi palettati con giunti ad attrito. Partendo dal metodo FETI (Finite Element Tearing and Interconnecting) si combineranno decomposizione di domini e Harmonic Balance Method per suddividere modelli FE di grandi dimensioni in sottodomini risolti in parallelo. Le attivi..."
+      },
+      "proposal": {
+        "title": "Calcolo parallelo per strutture con contatti non lineari",
+        "summary": "La ricerca suddivide grandi modelli strutturali in parti da risolvere in parallelo per prevederne la risposta alle sollecitazioni."
+      },
+      "evidence": [
+        "MUR snapshot",
+        "https://careers.polito.it/default.aspx?id=13%2F25%2FTI (ruolo e tema)"
+      ],
+      "published": false
+    },
+    {
+      "id": "mur-research-assignments-321807",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "f29803be8d2d3af388fe1da2b2c47bcc17266c8eca1c3fbff0c7761946ceeea7",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321807",
+      "original": {
+        "title": "Data analysis sistemi di produzione, trasporto e distribuzione di idrogeno verde - Rif. 135/26/IR",
+        "summary": "Il progetto di ricerca prevede l’analisi dei dati raccolti durante una sperimentazione sulla produzione di idrogeno, sulla sua miscelazione con gas naturale e sulla successiva immissione nella rete di distribuzione. L’attività sarà finalizzata a caratterizzare le prestazioni del sistema e a valutare l’influenza delle condizioni operative sulle diverse fasi del processo."
+      },
+      "proposal": {
+        "title": "Idrogeno: analisi dei dati di una prova di immissione in rete",
+        "summary": "Il progetto analizza le prestazioni del sistema e il ruolo delle condizioni operative durante la sperimentazione."
+      },
+      "evidence": [
+        "MUR snapshot",
+        "https://careers.polito.it/default.aspx?id=13%2F25%2FTI (ruolo e tema)"
+      ],
+      "published": false
+    },
+    {
+      "id": "mur-research-assignments-321913",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "4817de5e58b1a03140c746c5886e4c85907ec61336dfa62360763ae5e590f8f5",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321913"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155275",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "484951b75fd469c1faf826023f4b4fdf73046b1ca961f9ccba8d44fd539b7f76",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155275",
+      "original": {
+        "title": "SELEZIONE PUBBLICA per n. 1 posto RICERCATORE/TRICE A TEMPO DETERMINATO TENURE TRACK (RTT), ai sensi dell’Art.24 Legge 240/2010",
+        "summary": "RTT presso Universita DI TORINO nel settore MEDS-22/A - Diagnostica per immagini e radioterapia. Scadenza per le candidature: 11 gennaio 2027."
+      },
+      "proposal": {
+        "title": "RTT in Diagnostica per immagini e radioterapia a Torino",
+        "summary": "Un posto all’Università di Torino nel settore MEDS-22/A. Il riepilogo MUR non specifica il progetto di ricerca."
+      },
+      "evidence": [
+        "MUR snapshot e scheda ufficiale"
+      ],
+      "published": false
+    },
+    {
+      "id": "mur-fixed-term-researchers-155283",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "5b6ee22dde7688239fce1ef1e91fca41f13af6da3b40a6a7ec3f2e9b3d49d9c6",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155283"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155284",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "a92d01c39904a82454a17e4eb96c9ee5fe2a4767aebbe5851e75823557cdc3ae",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155284"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155285",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "ee211c7d620d85a8a92e7adb3692a67bf1af21c5895c5db61008530ef2f2b9d4",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155285"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155286",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "3f9321e4335c0819d9338a501e8abc513e04d0248aa4e7b73c8f668840e520c7",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155286",
+      "original": {
+        "title": "Studio delle dinamiche spazio-temporali delle comunità di invertebrati acquatici a supporto delle strategie di conservazione degli ambienti umidi",
+        "summary": "L'attività di ricerca sarà finalizzata allo studio della biodiversità e delle dinamiche spazio-temporali di invertebrati acquatici, con particolare attenzione agli effetti delle pressioni ambientali, dei cambiamenti climatici e delle modificazioni d'uso del suolo. Le indagini comprenderanno il monitoraggio delle comunità, l'analisi della distribuzione di specie indicatrici e lo sviluppo di modelli probabilistici per..."
+      },
+      "proposal": {
+        "title": "Invertebrati acquatici e conservazione delle zone umide",
+        "summary": "Il progetto monitora le comunità di invertebrati per studiare gli effetti del clima, dell’uso del suolo e di altre pressioni ambientali."
+      },
+      "evidence": [
+        "MUR snapshot e scheda ufficiale"
+      ],
+      "published": false
+    },
+    {
+      "id": "mur-fixed-term-researchers-155287",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "7bf834597194de6b9f84e397a961eb6fc9ea732d9de749b4e9277b1588907376",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155287"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155293",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "6ec0ce96888499870e3eedfb059a6be84e12a9a437d7c1cfce15d1bbd07d5470",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155293"
+    },
+    {
+      "id": "mur-postdoc-assignments-321910",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "34ca370a966ca841e0f3ac5e2caa2ca67a8380abac98e8bd33a4553d77cac23c",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321910"
+    },
+    {
+      "id": "mur-postdoc-assignments-321916",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "cac5a24478aa764f64e3be2d0ff38d301659bf15e34542ebd0952e0231f347ca",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321916",
+      "original": {
+        "title": "Criteri metodologici per l'identificazione storico-geografica dei siti dell'Anatolia ittita: il modello di Ortaköy/Šapinuwa nei corpora cuneiformi di Ortaköy/Šapinuwa, Boğazkale/Ḫattuša e negli altri principali archivi ittiti (PRIN 2026 ReHit)",
+        "summary": "Nell'ambito del progetto PRIN 2026 «Reconstructing the Hittite City: Text, Materiality, and Territory (ReHit)», l'attività di ricerca dell'incarico post-doc mira a definire e sistematizzare i criteri filologici, linguistici e storico-geografici per l'identificazione dei siti dell'Anatolia ittita sulla base delle evidenze toponimiche. A tal fine, la ricerca assume come modello di riferimento il caso emblematico di Or..."
+      },
+      "proposal": {
+        "title": "Anatolia ittita: identificare i siti attraverso le tavolette cuneiformi",
+        "summary": "Il progetto ReHit parte dal caso di Ortaköy/Šapinuwa e confronta i nomi di luogo attestati nelle tavolette e negli archivi ittiti."
+      },
+      "evidence": [
+        "MUR snapshot e scheda ufficiale"
+      ],
+      "published": false
+    },
+    {
+      "id": "mur-research-contracts-321906",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "9d9dddd33f1b8024452d7e19234039c77de45a1eb0a19f2c427a96b90daa37f2",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321906",
+      "original": {
+        "title": "CONCORSO A N. 1 CONTRATTO DI RICERCA, GRUPPO 13/ECON-09 ECONOMIA DEGLI INTERMEDIARI FINANZIARI E FINANZA AZIENDALE, CENTRO IGIER, UNIVERSITÀ COMMERCIALE “LUIGI BOCCONI” DI MILANO",
+        "summary": "Il progetto studia il ruolo della memoria nelle decisioni finanziarie per capire perché gli scostamenti dalla scelta razionale varino tra investitori, contesti e periodi. L’obiettivo è verificare quali meccanismi della memoria, osservati in studi su piccola scala, operino anche nei mercati reali. Il progetto combina tre metodi: analisi con modelli linguistici (LLM) di milioni di conversazioni tra investitori collega..."
+      },
+      "proposal": {
+        "title": "Economia della memoria: come gli investitori prendono decisioni",
+        "summary": "La ricerca studia quali meccanismi della memoria osservati negli esperimenti emergono anche nei mercati reali."
+      },
+      "evidence": [
+        "MUR snapshot; fonte diretta non leggibile"
+      ],
+      "published": false
+    },
+    {
+      "id": "mur-research-contracts-321924",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "a9ba9bf0670aee76b698e3fd55e2ea8b88eb8fd7ebcb21fc27e42d579373e82c",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "revisionata",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321924",
+      "original": {
+        "title": "CONCORSO A N. 1 CONTRATTO DI RICERCA, GRUPPO 13/STAT-03 DEMOGRAFIA E STATISTICA SOCIALE, CENTRO DONDENA, UNIVERSITA’ BOCCONI",
+        "summary": "ForeverYoung (ERC Advanced Grant 101267032) studia come i giovani definiscono l’età adulta e come queste definizioni orientano le loro scelte demografiche. Esamina il ruolo dei social media e dell’IA, il calo del peso demografico e politico dei giovani, la dipendenza dal patrimonio familiare e dalle eredità e gli ostacoli all’autonomia legati alla casa e al costo della vita. Combina analisi comparative, interviste a..."
+      },
+      "proposal": {
+        "title": "ForeverYoung: come i giovani definiscono l’età adulta",
+        "summary": "Il progetto studia come queste definizioni orientano le scelte demografiche, considerando il ruolo dei social media e gli ostacoli all’autonomia."
+      },
+      "evidence": [
+        "MUR snapshot; fonte diretta non leggibile"
+      ],
+      "published": false
+    },
+    {
+      "id": "mur-fixed-term-researchers-155269",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "0e319ab96c0ecb0059fb75e257122f51e1a926b8239bd2a6fd18986514f1ba2f",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155269"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155271",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "d4d0a328708ac7be170f1f6ff38770778ebe26a4819416eeb8b655afadae78a2",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155271"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155272",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "fd7af6669af25b523358cc1dea2b9fc117806bda232f9c5cd9f66ff3d5aa0ec9",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155272"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155274",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "db720343f0c5e142166496538153f780c0c2b576af601e290efda0ee354f606a",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155274"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155276",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "7516ffae6379c0be76221eb0bedc440ffc5b5d4a8e0c7bce3a2f15273711a267",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155276"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155288",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "f5f43749d49d5ec52f08880236fafc89725f02a3b66b3c5333a75a340f189a76",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155288"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155289",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "7d87e9b3f4c039646fceed7c9b457993effeddd8bce7e794d4d67fc0cf9f8fed",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155289"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155290",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "73ae818bdce58984a7ca65d71dee97753d87d0225f6246ddd06a0f1314512a7a",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155290"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155291",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "b5d04ed041139f6dbacc7522ba4e09463650a8d7a48d09ebec6def20ceb95e35",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155291"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155292",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "68f247bf6d586f1b506ab8cb251ce20b8efb637e82717374fd2d9ea94ddfeced",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155292"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155294",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "a1458151a37b55e8632ccf413d04ce4ecf12893a829ac5afd39ab8fc59c5833b",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155294"
+    },
+    {
+      "id": "mur-postdoc-assignments-321883",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "e435f943413c2cf69ef693c23f9937313302fa376570de1b4660e7f1dbc0b078",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321883"
+    },
+    {
+      "id": "mur-postdoc-assignments-321884",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "84bb52e1480eef2f12b2724213cd9dd0c179a40d91affb0209a463a4c8762408",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321884"
+    },
+    {
+      "id": "mur-postdoc-assignments-321886",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "39e855cfb2e69580154806cc228819cce208010f995a7c9275b83184e7263755",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321886"
+    },
+    {
+      "id": "mur-postdoc-assignments-321921",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "1fffa74e35e1ddb9fa9f7070238fc663c003b747a438e89adf911f71fd410c00",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321921"
+    },
+    {
+      "id": "mur-professor-calls-155266",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "beb87758ef9494d148448064e8ddf312c170eaeab166c1a87fe053b5f9aac37d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155266"
+    },
+    {
+      "id": "mur-professor-calls-155270",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "75a3ed81634979aec090c0cdfbc43693402beeafdbb188711eb9638a841be06d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155270"
+    },
+    {
+      "id": "mur-professor-calls-155273",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "d8b4e9df2adfce8128923335cccc55e0cb7cec87a61ec9a65c7774d5a69ee411",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155273"
+    },
+    {
+      "id": "mur-research-assignments-321787",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "ef16638871fd232ff5d17a3dde5538a72f5417bb559679f023da946c0a9f2333",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321787"
+    },
+    {
+      "id": "mur-research-assignments-321903",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "75b8f740fd5b04ce7a4eca189687e4d354fe90a6168e45312db52ce7b278a52c",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321903"
+    },
+    {
+      "id": "mur-research-assignments-321904",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "e29bf28ad68e25f1250654ae8db6bbc383395d0fec0388aedbd41d258d2b79d7",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321904"
+    },
+    {
+      "id": "mur-research-assignments-321905",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "48a71179488a4016e950b1c98f6993ead812b9ffe7ca52d1e295d30f1b7330a0",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321905"
+    },
+    {
+      "id": "mur-research-assignments-321907",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "6b18234663112d10b16286bc892b1d2838d3051f8467e1146176b5acd374a140",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321907"
+    },
+    {
+      "id": "mur-research-assignments-321917",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "58cdffe6fd68b03b6bc2847b2a5232063f86d7f86802f4845b921cb1a1e9591f",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321917"
+    },
+    {
+      "id": "mur-research-assignments-321919",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "399d0ab31f6b498df7d00dd53444a3cbdbacd084d7b441bd5c70e1bca1c0405a",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321919"
+    },
+    {
+      "id": "mur-research-assignments-321920",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "4906860190cc034b5d51fe563c13866b1c579dee42a771a3f3da296b0d0e11ce",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321920"
+    },
+    {
+      "id": "mur-research-assignments-321922",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "9be551d0e54638bc9e9068af609d25fd9864a2b9fbd2baacd650433c9f26d92e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321922"
+    },
+    {
+      "id": "mur-research-assignments-321923",
+      "firstSeen": "2026-12-12T09:00:00+01:00",
+      "fingerprint": "191b552704d4840e1723f44bf0d5e7020b5a2baef0cbf1677241f87775a3663f",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321923"
+    }
+  ],
+  "amountReview": {
+    "checked": "2026-12-12",
+    "omittedWithoutNumericCache": 34,
+    "officialFields": [
+      {
+        "id": "mur-postdoc-assignments-321909",
+        "raw": "38.531 Euro",
+        "url": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321909",
+        "fields": {
+          "Importo annuale": "38531",
+          "Valuta": "Euro"
+        },
+        "label": "38.531 € annui"
+      },
+      {
+        "id": "mur-postdoc-assignments-321912",
+        "raw": "38.531 Euro",
+        "url": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321912",
+        "fields": {
+          "Importo annuale": "38531",
+          "Valuta": "Euro"
+        },
+        "label": "38.531 € annui"
+      },
+      {
+        "id": "mur-research-assignments-321913",
+        "raw": "28.500 Euro",
+        "url": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321913",
+        "fields": {
+          "Importo annuale": "28500",
+          "Valuta": "Euro"
+        },
+        "label": "28.500 € annui"
+      },
+      {
+        "id": "mur-postdoc-assignments-321910",
+        "raw": "38.531 Euro",
+        "url": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321910",
+        "fields": {
+          "Importo annuale": "38531",
+          "Valuta": "Euro"
+        },
+        "label": "38.531 € annui"
+      },
+      {
+        "id": "mur-postdoc-assignments-321916",
+        "raw": "2.845.648 Euro",
+        "url": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321916",
+        "fields": {
+          "Importo annuale": "2845648",
+          "Valuta": "Euro",
+          "Periodicità": "12"
+        },
+        "label": null
+      },
+      {
+        "id": "mur-postdoc-assignments-321883",
+        "raw": "2.845.648 Euro",
+        "url": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321883",
+        "fields": {
+          "Importo annuale": "2845648",
+          "Valuta": "Euro",
+          "Periodicità": "12"
+        },
+        "label": null
+      },
+      {
+        "id": "mur-research-assignments-321787",
+        "raw": "29.000 Euro",
+        "url": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321787",
+        "fields": {
+          "Importo annuale": "29000",
+          "Valuta": "Euro"
+        },
+        "label": "29.000 € annui"
+      },
+      {
+        "id": "mur-research-assignments-321917",
+        "raw": "27.923 Euro",
+        "url": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321917",
+        "fields": {
+          "Importo annuale": "27923",
+          "Valuta": "Euro"
+        },
+        "label": "27.923 € annui"
+      },
+      {
+        "id": "mur-research-assignments-321919",
+        "raw": "30.716 Euro",
+        "url": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321919",
+        "fields": {
+          "Importo annuale": "30716",
+          "Valuta": "Euro"
+        },
+        "label": "30.716 € annui"
+      },
+      {
+        "id": "mur-research-assignments-321920",
+        "raw": "27.923 Euro",
+        "url": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321920",
+        "fields": {
+          "Importo annuale": "27923",
+          "Valuta": "Euro"
+        },
+        "label": "27.923 € annui"
+      },
+      {
+        "id": "mur-research-assignments-321922",
+        "raw": "28.471 Euro",
+        "url": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321922",
+        "fields": {
+          "Importo annuale": "28471",
+          "Valuta": "Euro",
+          "Periodicità": "24 MESI"
+        },
+        "label": null
+      }
+    ]
+  },
+  "copyRelease": null,
+  "block": "Modulo copy storico bloccato; proposte non attivate",
+  "previousRelease": {
+    "pr": 104,
+    "merge": "5750ebcac0aa1f3ff1e5a484b8ebff1fa288296d",
+    "pages": "48742193970",
+    "verified": 167
+  }
+}

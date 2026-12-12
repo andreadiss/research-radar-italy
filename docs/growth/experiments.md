@@ -233,3 +233,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 10/12 — Nessun A/B. Check deterministico: importo annuale con valuta esplicita, omissione quando incompleto o ambiguo, link MUR e storico invariati.
 
 11/12 — Niente A/B. Regressione su centesimi, valuta assente, periodicità ambigua e segnaposto. Verificare anche la presenza del link MUR in HTML.
+
+12/12 — Niente A/B. Regressione su unità annua esplicita, periodicità ambigua e fallback senza cifra; presenza del link MUR in HTML.

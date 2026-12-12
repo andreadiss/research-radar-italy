@@ -244,3 +244,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 10/12 — 26 ID delimitati per differenza tra snapshot, non data di pubblicazione. Non interpretato 321601, dove la notazione della cifra è ambigua; nessuna conversione né deduzione fiscale. Nessun retry GSC. Testi in proposta, non attivati sul sito.
 
 11/12 — Solo delta giornaliero: 8 importi annuali MUR conservati senza conversioni; esclusi 5 incerti e 154 senza cifra in cache. Nessuna modifica allo storico.
+
+12/12 — 8 importi con fonte MUR concordante e periodicità chiara; 3 casi numerici ambigui (321883, 321916, 321922), 34 cache senza cifra. Nessuna conversione né modifica allo storico.

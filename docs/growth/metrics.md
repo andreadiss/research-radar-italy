@@ -269,3 +269,5 @@ Snapshot 27/11: 3.533 ID, +51 rispetto al 26 (totale +173 dal 24), 20 fingerprin
 10/12 — Catalogo 3853, +26 ID (9 esposti), 2 fingerprint mutati vs controllo 09/12; cache 09/12 19:04 UTC. Copertura copy 30/102 tra home, prime otto di cinque landing e correlate; home 0/6, arretrato 72. Rotazione, non rilascio di nuovi testi. 5/26 importi verificati; nessun nuovo dato GSC/GA4.
 
 11/12 — Cache 10/12 21:00 UTC, 4020 ID (+167, 134 dottorati), 0 mutati vs 10/12. Copy attivo 25/89 (home 6, prime 8 di 5 landing e correlate deduplicate), arretrato 64. Proposte 10/20 nuovi esposti, 5/6 home, 0 pubblicate. Nessun nuovo dato GSC.
+
+12/12 — Cache 11/12 22:06 UTC: 4065 ID, +45, 0 rimossi e 0 fingerprint mutati. 16/90 copy precedenti attivi nel campione deduplicato (home6, prime8 di cinque landing, correlate), arretrato 74, home 0/6. 10 proposte su 17 nuovi esposti, 5/6 home, 0 pubblicate. Nessun aggiornamento GSC.

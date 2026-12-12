@@ -269,3 +269,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 10/12 — Impact 8, Confidence 9 (fedeltà), Effort 2, Risk 2: regola importi limitata ai 26 ID del nuovo lotto; 5 proposte copy restano separate dalla pubblicazione. #67 separata.
 
 11/12 — I/C/E/R 9/9/3/2: prima impedire cifre ambigue sui nuovi arrivi. Prossimo: verificare i 10 nuovi esposti restanti, inclusa 321813. #67 separata.
+
+12/12 — I/C/E/R 9/9/2/2: prima impedire cifre ambigue sui 45 nuovi arrivi. Prossimo: verificare i 7 nuovi esposti rimasti e i testi in coda. #67 separata.
