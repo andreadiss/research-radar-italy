@@ -106684,7 +106684,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-12-05T10:48:48.861Z"
+    "updatedAt": "2026-12-05T10:48:48.861Z",
+    "archivedAt": "2026-12-13T19:57:56.207Z"
   },
   {
     "id": "mur-research-contracts-319945",
@@ -106717,7 +106718,8 @@
     "reviewReasons": [
       "multiple_scientific_sectors"
     ],
-    "updatedAt": "2026-12-05T10:48:48.861Z"
+    "updatedAt": "2026-12-05T10:48:48.861Z",
+    "archivedAt": "2026-12-13T19:57:56.207Z"
   },
   {
     "id": "mur-research-assignments-320103",
@@ -106750,7 +106752,8 @@
     "reviewReasons": [
       "multiple_scientific_sectors"
     ],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-13T19:57:56.207Z"
   },
   {
     "id": "mur-research-assignments-320146",
@@ -106781,7 +106784,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-13T19:57:56.207Z"
   },
   {
     "id": "mur-research-assignments-320167",
@@ -106812,7 +106816,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-12T13:47:33.794Z"
+    "updatedAt": "2026-11-12T13:47:33.794Z",
+    "archivedAt": "2026-12-13T19:57:56.207Z"
   },
   {
     "id": "mur-postdoc-assignments-320180",
@@ -106843,7 +106848,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-12-05T10:48:48.861Z"
+    "updatedAt": "2026-12-05T10:48:48.861Z",
+    "archivedAt": "2026-12-13T19:57:56.207Z"
   },
   {
     "id": "mur-research-assignments-321063",
@@ -106876,7 +106882,8 @@
     "reviewReasons": [
       "unknown_region"
     ],
-    "updatedAt": "2026-11-27T15:07:25.897Z"
+    "updatedAt": "2026-11-27T15:07:25.897Z",
+    "archivedAt": "2026-12-13T19:57:56.207Z"
   },
   {
     "id": "mur-research-assignments-321101",
@@ -106907,7 +106914,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-28T14:13:43.138Z"
+    "updatedAt": "2026-11-28T14:13:43.138Z",
+    "archivedAt": "2026-12-13T19:57:56.207Z"
   },
   {
     "id": "mur-research-assignments-321102",
@@ -106938,7 +106946,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-28T14:13:43.138Z"
+    "updatedAt": "2026-11-28T14:13:43.138Z",
+    "archivedAt": "2026-12-13T19:57:56.207Z"
   },
   {
     "id": "mur-research-assignments-321165",
@@ -106969,7 +106978,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-11-30T16:57:15.818Z"
+    "updatedAt": "2026-11-30T16:57:15.818Z",
+    "archivedAt": "2026-12-13T19:57:56.207Z"
   },
   {
     "id": "mur-research-assignments-321264",
@@ -107000,7 +107010,8 @@
     "reviewStatus": "auto_published",
     "confidenceScore": 0.95,
     "reviewReasons": [],
-    "updatedAt": "2026-12-01T23:54:36.519Z"
+    "updatedAt": "2026-12-01T23:54:36.519Z",
+    "archivedAt": "2026-12-13T19:57:56.207Z"
   },
   {
     "id": "mur-fixed-term-researchers-155043",
@@ -107016,7 +107027,7 @@
     "gsd": "04/GEOS-03 - GEOGRAFIA FISICA, GEOMORFOLOGIA E GEOLOGIA APPLICATA",
     "fundingType": "Non specificato",
     "deadline": "2026-12-12",
-    "deadlineStatus": "closing_soon",
+    "deadlineStatus": "expired",
     "publishedAt": "2026-11-23",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155043",
@@ -107049,7 +107060,7 @@
     "gsd": "04/GEOS-01 - MINERALOGIA, PETROLOGIA, GEOCHIMICA, VULCANOLOGIA, GEORISORSE E APPLICAZIONI\n06/MEDS-02 - PATOLOGIA GENERALE E PATOLOGIA CLINICA",
     "fundingType": "Non specificato",
     "deadline": "2026-12-12",
-    "deadlineStatus": "closing_soon",
+    "deadlineStatus": "expired",
     "publishedAt": "2026-11-23",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155044",
@@ -119432,7 +119443,7 @@
     "gsd": "13/ECON-06 - ECONOMIA AZIENDALE",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-24",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154645",
@@ -119463,7 +119474,7 @@
     "gsd": "13/STAT-01 - STATISTICA",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-27",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154690",
@@ -119494,7 +119505,7 @@
     "gsd": "03/CHEM-06 - FONDAMENTI CHIMICI DELLE TECNOLOGIE",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-27",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154703",
@@ -119525,7 +119536,7 @@
     "gsd": "14/GSPS-08 - SOCIOLOGIA DEI PROCESSI ECONOMICI, DEL LAVORO, DELL'AMBIENTE E DEL TERRITORIO",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-27",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154704",
@@ -119556,7 +119567,7 @@
     "gsd": "02/PHYS-01 - FISICA SPERIMENTALE DELLE INTERAZIONI FONDAMENTALI E APPLICAZIONI",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-27",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154708",
@@ -119587,7 +119598,7 @@
     "gsd": "11/SDEA-01 - SCIENZE DEMOETNOANTROPOLOGICHE",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-27",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154710",
@@ -119618,7 +119629,7 @@
     "gsd": "06/MEDS-02 - PATOLOGIA GENERALE E PATOLOGIA CLINICA",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-27",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154803",
@@ -119652,7 +119663,7 @@
     "gsd": "06/MEDS-10 - GASTROENTEROLOGIA, MALATTIE INFETTIVE E MALATTIE CUTANEE",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-26",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320706",
@@ -119683,7 +119694,7 @@
     "gsd": "06/MEDS-24 - STATISTICA MEDICA, IGIENE GENERALE E APPLICATA E SCIENZE INFERMIERISTICHE GENERALI, CLINICHE, PEDIATRICHE E OSTETRICO-GINECOLOGICHE E NEONATALI",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-26",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320708",
@@ -119714,7 +119725,7 @@
     "gsd": "06/MEDS-24 - STATISTICA MEDICA, IGIENE GENERALE E APPLICATA E SCIENZE INFERMIERISTICHE GENERALI, CLINICHE, PEDIATRICHE E OSTETRICO-GINECOLOGICHE E NEONATALI",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-26",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320709",
@@ -119745,7 +119756,7 @@
     "gsd": "07/AGRI-08 - MICROBIOLOGIA AGRARIA, ALIMENTARE E AMBIENTALE",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-26",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320710",
@@ -119776,7 +119787,7 @@
     "gsd": "11/SDEA-01 - SCIENZE DEMOETNOANTROPOLOGICHE",
     "fundingType": "ERC",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-26",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320713",
@@ -119807,7 +119818,7 @@
     "gsd": "05/BIOS-05 - ECOLOGIA",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-26",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320717",
@@ -119838,7 +119849,7 @@
     "gsd": "06/MEDF-01 - SCIENZE DELL'ESERCIZIO FISICO E DELLO SPORT",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-26",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320719",
@@ -119871,7 +119882,7 @@
     "gsd": "05/BIOS-04 - ANATOMIA, BIOLOGIA CELLULARE E BIOLOGIA DELLO SVILUPPO COMPARATE",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-26",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320720",
@@ -119902,7 +119913,7 @@
     "gsd": "04/GEOS-03 - GEOGRAFIA FISICA, GEOMORFOLOGIA E GEOLOGIA APPLICATA",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-26",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320721",
@@ -119936,7 +119947,7 @@
     "gsd": "04/GEOS-03 - GEOGRAFIA FISICA, GEOMORFOLOGIA E GEOLOGIA APPLICATA",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-26",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320722",
@@ -119970,7 +119981,7 @@
     "gsd": "02/PHYS-01 - FISICA SPERIMENTALE DELLE INTERAZIONI FONDAMENTALI E APPLICAZIONI",
     "fundingType": "Non specificato",
     "deadline": "2026-12-27",
-    "deadlineStatus": "open",
+    "deadlineStatus": "closing_soon",
     "publishedAt": "2026-11-27",
     "sourceName": "MUR/Cineca",
     "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321161",
