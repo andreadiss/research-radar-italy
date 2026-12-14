@@ -1,0 +1,165 @@
+{
+  "asOf": "2026-12-12",
+  "advancedFrom": "2026-12-13",
+  "sourceCommit": "948d09295a5f4f3ee09a48228088f1537d187b5c",
+  "base": "copy-delta-2026-12-12.json",
+  "newIds": [],
+  "changedIds": [],
+  "removedIds": [],
+  "branch": "growth/2026-12-12-dottorati-sintesi",
+  "deploy": null,
+  "scope": "Prime 8 anteprime Dottorati. 321281 già attiva nelle card, solo l’anteprima è in PR. Due nuove proposte non attivate: blocco pubblicazione modulo storico. Non sovrascrivere il delta del mattino.",
+  "nextCheck": "Dal 14/12 cercare allegati collegabili ai singoli ID: https://www.polimi.it/dottorato/futuri-dottorandi/ammissione/bandi-e-posizioni-aperte/ . La sola data non prova la corrispondenza.",
+  "cards": [
+    {
+      "id": "mur-doctorates-321281",
+      "firstSeen": "2026-12-02T09:00:00+01:00",
+      "fingerprint": "59f1cd03f67dd340db8041f9d28ee4911c2cf32a4d1ded210c5208517c1e2014",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321281",
+      "original": {
+        "title": "BANDO DI CONCORSO PER L’AMMISSIONE AL CORSO DI DOTTORATO IN “LA COMPOSIZIONE MUSICALE COME ECOSISTEMA SONORO: PROCESSI CREATIVI TRA SCRITTURA STRUMENTALE, TECNOLOGIE DIGITALI E INTELLIGENZA ARTIFICIALE” (DOT2684YBC)",
+        "summary": "È indetta la procedura selettiva per l’ammissione al corso di dottorato di ricerca AFAM in “La composizione musicale come ecosistema sonoro: processi creativi tra scrittura strumentale, tecnologie digitali e intelligenza artificiale” (DOT2684YBC), XLII Ciclo (2026/2027 – 2028/2029), con sede amministrativa presso il Conservatorio di Musica “Giovanni Pierluigi da Palestrina” di Cagliari. Il corso di dottorato è istit..."
+      },
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "priority": 2,
+      "proposal": null,
+      "status": "revisionata",
+      "activeCardSummary": "Percorso AFAM del XLII ciclo al Conservatorio di Cagliari: processi creativi nella composizione tra scrittura strumentale e tecnologie digitali.",
+      "evidence": "Titolo e descrizione MUR: AFAM, XLII ciclo, Cagliari, scrittura strumentale e tecnologie digitali."
+    },
+    {
+      "id": "mur-doctorates-321863",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "3aee0114aa821f41aae3f0f19891a32b2a395c7140b2358742df6c8364357cb5",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321863",
+      "original": {
+        "title": "Al di là del paesaggio sonoro: prospettive musicologiche nella mappatura sonora degli ecosistemi e nell’interpretazione del territorio",
+        "summary": "Il dottorato unisce musicologia, composizione, informatica e IA (sonologia computazionale e deep learning) per mappare ecosistemi e interpretare il territorio. Le tematiche includono topologia sonora, estensione della landscape art, sostenibilità ambientale (Agenda ONU 2030: obiettivi 4, 9, 11, 13 e 15), consapevolezza ecologica e biodiversità (incluso il contrasto al plant blindness). Il progetto assume il Parco de..."
+      },
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "priority": 2,
+      "proposal": {
+        "title": "Mappatura sonora degli ecosistemi con musicologia e IA",
+        "summary": "Nel Parco della Murgia Materana, il progetto studia come usare dati sonori, biologici e geografici per la composizione assistita e per creare ambienti audiovisivi immersivi."
+      },
+      "status": "revisionata",
+      "activeCardSummary": null,
+      "evidence": "Descrizione MUR completa, fasi e caso di studio. Non dedurre la sede dal parco."
+    },
+    {
+      "id": "mur-doctorates-321679",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "47ee790a7c7258f54903cff8de1cfc823e338c053246ac0e9dbe20c8ef235b6a",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321679",
+      "original": {
+        "title": "BUILDING TRANSFERABLE PREDICTION MODELS OF DIABETES FROM GENETICS, PROTEOMICS AND METABOLOMICS DRIVERS IN SOUTH ASIA",
+        "summary": "L'ammissione al corso di Dottorato con relativa borsa a tema sara' decisa sulla base della valutazione del curriculum di studi e dei titoli di studio, della lettera di motivazione e di un elaborato illustrativo dello sviluppo di una possibile ricerca di dottorato, che i candidati invieranno contestualmente alla loro iscrizione al concorso"
+      },
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "priority": 2,
+      "proposal": null,
+      "status": "bloccata",
+      "activeCardSummary": null,
+      "evidence": "Tema già nel titolo, descrizione MUR solo procedurale: nessuna parafrasi."
+    },
+    {
+      "id": "mur-doctorates-321706",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "a26f6778206291824c594c6c6659b0528458c9dfd4fe9e771829803d2462ef86",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321706",
+      "original": {
+        "title": "AGENTIC TASK AND MOTION PLANNING FOR AUTONOMOUS ROBOTS",
+        "summary": "L'ammissione al corso di Dottorato con relativa borsa a tema sara' decisa sulla base della valutazione del curriculum di studi e dei titoli di studio, della lettera di motivazione e di un elaborato illustrativo dello sviluppo di una possibile ricerca di dottorato, che i candidati invieranno contestualmente alla loro iscrizione al concorso"
+      },
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "priority": 2,
+      "proposal": null,
+      "status": "bloccata",
+      "activeCardSummary": null,
+      "evidence": "Tema già nel titolo, descrizione MUR solo procedurale: nessuna parafrasi."
+    },
+    {
+      "id": "mur-doctorates-321374",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "0f3bb9ba08a3728c14a37f972571f2c8e0aaf0758a567fe08a6d619f8ae4eb78",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321374",
+      "original": {
+        "title": "PATRIMONIO MUSICALE: RICERCA ARTISTICA, FONTI, MEMORIE E INNOVAZIONI",
+        "summary": "Il Dottorato \"Patrimonio musicale: ricerca artistica, fonti, memorie e innovazioni\", promosso dal Conservatorio \"L. Perosi\" di Campobasso, valorizza il patrimonio musicale del Molise e del Mezzogiorno d'Italia attraverso approcci multidisciplinari che uniscono competenze teoriche e pratiche. Il corso mira a una formazione avanzata e interdisciplinare, che integra gli aspetti specifici del patrimonio musicale del ter..."
+      },
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "priority": 2,
+      "proposal": {
+        "title": "Patrimonio musicale del Molise e del Mezzogiorno",
+        "summary": "Tra i temi proposti: studio delle fonti, interpretazione di repertori inediti e rielaborazione attraverso jazz e musica elettronica."
+      },
+      "status": "revisionata",
+      "activeCardSummary": null,
+      "evidence": "Descrizione MUR e macroaree indicative; verificato fingerprint dopo variazione 09/12."
+    },
+    {
+      "id": "mur-doctorates-321697",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "863f6a6d322e8e3b33d93fa9f50c617a5e805446c68cec7aa23e85ef3375accd",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321697",
+      "original": {
+        "title": "ELECTRONICS",
+        "summary": "L'ammissione al corso di Dottorato con relativa borsa a tema sara' decisa sulla base della valutazione del curriculum di studi e dei titoli di studio, della lettera di motivazione e di un elaborato illustrativo dello sviluppo di una possibile ricerca di dottorato, che i candidati invieranno contestualmente alla loro iscrizione al concorso"
+      },
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "priority": 2,
+      "proposal": null,
+      "status": "bloccata",
+      "activeCardSummary": null,
+      "evidence": "Titolo generico e criteri di ammissione; settore non sufficiente per attribuire un tema. Non accorpare."
+    },
+    {
+      "id": "mur-doctorates-321698",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "741980f417e3c5a035b2ca1a9a19d198aa0468d1525a5952f988c79bc71fff67",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321698",
+      "original": {
+        "title": "ELECTRONICS",
+        "summary": "L'ammissione al corso di Dottorato con relativa borsa a tema sara' decisa sulla base della valutazione del curriculum di studi e dei titoli di studio, della lettera di motivazione e di un elaborato illustrativo dello sviluppo di una possibile ricerca di dottorato, che i candidati invieranno contestualmente alla loro iscrizione al concorso"
+      },
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "priority": 2,
+      "proposal": null,
+      "status": "bloccata",
+      "activeCardSummary": null,
+      "evidence": "Titolo generico e criteri di ammissione; settore non sufficiente per attribuire un tema. Non accorpare."
+    },
+    {
+      "id": "mur-doctorates-321707",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "be8022ad4d8b95adcbbc7a4b1f5be12b4f7bcefbdb1394d7996f45d2b0c48310",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321707",
+      "original": {
+        "title": "TELECOMMUNICATIONS",
+        "summary": "L'ammissione al corso di Dottorato con relativa borsa a tema sara' decisa sulla base della valutazione del curriculum di studi e dei titoli di studio, della lettera di motivazione e di un elaborato illustrativo dello sviluppo di una possibile ricerca di dottorato, che i candidati invieranno contestualmente alla loro iscrizione al concorso"
+      },
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "priority": 2,
+      "proposal": null,
+      "status": "bloccata",
+      "activeCardSummary": null,
+      "evidence": "Titolo generico e criteri di ammissione; settore non sufficiente per attribuire un tema. Non accorpare."
+    }
+  ]
+}

@@ -69,7 +69,10 @@ test("omits a new amount when the two official records disagree", () => {
 });
 
 test("does not display the INFN Lecce employer cost as the award", () => {
-  const record = find("mur-research-assignments-321025");
+  // Keep the active and archived cases independent of the latest catalog sync.
+  const source = find("mur-research-assignments-321025");
+  assert.ok(source);
+  const record = { ...source, archivedAt: null };
   assert.equal(positionAmountLabel(record), null);
   assert.equal(positionAmountLabel({ ...record, archivedAt: "2026-12-12" }), record.salaryOrAmount);
   assert.equal(positionAmountLabel({ ...record, sourceUrl: "https://example.org/" }), record.salaryOrAmount);

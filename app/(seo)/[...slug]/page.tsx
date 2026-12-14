@@ -9,7 +9,7 @@ import { isAvailableGrant, isOpenPosition } from "@/lib/opportunity-status";
 import { absoluteUrl, jsonLd } from "@/lib/seo";
 import { getSeoLandingPage, seoLandingPages, type SeoLandingPage } from "@/lib/seo-landing-pages";
 import { positionTitleContext } from "@/lib/position-title-context.mjs";
-import { positionCardPresentation } from "@/lib/position-card-copy.mjs";
+import { positionCardPresentation, reviewedPositionCardSummary } from "@/lib/position-card-copy.mjs";
 
 type PageProps = { params: { slug: string[] } };
 const openPositions = positions.filter((position) => isOpenPosition(position));
@@ -89,7 +89,11 @@ export default function SeoLandingRoute({ params }: PageProps) {
               {items.slice(0, 8).map((item) => (
                 <Link className="seo-result-link" href={item.href as Route} key={item.href}>
                   <strong>{item.title}</strong>
-                  {item.summary ? <span className="seo-result-summary">{item.summary}</span> : null}
+                  {item.summary ? (
+                    <span className={page.path === "/posizioni/dottorati" ? "seo-result-summary phd-summary" : "seo-result-summary"}>
+                      {item.summary}
+                    </span>
+                  ) : null}
                   <small>{item.meta}</small>
                 </Link>
               ))}
@@ -280,6 +284,12 @@ function landingPositionTypes(page: SeoLandingPage) {
   })).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "it"));
 }
 
+function doctoralSummary(position: (typeof positions)[number]) {
+  // Many PhD source summaries describe the admissions process, not the research.
+  const text = reviewedPositionCardSummary(position)?.trim();
+  return text && text !== positionCardPresentation(position).title.trim() ? text : null;
+}
+
 function landingItems(page: SeoLandingPage) {
   if (page.kind === "positions") {
     return positions
@@ -290,9 +300,11 @@ function landingItems(page: SeoLandingPage) {
       .map((position) => ({
         href: `/positions/${position.id}`,
         title: positionCardPresentation(position, positionTitleContext(position, openPositions).heading).title,
-        summary: page.path === "/posizioni/postdoc" && position.summary.trim() !== position.title.trim()
-          ? positionCardPresentation(position).summary
-          : null,
+        summary: page.path === "/posizioni/dottorati"
+          ? doctoralSummary(position)
+          : page.path === "/posizioni/postdoc" && position.summary.trim() !== position.title.trim()
+            ? positionCardPresentation(position).summary
+            : null,
         meta: [
           position.institution,
           position.discipline,

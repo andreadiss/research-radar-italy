@@ -1,0 +1,108 @@
+{
+  "asOf": "2026-12-14",
+  "sourceCommit": "2af1231acecd8e38464348bb88ae1d3c8a21743a",
+  "lastSuccessfulCheckAt": "2026-12-13T20:02:33.545Z",
+  "previousObservation": "2026-12-12",
+  "previousCommit": "948d09295a5f4f3ee09a48228088f1537d187b5c",
+  "newIds": [],
+  "removedIds": [],
+  "changedIds": [],
+  "exposed": 91,
+  "activeCopy": 16,
+  "exposedBacklog": 75,
+  "pr": 106,
+  "deploy": null,
+  "reviewRef": "copy-review-2026-12-12-dottorati.json",
+  "scope": "Only revalidation; use reviewRef by ID + fingerprint for originals, proposals, evidence and source URLs. Do not count as new copy.",
+  "polimi": "https://www.polimi.it/dottorato/futuri-dottorandi/ammissione/bandi-e-posizioni-aperte/",
+  "revalidations": [
+    {
+      "id": "mur-doctorates-321281",
+      "firstSeen": "2026-12-02T09:00:00+01:00",
+      "fingerprint": "59f1cd03f67dd340db8041f9d28ee4911c2cf32a4d1ded210c5208517c1e2014",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "revisionata",
+      "evidence": "321281: AFAM, XLII ciclo; sintesi già attiva per le card, anteprima in #106."
+    },
+    {
+      "id": "mur-doctorates-321863",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "3aee0114aa821f41aae3f0f19891a32b2a395c7140b2358742df6c8364357cb5",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "revisionata",
+      "evidence": "Descrizione completa MUR confermata; proposta non pubblicata, blocco del modulo copy."
+    },
+    {
+      "id": "mur-doctorates-321679",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "47ee790a7c7258f54903cff8de1cfc823e338c053246ac0e9dbe20c8ef235b6a",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "bloccata",
+      "evidence": "Il titolo riporta il tema; nessuna attività specifica in descrizione MUR."
+    },
+    {
+      "id": "mur-doctorates-321706",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "a26f6778206291824c594c6c6659b0528458c9dfd4fe9e771829803d2462ef86",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "bloccata",
+      "evidence": "Il titolo riporta il tema; nessuna attività specifica in descrizione MUR."
+    },
+    {
+      "id": "mur-doctorates-321374",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "0f3bb9ba08a3728c14a37f972571f2c8e0aaf0758a567fe08a6d619f8ae4eb78",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "revisionata",
+      "evidence": "Descrizione completa MUR confermata; proposta non pubblicata, blocco del modulo copy."
+    },
+    {
+      "id": "mur-doctorates-321697",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "863f6a6d322e8e3b33d93fa9f50c617a5e805446c68cec7aa23e85ef3375accd",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "bloccata",
+      "evidence": "Allegati non associabili a ID. MUR ore 23:59, ateneo ore 14 per il terzo bando: non assumere corrispondenza."
+    },
+    {
+      "id": "mur-doctorates-321698",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "741980f417e3c5a035b2ca1a9a19d198aa0468d1525a5952f988c79bc71fff67",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "bloccata",
+      "evidence": "Allegati non associabili a ID. MUR ore 23:59, ateneo ore 14 per il terzo bando: non assumere corrispondenza."
+    },
+    {
+      "id": "mur-doctorates-321707",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "be8022ad4d8b95adcbbc7a4b1f5be12b4f7bcefbdb1394d7996f45d2b0c48310",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "bloccata",
+      "evidence": "Allegati non associabili a ID. MUR ore 23:59, ateneo ore 14 per il terzo bando: non assumere corrispondenza."
+    }
+  ]
+}

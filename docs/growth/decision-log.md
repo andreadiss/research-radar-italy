@@ -246,3 +246,7 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 11/12 — Solo delta giornaliero: 8 importi annuali MUR conservati senza conversioni; esclusi 5 incerti e 154 senza cifra in cache. Nessuna modifica allo storico.
 
 12/12 — 8 importi con fonte MUR concordante e periodicità chiara; 3 casi numerici ambigui (321883, 321916, 321922), 34 cache senza cifra. Nessuna conversione né modifica allo storico.
+
+12/12 (anticipo 13/12) — Solo sintesi editoriali distinte dal titolo e ancora valide. Niente testo grezzo PhD, fusioni, cambi di classificazione, importi o interventi sul modulo copy bloccato. #67 separata.
+
+14/12 — Proposta importi, non applicata: conservare insieme immutabile degli ID al cutoff, con precedenza alle evidenze valide; per ID successivi ignoti restituire null. Simulazione in memoria su 2af1231: parità 4065/4065 e ID sintetico con cifra senza periodo da grezzo a null. Prima di adottare: test variazioni fonte/cifra, nuovi verificati e storico, senza mutare pipeline.
