@@ -89,7 +89,11 @@ export default function SeoLandingRoute({ params }: PageProps) {
               {items.slice(0, 8).map((item) => (
                 <Link className="seo-result-link" href={item.href as Route} key={item.href}>
                   <strong>{item.title}</strong>
-                  {item.summary ? <span className="seo-result-summary">{item.summary}</span> : null}
+                  {item.summary ? (
+                    <span className={page.path === "/posizioni/dottorati" ? "seo-result-summary phd-summary" : "seo-result-summary"}>
+                      {item.summary}
+                    </span>
+                  ) : null}
                   <small>{item.meta}</small>
                 </Link>
               ))}

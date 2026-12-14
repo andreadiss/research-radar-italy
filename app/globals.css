@@ -1435,6 +1435,7 @@ select {
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 8px;
+  overflow-wrap: anywhere;
   padding: 24px;
 }
 
@@ -2273,6 +2274,11 @@ select {
   overflow: hidden;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 3;
+}
+
+.seo-result-summary.phd-summary {
+  -webkit-line-clamp: unset;
+  overflow-wrap: anywhere;
 }
 
 .seo-result-link small {

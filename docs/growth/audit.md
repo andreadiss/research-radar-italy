@@ -371,3 +371,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 12/12 — #104: deploy riuscito, 167/167 verificate ieri; oggi ricontrollate 321864 (centesimi) e 321811 (omissione con link). Nuovi 321883 e 321916: cifra anomala e periodicità «12» non chiarita.
 
 12/12 (anticipo 13/12) — Dottorati: 133/150 aperti con la stessa sintesi procedurale, 106/150 in Altro e 4 coppie indistinguibili, non necessariamente duplicate. Prime 8: 5 procedurali, 2 testi troncati, 1 sintesi editoriale attiva. #105 ricontrollata su 321917 e 321883.
+
+14/12 — #106 su main 2af1231: Chromium 158, 321281 a 360 px tagliava la sintesi a 57/75 px, dettaglio largo 400 px. Dopo correzione 75/75 e 360 px. 321025 archiviata il 12/12: il test di importo ora costruisce esplicitamente lo stato attivo e quello archiviato. Logica e archivio invariati.
