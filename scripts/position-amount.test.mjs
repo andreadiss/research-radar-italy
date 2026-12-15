@@ -1,13 +1,47 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
+import { createRequire } from "node:module";
+import { createHash } from "node:crypto";
 import ts from "typescript";
 
 const source = readFileSync(new URL("../lib/position-amount.ts", import.meta.url), "utf8");
-const { outputText } = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext } });
-const { positionAmountLabel } = await import(`data:text/javascript;base64,${Buffer.from(outputText).toString("base64")}`);
+const { outputText } = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, esModuleInterop: true } });
+const requireLib = createRequire(new URL("../lib/position-amount.ts", import.meta.url));
+const exports = {};
+new Function("require", "exports", outputText)(requireLib, exports);
+const { positionAmountLabel } = exports;
 const positions = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
 const find = (id) => positions.find((row) => row.id === id);
+
+test("the legacy fallback remains limited to the exact 2af1231 IDs", () => {
+  const ids = Object.entries(requireLib("./legacy-amount-ids.json"))
+    .flatMap(([prefix, numbers]) => numbers.map(n => `${prefix}-${n}`)).sort();
+  assert.equal(new Set(ids).size, 4065);
+  assert.equal(createHash("sha256").update(ids.join("\n")).digest("hex"),
+    "a73f898d6191034b2295f5008c2eb699c9d51451135ac37aa784e3f7dd11629a");
+});
+
+test("unseen IDs never inherit an amount, including old imports and archived records", () => {
+  const record = find("mur-research-assignments-322003");
+  for (const id of ["mur-postdoc-assignments-1", "mur-doctorates-999999", "unknown"]) {
+    assert.equal(positionAmountLabel({ ...record, id }), null);
+    assert.equal(positionAmountLabel({ ...record, id, archivedAt: "2026-12-15" }), null);
+  }
+});
+
+test("14 December: require matching source and figure; omit incomplete evidence", () => {
+  const record = find("mur-research-assignments-322003");
+  assert.equal(positionAmountLabel(record), "22.500 € annui");
+  assert.equal(positionAmountLabel({ ...record, sourceUrl: record.sourceUrl + "/other" }), null);
+  assert.equal(positionAmountLabel({ ...record, salaryOrAmount: "33.682 Euro" }), null);
+  for (const id of ["mur-research-assignments-322000", "mur-research-contracts-322001",
+    "mur-research-assignments-322005", "mur-research-contracts-321943",
+    "mur-postdoc-assignments-321955", "mur-postdoc-assignments-321957", "mur-postdoc-assignments-322004",
+    "mur-research-assignments-321965", "mur-research-assignments-321966", "mur-research-assignments-321968"]) {
+    assert.equal(positionAmountLabel(find(id)), null, id);
+  }
+});
 
 test("11 December intake: verify annual amounts, omit conflicting periods and placeholders", () => {
   const record = find("mur-postdoc-assignments-321909");

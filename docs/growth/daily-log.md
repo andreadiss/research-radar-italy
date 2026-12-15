@@ -279,3 +279,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 12/12 (anticipo 13/12) — Sessione del 13/12 anticipata, non ripetere. Main 948d092 (#105, Pages 48950311002). copy-review-2026-12-12-dottorati.json: 8 verificate, 1 riuso, 2 proposte e 5 astensioni, 0 pubblicate. 335 test, TypeScript, build, audit dati e statico OK. Nessun deploy: QA browser mobile/tastiera non disponibile.
 
 14/12 — Main 2af1231, PR #106, registro copy-delta-2026-12-14.json. 8 rivalidazioni, 0 nuove riscritture. Rimossi troncamento e scorrimento orizzontale nel campione. 335 test, tsc, build produzione e audit OK; esito rilascio da verificare su GitHub e sito.
+
+15/12 — 08:03:42–08:09:46 UTC osservati fino al registro, qualità dati. #106 f47a425 Pages 49241045748 verificata su 321281. Main 575db7f, copy-delta-2026-12-15.json: 55 accodate, 10 riviste, 0 nuovi copy pubblicati (modulo bloccato). 338 test, TypeScript, build produzione e audit superati. Rilascio importi da verificare.

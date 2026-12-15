@@ -239,3 +239,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 12/12 (anticipo 13/12) — Confronto senza A/B: controllare in HTML la sintesi esatta di ogni anteprima PhD o la sua assenza. 321281 positiva, 321863 negativa. Nessuna inferenza su traffico o candidature.
 
 14/12 — #106: Chromium 360/390/1280, ordine 8 anteprime, sintesi 1/1 senza tagli, focus/Invio su 321281, 8 dettagli e scaduta 320108 con link alla fonte e ritorno per larghezza. Zero overflow orizzontale o errori nel campione dopo la correzione. Nessun A/B.
+
+15/12 — Confronto HTML rispetto all’export #106: importi storici invariati 4065/4065. Nuove: 18 etichette annuali con fonte, 37 omissioni, link ufficiali 55/55. Test negativi per ID mai visti, variazione fonte o cifra e conflitti INFN.

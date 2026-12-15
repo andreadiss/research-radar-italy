@@ -1,3 +1,11 @@
+import legacyIds from "./legacy-amount-ids.json";
+
+// Exact membership at 2af1231 (before the 14 December intake). Never extend
+// this snapshot: even an old notice can be imported for the first time.
+const legacyAmounts = new Set(Object.entries(legacyIds).flatMap(
+  ([prefix, numbers]) => numbers.map(number => `${prefix}-${number}`)
+));
+
 type AmountEvidence = { raw: string; label: string; source: string };
 
 // First observed in the 7 December 2026 MUR sync, compared by ID.
@@ -266,6 +274,25 @@ const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined
   "mur-research-assignments-321923": null,
   "mur-research-contracts-321906": null,
   "mur-research-contracts-321924": null,
+  // 14 December intake. MUR "Importo annuale" and "Valuta" checked 15 December.
+  "mur-postdoc-assignments-321911": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321911" },
+  "mur-postdoc-assignments-321914": { raw: "33.453 Euro", label: "33.453 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321914" },
+  "mur-postdoc-assignments-321915": { raw: "33.453 Euro", label: "33.453 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321915" },
+  "mur-postdoc-assignments-321967": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321967" },
+  "mur-postdoc-assignments-321985": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321985" },
+  "mur-postdoc-assignments-321987": { raw: "55.000 Euro", label: "55.000 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321987" },
+  "mur-postdoc-assignments-321988": { raw: "28.456 Euro", label: "28.456 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321988" },
+  "mur-postdoc-assignments-321990": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321990" },
+  "mur-postdoc-assignments-321994": { raw: "28.456 Euro", label: "28.456 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321994" },
+  "mur-research-assignments-321946": { raw: "22.500 Euro", label: "22.500 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321946" },
+  "mur-research-assignments-321947": { raw: "23.265 Euro", label: "23.265 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321947" },
+  "mur-research-assignments-321989": { raw: "22.500 Euro", label: "22.500 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321989" },
+  "mur-research-assignments-321997": { raw: "27.755 Euro", label: "27.755 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321997" },
+  "mur-research-assignments-322003": { raw: "22.500 Euro", label: "22.500 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322003" },
+  "mur-research-assignments-322006": { raw: "22.500 Euro", label: "22.500 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322006" },
+  "mur-research-contracts-321948": { raw: "48.000 Euro", label: "48.000 € annui", source: "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321948" },
+  "mur-research-contracts-321998": { raw: "39.224 Euro", label: "39.224 € annui", source: "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321998" },
+  "mur-research-contracts-322023": { raw: "28.456 Euro", label: "28.456 € annui", source: "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322023" },
 };
 
 export function positionAmountLabel(position: { id: string; salaryOrAmount: string; sourceUrl: string; archivedAt?: string | null }): string | null {
@@ -273,7 +300,9 @@ export function positionAmountLabel(position: { id: string; salaryOrAmount: stri
   if (!position.archivedAt &&
       position.id === "mur-research-assignments-321025" &&
       position.sourceUrl === "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321025") return null;
-  if (!Object.hasOwn(verifiedAmounts, position.id)) return position.salaryOrAmount;
+  if (!Object.hasOwn(verifiedAmounts, position.id)) {
+    return legacyAmounts.has(position.id) ? position.salaryOrAmount : null;
+  }
   const evidence = verifiedAmounts[position.id];
   if (!evidence || evidence.raw !== position.salaryOrAmount || evidence.source !== position.sourceUrl) return null;
   return evidence.label;
