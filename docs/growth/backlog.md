@@ -275,3 +275,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 12/12 (anticipo 13/12) — I/C/E/R 8/9/2/2 — mostrare solo sintesi PhD verificate. Prima del merge: QA 360/390/1280, focus, tastiera e troncamento. Dal 14/12 verificare allegati Polimi per 321697/8 e 321707; non attribuire temi per data.
 
 14/12 — I/C/E/R 8/10/2/2 — #106: chiudere verifica mobile, poi controlli remoti e Pages. Riprendere 321697/8 e 321707 solo con collegamento univoco ai progetti del Politecnico. #67 separata.
+
+15/12 — I/C/E/R 9/10/3/2 — importi: nessun valore grezzo su ID nuovi, parità storica e fonte preservata. 16/12: misurare i cinque criteri sui 92 esposti o sul nuovo denominatore. Distinguere 321985 e 321990 quando si sblocca il modulo copy.

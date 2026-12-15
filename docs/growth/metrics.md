@@ -275,3 +275,5 @@ Snapshot 27/11: 3.533 ID, +51 rispetto al 26 (totale +173 dal 24), 20 fingerprin
 12/12 (anticipo 13/12) — Rispetto a #105: 4.065 ID, +0/−0, 0 mutati. Copy attivo 16/90, arretrato 74. Anteprime PhD con sintesi: 0/8 live, 1/8 in build (1/1 idonea). GSC Web 13/11–10/12: 261 clic/6.355 impression vs 121/1.695 il 16/10–12/11; export 12/12, 2 gg di ritardo, consolidamento ND. Dottorati 124 clic solo sull’intero 11/09–10/12.
 
 14/12 — MUR 13/12 20:02 UTC: 4065 ID, +0/−0, 0 fingerprint mutati vs #105. 755 aperte, 149 PhD (133 stessa procedura, 105 Altro, 4 coppie indistinguibili). Copy 16/91, arretrato 75 (20 proposte valide in evidenza incluse le 2 in #106). Nessun nuovo export GSC.
+
+15/12 — MUR 14/12 22:49:44 UTC: 4120 ID (+55/−0, 0 cambi hash vs 2af1231), 774 aperti, 148 PhD (133 procedurali ripetuti, 105 Altro, 4 coppie). Copy 15/92, arretrato esposto 77, incluse 6 proposte valide. Nessun aggiornamento GSC.
