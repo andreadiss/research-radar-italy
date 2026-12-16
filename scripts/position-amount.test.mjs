@@ -14,6 +14,12 @@ const { positionAmountLabel } = exports;
 const positions = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
 const find = (id) => positions.find((row) => row.id === id);
 
+test("16 December: a budget is not an annual award", () => {
+  assert.equal(positionAmountLabel(find("mur-postdoc-assignments-322047")), "29.162 € annui");
+  assert.equal(positionAmountLabel(find("mur-postdoc-assignments-322084")), null);
+  assert.equal(positionAmountLabel(find("mur-research-contracts-322088")), null);
+});
+
 test("the legacy fallback remains limited to the exact 2af1231 IDs", () => {
   const ids = Object.entries(requireLib("./legacy-amount-ids.json"))
     .flatMap(([prefix, numbers]) => numbers.map(n => `${prefix}-${n}`)).sort();

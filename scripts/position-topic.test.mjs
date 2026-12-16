@@ -1,6 +1,30 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { positionTopicPresentation } from "../lib/position-topic.mjs";
+import { doctoralCallUrl, positionTopicPresentation } from "../lib/position-topic.mjs";
+import { readFileSync } from "node:fs";
+
+test("link only verified doctoral records to the university call, never infer an annex", () => {
+  const rows = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
+  const row = rows.find(item => item.id === "mur-doctorates-321697");
+  assert.equal(doctoralCallUrl(row), "https://www.polimi.it/dottorato/futuri-dottorandi/ammissione/bandi-e-posizioni-aperte/ciclo-42/3-bando");
+  for (const key of ["deadline", "institution", "positionType", "summary", "sourceUrl"]) {
+    assert.equal(doctoralCallUrl({ ...row, [key]: "different" }), null, key);
+  }
+  assert.equal(doctoralCallUrl({ ...row, id: "mur-doctorates-321666",
+    sourceUrl: row.sourceUrl.replace("321697", "321666") }), null);
+});
+
+test("labels only the complete doctoral admission template, not a mixed project description", () => {
+  const procedure = "L'ammissione al corso di Dottorato con relativa borsa a tema sara' decisa sulla base della valutazione del curriculum di studi e dei titoli di studio, della lettera di motivazione e di un elaborato illustrativo dello sviluppo di una possibile ricerca di dottorato, che i candidati invieranno contestualmente alla loro iscrizione al concorso";
+  assert.deepEqual(positionTopicPresentation("ELECTRONICS", procedure), {
+    label: "Procedura di ammissione", text: procedure
+  });
+  assert.equal(positionTopicPresentation("ELECTRONICS", procedure, false).label, "Argomento o descrizione del bando");
+  const mixed = procedure + ". Il progetto studia sensori ottici.";
+  assert.deepEqual(positionTopicPresentation("ELECTRONICS", mixed), {
+    label: "Argomento o descrizione del bando", text: mixed
+  });
+});
 
 test("keeps a substantive source description", () => {
   assert.deepEqual(

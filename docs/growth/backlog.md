@@ -277,3 +277,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 14/12 — I/C/E/R 8/10/2/2 — #106: chiudere verifica mobile, poi controlli remoti e Pages. Riprendere 321697/8 e 321707 solo con collegamento univoco ai progetti del Politecnico. #67 separata.
 
 15/12 — I/C/E/R 9/10/3/2 — importi: nessun valore grezzo su ID nuovi, parità storica e fonte preservata. 16/12: misurare i cinque criteri sui 92 esposti o sul nuovo denominatore. Distinguere 321985 e 321990 quando si sblocca il modulo copy.
+
+16/12 — I/C/E/R 9/9/4/2 — /posizioni/dottorati/ → scheda → bando: distinguere due link Electronics su otto, mantenere titolo ufficiale, mostrare l’orario dell’ateneo. Prossimo: verificare la sede nelle fonti dei 15 nuovi esposti, non dedurla dal finanziatore. Riprendere i temi 321697/8 solo con chiave univoca. Guida separata da #67 entro 23/12, 0/3 pubblicate, serve approvazione.

@@ -1,0 +1,1243 @@
+{
+  "asOf": "2026-12-16",
+  "sourceCommit": "8b0009513be41ef1bbb65d16e78d3722b4f35852",
+  "previousCommit": "575db7f325fe54f11f487dbf2e98b45e86842ff3",
+  "previousObservation": "2026-12-15",
+  "lastSuccessfulCheckAt": "2026-12-16T01:21:54.773Z",
+  "previousRelease": {
+    "pr": 107,
+    "merge": "b93546d",
+    "pages": 49495223986,
+    "live": "322003 verificata il 16/12"
+  },
+  "catalog": 4206,
+  "exposed": 87,
+  "exposedReviewed": 16,
+  "home": 6,
+  "homeReviewed": 0,
+  "exposedBacklog": 71,
+  "catalogBacklog": 4024,
+  "invalidatedReviews": 4,
+  "changedIds": [],
+  "removedIds": [],
+  "reviewed": 10,
+  "publishedCopy": 0,
+  "proposalsExposed": 5,
+  "exposedProposalIds": [
+    "mur-doctorates-321374",
+    "mur-doctorates-321863",
+    "mur-fixed-term-researchers-155275",
+    "mur-fixed-term-researchers-155286",
+    "mur-postdoc-assignments-321480"
+  ],
+  "releaseBranch": "growth/2026-12-16-dottorati",
+  "deploy": null,
+  "notes": "Originali in originalRef al commit indicato. Snapshot 05/12, ponte 66227e4 e delta successivi; proposte da cards e newIds per ID e fingerprint. Nessun upload copy, nessuna nuova proposta. 15 nuovi in evidenza. Le rivalidazioni non annullano le proposte anteriori. 321697/8: nessuna chiave MUR per gli allegati, solo rinvio al bando comune.",
+  "polimi": "https://www.polimi.it/dottorato/futuri-dottorandi/ammissione/bandi-e-posizioni-aperte/ciclo-42/3-bando",
+  "revalidations": [
+    {
+      "id": "mur-doctorates-321281",
+      "firstSeen": "2026-12-02T09:00:00+01:00",
+      "fingerprint": "59f1cd03f67dd340db8041f9d28ee4911c2cf32a4d1ded210c5208517c1e2014",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321281",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "original": "BANDO DI CONCORSO PER L’AMMISSIONE AL CORSO DI DOTTORATO IN “LA COMPOSIZIONE MUSICALE COME ECOSISTEMA SONORO: PROCESSI CREATIVI TRA SCRITTURA STRUMENTALE, TECNOLOGIE DIGITALI E INTELLIGENZA ARTIFICIALE” (DOT2684YBC)",
+      "status": "pubblicata",
+      "reviewRef": "copy-review-2026-12-12-dottorati.json"
+    },
+    {
+      "id": "mur-doctorates-321863",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "3aee0114aa821f41aae3f0f19891a32b2a395c7140b2358742df6c8364357cb5",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321863",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "original": "Al di là del paesaggio sonoro: prospettive musicologiche nella mappatura sonora degli ecosistemi e nell’interpretazione del territorio",
+      "status": "revisionata",
+      "reviewRef": "copy-review-2026-12-12-dottorati.json"
+    },
+    {
+      "id": "mur-doctorates-321679",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "47ee790a7c7258f54903cff8de1cfc823e338c053246ac0e9dbe20c8ef235b6a",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321679",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "original": "BUILDING TRANSFERABLE PREDICTION MODELS OF DIABETES FROM GENETICS, PROTEOMICS AND METABOLOMICS DRIVERS IN SOUTH ASIA",
+      "status": "bloccata",
+      "reviewRef": "copy-review-2026-12-12-dottorati.json"
+    },
+    {
+      "id": "mur-doctorates-321706",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "a26f6778206291824c594c6c6659b0528458c9dfd4fe9e771829803d2462ef86",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321706",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "original": "AGENTIC TASK AND MOTION PLANNING FOR AUTONOMOUS ROBOTS",
+      "status": "bloccata",
+      "reviewRef": "copy-review-2026-12-12-dottorati.json"
+    },
+    {
+      "id": "mur-doctorates-321374",
+      "firstSeen": "2026-12-08T09:00:00+01:00",
+      "fingerprint": "0f3bb9ba08a3728c14a37f972571f2c8e0aaf0758a567fe08a6d619f8ae4eb78",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321374",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "original": "PATRIMONIO MUSICALE: RICERCA ARTISTICA, FONTI, MEMORIE E INNOVAZIONI",
+      "status": "revisionata",
+      "reviewRef": "copy-review-2026-12-12-dottorati.json"
+    },
+    {
+      "id": "mur-doctorates-321697",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "863f6a6d322e8e3b33d93fa9f50c617a5e805446c68cec7aa23e85ef3375accd",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321697",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "original": "ELECTRONICS",
+      "status": "bloccata",
+      "reviewRef": "copy-review-2026-12-12-dottorati.json"
+    },
+    {
+      "id": "mur-doctorates-321698",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "741980f417e3c5a035b2ca1a9a19d198aa0468d1525a5952f988c79bc71fff67",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321698",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "original": "ELECTRONICS",
+      "status": "bloccata",
+      "reviewRef": "copy-review-2026-12-12-dottorati.json"
+    }
+  ],
+  "newIds": [
+    {
+      "id": "mur-postdoc-assignments-322047",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "49735d8a6c662843af63a622dd9a6a2ce252ca9c3bc2bf58b197a8dbaefc95fd",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322047",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322047",
+      "amount": {
+        "Importo annuale": "29162",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-postdoc-assignments-322048",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "60fe886c779878844a0b4e118a907873545e6810457da4eb625f9742a2c402c0",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc",
+        "related:mur-postdoc-assignments-322054"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322048",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322048",
+      "amount": {
+        "Importo annuale": "29162",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-postdoc-assignments-322054",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "46a123992b24e6a3463ee2dde675b56516ba25403481ff06936e0cf34ebb5d42",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc",
+        "related:mur-postdoc-assignments-322048"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322054",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322054",
+      "amount": {
+        "Importo annuale": "29162",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-research-assignments-322056",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "6cf5f148d529b5244519c3042a6e2a164fa564b54d6c43afc915cb9eb5974503",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "reason": "Titolo già informativo. Nessuna riscrittura.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322056",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322056",
+      "original": "Gestione e aggiornamento del database degli alberi fossili, analisi e pretrattamento di campioni lignei per la datazione al radiocarbonio nell’ambito delle ricerche dendrocronologiche del progetto STRONG.",
+      "proposal": null,
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322091",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "d658ad20690cd214c3ea1f6cc17bc0858aa2d8c04a6f091fe5106f65e7558b49",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "reason": "Titolo già informativo. Nessuna riscrittura.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322091",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322091",
+      "original": "Ingegnerizzazione di nanoparticelle per il controllo delle interazioni all'interfaccia nano-bio",
+      "proposal": null,
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-doctorates-322071",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "a3494155d08654313741b8387d084bfc7f87b50a0b179f78d86368bdc82dd474",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "bloccata",
+      "reason": "Testo di ammissione; mantenere il titolo specifico.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-322071",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322071",
+      "original": "SVILUPPO E VALIDAZIONE DI MODELLI E STRUMENTI NUMERICI PER L ANALISI DEL COMPORTAMENTO DEL COMBUSTIBILE MOX IN REATTORI VELOCI RAFFREDDATI A PIOMBO",
+      "proposal": null,
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155386",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "510687a4e5a7d297c77d75a7434450f4284ccc1d1115c8157e5e81243ba9e63c",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155386",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155386",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-postdoc-assignments-322050",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "5e791bc9e5a8eb7dd77a050bb8510bfd691eb2f7963d1066fb32d17dc1432001",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322050",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322050",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-postdoc-assignments-322057",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "4b8060cf0071651fe31ddd2314a1107a494bc91c870b55341026b3cfd51b149e",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322057",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322057",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-postdoc-assignments-322060",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "cd74276100d6f1e541c017ecf41e16a93ee81143d4e4beeb4fadbc0192e2d467",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322060",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322060",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-postdoc-assignments-322080",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "2f269cc7c114351e1b8249a3ed121fedb76f62ca1f37a9917dbe05723946ad36",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322080",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322080",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-postdoc-assignments-322082",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "9cc51a10eed8c376bf1c36ed8cdb249ac5b6eb55848b6010b2ea0efc992832ec",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322082",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322082",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-contracts-322063",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "57e193fc2b8483a2b91891733743ecf348f706196f3ceef7376d871304496ed2",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322063",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322063",
+      "amount": {
+        "Importo annuale": "48000",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-research-contracts-322067",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "913f890b30f137b2974c3cd95ac26a595b76a34082de7434f899db77579242b3",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322067",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322067",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-contracts-322068",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "bcd3d4f1760a067f53fb20e3dc48a053f480aa379946c1b3c3fe9d31fc672571",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322068",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322068",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155143",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "6e07d035846164b525e33ff3a6d699d22ff6842b9df6312577a7580dfb49cddf",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155143",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155143",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155144",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "d407a7667597b54708a118c09c73de49db8e74fd8113068cdc12f089820056a9",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155144",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155144",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155145",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "4bc6f1a20f8a604f0320c0a3aeb083623462aa1b403111f9e13cd42746e97471",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155145",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155145",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155146",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "8f26e120bd8bbdeb7f35dc4addd6a29fc33f9d26d7c5155265d41f498c0a5718",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155146",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155146",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155344",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "c189453b2a03f04e7d6f9d480f1c6bfa1c38a0cbdd6494c9fc6fa89c81cfa555",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155344",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155344",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155365",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "9647a856f2b0e7816a44862359fddb39351ed9b6e81526fa48ab70ae5f5e069d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155365",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155365",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155366",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "0186318e024e5f65d393f2a9af6dbf4757ad8507d5878f634c506aeb8189c986",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155366",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155366",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155368",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "54506005521783ef6b1553bec97b55ac985edcc5a67ce208172659673ed15862",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155368",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155368",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155370",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "4160c09281977a5953f900e70537b29eae9087c7b40305fa9b3793722bd358ed",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155370",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155370",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155371",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "95dbfe8f9a5cb7b8864fc83515ef5cafe3114360e54676061229e4d6ba7f87d1",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155371",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155371",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155372",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "bd7d0f8e24dc8e0689abccb1e39b9d0e529cec0b50a8ef77e4f423e8196f3f3f",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155372",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155372",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155373",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "e893ea77cc805ec126c58bcccff24c6d3665938f74f6b6cf631caf4c845d883d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155373",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155373",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155374",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "818bd51da8fe893e6657890a1404b421dc68e5a336ee34f2b063e2f1680e4dba",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155374",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155374",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155375",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "77144115e7ebee86687723ec6934ae0e68c2e9148cfc1c5aa88a44d9c7364575",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155375",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155375",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155376",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "a45b25db96216bf82ff265d1211e0587ce2d8e0859a677088cca16eedee425cd",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155376",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155376",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155377",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "6a7591c391cf3011fa9356065e53cadedcb42036ae2c7869aec486f0f7e7d021",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155377",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155377",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155383",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "8a8a3901f177014e1dc721808cb3d2bf8cfa8b937f5abde1ccfe6a3bf689ee31",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155383",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155383",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155384",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "397ed593e29ea17e0dfbe79500f8bd93cebb735fd2410871649df5e9d134840e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155384",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155384",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155385",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "be6fbff36fa81d252430ed7b951345a957c07028a418a68b6ecd2e970ed2ed9a",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155385",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155385",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155423",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "bd9ffddb79009e5b23367ab53d9bed8406d4acdce626639b8d2991f5072d144d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155423",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155423",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155443",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "f6e47f186c7c9fea9aa20533df3d248af7092623125f70ce28b2ea1eafab1905",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155443",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155443",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155444",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "17765c1adfc870e8b828aaf3ae13122470ef0ab828648abc509a7fcf88e8bf9e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155444",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155444",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155463",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "cf9437faefb5a3401c7c45353df0064d8007e1f084d4dcaa97c8c0b9f118b90e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155463",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155463",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155464",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "1d1051608219c11fee10c0ae8c8512bf6b3ba2163cc68382153a69631c21d885",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155464",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155464",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155465",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "eb6230063fd5c3f3eca9fc88ef933f0cda10acc2f19883d021b8c572c78197eb",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155465",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155465",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155466",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "0b2eebabfacf60b6f13a68f8b2efb5ce2902c1d3d24289e78f4f877fb77b1608",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155466",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155466",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155467",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "24ecc9f97339b58fc171c92d5b54ef6abe3a9539a940d8af94365e85a79c0eb4",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155467",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155467",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155468",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "da55189b1a376f9c197902b7a07404260c27f82e91e3ecd85a7ae7a7ead27e5c",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155468",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155468",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-postdoc-assignments-322043",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "b4c2863b9c5489c266f3b27b08543a987a9803dda0cfa65d2c4bce45c230fcd0",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322043",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322043",
+      "amount": {
+        "Importo annuale": "29162",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-postdoc-assignments-322044",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "381db35f345c22afde7b89f5be2b51153a91768417b00d1673ef5a139fea90dc",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322044",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322044",
+      "amount": {
+        "Importo annuale": "29162",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-postdoc-assignments-322049",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "91c33d26a7b22711be59eeb5e39b52d30ddc1321f44c35c80770b55f2cb9c49f",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322049",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322049",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-postdoc-assignments-322069",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "2f0c91840b1d665a784393b64f716484b0f8e220cd92a5796865c11a2aa78bea",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322069",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322069",
+      "amount": {
+        "Importo annuale": "29.162",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-postdoc-assignments-322072",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "0c69e3b39cd6b20bc37fa73e8eebc0ad60aa35f4c2c8c2136228a306bf97c68e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322072",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322072",
+      "amount": {
+        "Importo annuale": "38531",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-postdoc-assignments-322084",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "fffd3d1a91a60b49c0edf535301bb1cbeafcd0ca7e28073974a48df277077daa",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322084",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322084",
+      "amount": "omesso: budget indicativo, non compenso annuale verificato"
+    },
+    {
+      "id": "mur-postdoc-assignments-322087",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "d64a4145089b642a54258a6a70eb910e189e49d9589dd124f7affb8de4522d10",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322087",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322087",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-professor-calls-155343",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "61f754200cdd301481eb8dc1290d0b83d76184d641e165e39ff8933f77605b06",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155343",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155343",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-professor-calls-155425",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "c02857d3aa58b26b04650656ed54d8265256dcc58cdf8a812b0ae2ebcc57bba4",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155425",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155425",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-professor-calls-155426",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "89ebbc52e43d95bcfcec5022d07474d423211fc60fc83c2486b36bc9c65ef08d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155426",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155426",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-professor-calls-155427",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "be7f8af1ab82bdb60b0c42731740b7b0551bcec72619e0b7bb3a0fb9f4e9e75b",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155427",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155427",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-professor-calls-155428",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "ea28f9c46a3e1581df322a5ddfbd3b0fccecd878d82c9d8b58415ff4afbef37a",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155428",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155428",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-professor-calls-155429",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "8f61467a75ade03c2e8301caad1941ccfe4e27a59e61cdfde549b463f7cafd39",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155429",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155429",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-professor-calls-155430",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "5af881020456b95399abd80d5127d1cae821fb1a6c694386f378f0ad14cde3a8",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155430",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155430",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-professor-calls-155431",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "054dc60fe77f8eb19c7517644ec47cd9e4304aa6c98bb938b18ed31dca196935",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155431",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155431",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-professor-calls-155432",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "61a8484ed5b8f330c098a45be1cae4c2c415a8f461797a5f066e412dc5769157",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155432",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155432",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-professor-calls-155434",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "b411277e860d5e2bd3a2c7dfa17994b7bbd194bc7e20d00fadb06217b8117e76",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155434",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155434",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-professor-calls-155435",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "08f0f0653b0fc8645668b5eb56303e6ee397072a3a6ab738a8ab969ea790379c",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155435",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155435",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-professor-calls-155436",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "d321a5d6e7d1e40ed2659f918bff0ad216b109c2daf9fd284e75039555816bcf",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155436",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155436",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322024",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "020901b49b8b66c65bb4c3b413144633e997073906af3560f56718cccad21ad5",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322024",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322024",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322045",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "9ac82982859ee6f81565a7c811c96ee4fd6f219fb2c961a7e458f9c6fcaafd05",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322045",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322045",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322046",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "754b6bf729ee7f4b7918866b0a76b1f81f2e54e9359a9b3905fce0b28da6cb31",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322046",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322046",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322051",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "d7e2daa9e79e531960f68ffb70498b49aa74480a458db1e437866acdbaf8b203",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322051",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322051",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322052",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "c16cab0c63d8ddf7683cbc8e9cf1933297edb5f30845b643287d20096a9a37f8",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322052",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322052",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322053",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "dbc8e4ab618f13607c226a0fe4605bab0ea9ff9f73554ceb62b761823bc3a6c1",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322053",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322053",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322055",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "181ce9b1ccec4a40d029c6ccfe4a204a8a0e316148e623c295e4fcc18489abb0",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322055",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322055",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322058",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "33494e452bf16761b1ad8e9ac2a74137732c0d52a7fcffb50837f94a69cbf27c",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322058",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322058",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322059",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "674704e11558c3af7d029acc7fecf80e02e83557044a1814f952b145041a51b1",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322059",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322059",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322061",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "da40f0f76b5afd2f96c6eecc70ac71a68b3b39f84b30d8c37027b9ed8493036f",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322061",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322061",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322062",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "ab96e3d7c4bef5f634accd7653a2dd63a52c6cdd31604c7b74c936ae89960649",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322062",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322062",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322076",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "2f4d63eaab6eef59f1d9c17ce27f9b46a53c1a3819b76fa59faa525e823ac086",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322076",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322076",
+      "amount": {
+        "Importo annuale": "23620",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-research-assignments-322079",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "e4a82900d9b54225e92c23e6c9b7870a6e90cb78c0198a7b2b8dcc5cf189a688",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322079",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322079",
+      "amount": {
+        "Importo annuale": "28000",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-research-assignments-322083",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "4dd42f9aba1b4894cffd61b582cd91ce30eb2e9b626f596311e80b8596816da0",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322083",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322083",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322092",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "4bf54e06dc99f4d671fb67f58e1cdee8b4597fddf4a137676a623bf34a1577ac",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322092",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322092",
+      "amount": {
+        "Importo annuale": "23.265",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-research-assignments-322094",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "88360201016b25f94b6508fe83601799851ee7178cc8cef63745064879864d82",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322094",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322094",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322095",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "94056964bafbea8a07e195490cd800beccf651bc2632d074d496ea88d7c002ec",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322095",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322095",
+      "amount": {
+        "Importo annuale": "29.900",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-research-assignments-322096",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "17b3ad2c207796ee9e99274302a11e0d154c08eb70ed9e8628b926226863bc7d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322096",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322096",
+      "amount": {
+        "Importo annuale": "23.265",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-research-assignments-322097",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "b902dd993766bc2299b8bf74ea969f0f64ca87128a0391e6ff76783aa668f3df",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322097",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322097",
+      "amount": {
+        "Importo annuale": "24.320",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-research-assignments-322099",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "4bf48bd6dcc4fed2ac8c1195449e9149002f7cdecf9837ad43fae0d7d63836e8",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322099",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322099",
+      "amount": {
+        "Importo annuale": "23.265",
+        "Valuta": "Euro"
+      }
+    },
+    {
+      "id": "mur-research-assignments-322101",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "eb72dd91dc520e6847baa6452e533bf8d2d10f57aafb1eb47413808c06a5adfa",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322101",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322101",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-assignments-322104",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "fe27e3f2b8fb61beb5efcb3bfc57032fd824795e1a8b35e703554008481f3b4f",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322104",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322104",
+      "amount": "omesso: segnaposto"
+    },
+    {
+      "id": "mur-research-contracts-322088",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "db245086baeca41c4d9343c8512f99137cba5b5a9912230c67843192b0b302e4",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322088",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322088",
+      "amount": "omesso: budget indicativo, non compenso annuale verificato"
+    },
+    {
+      "id": "mur-technologists-155424",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "fffa63b114c9f8047dda07af369731712bc3ef38994829666683942e85019c44",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-technologists-155424",
+      "sourceUrl": "https://bandi.mur.gov.it/tecno.php/public/job/id_job/155424",
+      "amount": "omesso: segnaposto"
+    }
+  ]
+}
