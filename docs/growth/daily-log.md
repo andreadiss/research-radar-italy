@@ -281,3 +281,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 14/12 — Main 2af1231, PR #106, registro copy-delta-2026-12-14.json. 8 rivalidazioni, 0 nuove riscritture. Rimossi troncamento e scorrimento orizzontale nel campione. 335 test, tsc, build produzione e audit OK; esito rilascio da verificare su GitHub e sito.
 
 15/12 — 08:03:42–08:09:46 UTC osservati fino al registro, qualità dati. #106 f47a425 Pages 49241045748 verificata su 321281. Main 575db7f, copy-delta-2026-12-15.json: 55 accodate, 10 riviste, 0 nuovi copy pubblicati (modulo bloccato). 338 test, TypeScript, build produzione e audit superati. Rilascio importi da verificare.
+
+16/12 — Mercoledì, 07:55:05–08:09:02 UTC osservati fino al registro, sessione integrata Dottorati (tempi non sommati per agente). Verificata #107 b93546d Pages 49495223986 su 322003. Base 8b00095; [delta](copy-delta-2026-12-16.json): 86 accodate, riviste 8 Dottorati e 2 home, 0 nuovi copy pubblicati (upload bloccato). Bilancio in metrics; GSC Wizard payment_required. 342 test, TypeScript, produzione, audit dati/statico e Chromium OK; PR e Pages da verificare.

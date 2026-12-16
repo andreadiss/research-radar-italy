@@ -284,6 +284,13 @@ function landingPositionTypes(page: SeoLandingPage) {
   })).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "it"));
 }
 
+function doctoralSectorPreview(ssd: string) {
+  const entries = ssd.split(/\r?\n/).map(line => line.trim()).filter(Boolean);
+  if (!entries.every(line => /^-\s+\S/.test(line))) return ssd;
+  const sectors = [...new Set(entries.map(line => line.replace(/^-\s+/, "")))];
+  return sectors.length > 3 ? `${sectors.length} settori nella scheda` : sectors.join(", ");
+}
+
 function doctoralSummary(position: (typeof positions)[number]) {
   // Many PhD source summaries describe the admissions process, not the research.
   const text = reviewedPositionCardSummary(position)?.trim();
@@ -308,7 +315,9 @@ function landingItems(page: SeoLandingPage) {
         meta: [
           position.institution,
           position.discipline,
-          position.ssd && position.ssd !== "-" ? position.ssd : null,
+          position.ssd && position.ssd !== "-"
+            ? page.path === "/posizioni/dottorati" ? doctoralSectorPreview(position.ssd) : position.ssd
+            : null,
           `scadenza ${formatDate(position.deadline)}`
         ].filter(Boolean).join(" - ")
       }));

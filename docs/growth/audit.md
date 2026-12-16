@@ -375,3 +375,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 14/12 — #106 su main 2af1231: Chromium 158, 321281 a 360 px tagliava la sintesi a 57/75 px, dettaglio largo 400 px. Dopo correzione 75/75 e 360 px. 321025 archiviata il 12/12: il test di importo ora costruisce esplicitamente lo stato attivo e quello archiviato. Logica e archivio invariati.
 
 15/12 — 55 nuovi ID, 27 cifre grezze (es. /positions/mur-research-assignments-322000/ senza valuta), 28 segnaposto. Verificate 27 pagine MUR e 8 bandi INFN: 3 costi non compensi, 3 divergenze di precisione, 3 dati incompleti. Accettate 18 cifre annuali in euro.
+
+16/12 — 148 PhD aperti: 134 stessa procedura, 105 Altro, 4 coppie (321697/8, 321699/700, 321707/8, 321719/20), non duplicati accertati. Il [3° bando Polimi](https://www.polimi.it/dottorato/futuri-dottorandi/ammissione/bandi-e-posizioni-aperte/ciclo-42/3-bando) indica 14/01/2027 ore 14 italiane; MUR 321697 indica 23:59. Rinvio comune per 134 ID verificati (133 titoli normalizzati e uno troncato), non ai singoli allegati. Nuovi importi: 15/17 cifre confermate annuali in euro; esclusi budget 322084 e 322088, oltre a 69 segnaposto.

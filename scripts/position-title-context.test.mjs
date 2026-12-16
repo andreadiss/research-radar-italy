@@ -2,6 +2,25 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { positionTitleContext } from "../lib/position-title-context.mjs";
 
+test("distinguishes otherwise identical active doctoral records only by validated MUR reference", () => {
+  const record = number => ({
+    id: `mur-doctorates-${number}`, title: "ELECTRONICS", positionType: "PhD",
+    institution: "Politecnico di Milano", location: "Milano", deadline: "2027-01-14",
+    summary: "Ammissione", discipline: "Altro", ssd: "-",
+    sourceUrl: `https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/${number}`
+  });
+  const a = record(321697), b = record(321698);
+  assert.deepEqual(positionTitleContext(a, [a, b]), {
+    heading: "ELECTRONICS — MUR 321697", metadataSubject: "ELECTRONICS", murReference: "MUR 321697"
+  });
+  assert.equal(positionTitleContext(b, [a, b]).heading, "ELECTRONICS — MUR 321698");
+  assert.equal(positionTitleContext(a, [b]).heading, a.title);
+  for (const key of ["summary", "deadline", "location", "institution", "discipline", "ssd", "sourceUrl", "positionType"]) {
+    assert.equal(positionTitleContext(a, [a, { ...b, [key]: "different" }]).heading, a.title, key);
+  }
+  assert.equal(positionTitleContext({ ...a, sourceUrl: b.sourceUrl }, [a, b]).heading, a.title);
+});
+
 const common = {
   title: "Procedura selettiva per un incarico post-doc",
   institution: "Università di Milano",

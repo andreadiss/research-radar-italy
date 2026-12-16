@@ -241,3 +241,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 14/12 — #106: Chromium 360/390/1280, ordine 8 anteprime, sintesi 1/1 senza tagli, focus/Invio su 321281, 8 dettagli e scaduta 320108 con link alla fonte e ritorno per larghezza. Zero overflow orizzontale o errori nel campione dopo la correzione. Nessun A/B.
 
 15/12 — Confronto HTML rispetto all’export #106: importi storici invariati 4065/4065. Nuove: 18 etichette annuali con fonte, 37 omissioni, link ufficiali 55/55. Test negativi per ID mai visti, variazione fonte o cifra e conflitti INFN.
+
+16/12 — Test di percorso, non A/B. Chromium 360/390/1280 px: 8/8 link distinti nello stesso ordine, 1/1 sintesi idonea (321281, non 321863); Tab/Invio, focus sulla fonte e ritorno anche su 320108 archiviata, 27 percorsi. A 360 px 321374 da 403 a 133 px, 40 settori conservati nel dettaglio. Export: 134 procedure e rinvii, 8 riferimenti MUR, 86/86 link fonte su nuovi ID.

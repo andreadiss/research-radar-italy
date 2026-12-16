@@ -11,7 +11,7 @@ import { positionMetadataTitle } from "@/lib/position-metadata-title.mjs";
 import { positionAmountLabel } from "@/lib/position-amount";
 import { positionTitleContext } from "@/lib/position-title-context.mjs";
 import { positionCardPresentation } from "@/lib/position-card-copy.mjs";
-import { positionTopicPresentation } from "@/lib/position-topic.mjs";
+import { doctoralCallUrl, positionTopicPresentation } from "@/lib/position-topic.mjs";
 import { relatedPositions } from "@/lib/related-positions";
 import { seoLandingPages } from "@/lib/seo-landing-pages";
 import { italyToday, isOpenPosition } from "@/lib/opportunity-status";
@@ -77,7 +77,9 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
   const related = relatedPositions(position, positions, italyToday());
   const modifiedTime = validModifiedTime(position.publishedAt, position.updatedAt);
   const titleContext = positionTitleContext(position, openPositions);
-  const topic = positionTopicPresentation(position.title, position.summary);
+  const active = isOpenPosition(position);
+  const topic = positionTopicPresentation(position.title, position.summary, active);
+  const callUrl = active ? doctoralCallUrl(position) : null;
 
   // These records contain short source extracts, not complete job descriptions.
   // Use WebPage until the requirements for truthful JobPosting markup are met.
@@ -123,13 +125,14 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
           Torna alle posizioni aperte
         </Link>
         <article className="detail-card">
-          {!isOpenPosition(position) ? <p role="status"><strong>Opportunità archiviata.</strong> La scadenza è trascorsa oppure il bando non compare più nell'ultima raccolta della fonte. Verifica eventuali aggiornamenti sulla fonte ufficiale.</p> : null}
+          {!active ? <p role="status"><strong>Opportunità archiviata.</strong> La scadenza è trascorsa oppure il bando non compare più nell'ultima raccolta della fonte. Verifica eventuali aggiornamenti sulla fonte ufficiale.</p> : null}
           <div className="badges">
             <span className="badge type">{position.positionType}</span>
             <span className="badge">{position.discipline}</span>
           </div>
-          <h1>{titleContext.heading}</h1>
+          <h1>{titleContext.murReference ? position.title : titleContext.heading}</h1>
           <div className="job-meta">
+            {titleContext.murReference ? <span>{titleContext.murReference}</span> : null}
             <span>{position.institution}</span>
             <span>{position.department}</span>
             <span>{position.location}</span>
@@ -146,6 +149,12 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
             <DetailItem label="Lingua" value={position.language} />
           </div>
 
+          {callUrl ? (
+            <p className="summary">
+              Il <a href={callUrl}>3° bando del Politecnico di Milano (42° ciclo)</a> indica come termine
+              le <strong>14:00 del 14 gennaio 2027</strong> (ora italiana). Verifica l’orario e gli allegati sul sito dell’ateneo prima di candidarti.
+            </p>
+          ) : null}
           <h2>{topic.label}</h2>
           <p className="summary">{topic.text}</p>
 

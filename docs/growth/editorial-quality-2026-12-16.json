@@ -1,0 +1,1239 @@
+{
+  "asOf": "2026-12-16",
+  "sourceCommit": "8b0009513be41ef1bbb65d16e78d3722b4f35852",
+  "population": "6 home + prime 8 per 5 percorsi, fino a 3 correlate per seme, ID deduplicati. Snapshot del catalogo, non popolarità.",
+  "method": "Lettura titolo e descrizione fonte, SSD/GSD o area esplicita compatibile con la categoria; no generico, ammissione o sola ripetizione del titolo. Sede = città di lavoro esplicita, non città finanziatore o sede amministrativa. Fonte MUR rispondente con titolo coerente, non verifica del PDF. false = criterio non soddisfatto o insufficiente, non errore certo. null = non valutato. Non è verifica della leggibilità su ogni superficie.",
+  "siteEvidence": "RTT: prima Città della sezione attività, inclusa Rome/Roma; 322056 Via Irnerio 42, Bologna, https://ricercatm.unibo.it/incarichiricerca_segretari/_bandi/2008/ProceduraSelettiva452%5B575%5DTutor.htm",
+  "order": [
+    "yes",
+    "gap",
+    "ND"
+  ],
+  "totals": {
+    "theme": [
+      62,
+      25,
+      0
+    ],
+    "discipline": [
+      74,
+      13,
+      0
+    ],
+    "site": [
+      21,
+      0,
+      66
+    ],
+    "description": [
+      52,
+      35,
+      0
+    ],
+    "source": [
+      87,
+      0,
+      0
+    ]
+  },
+  "fullyAssessed": 21,
+  "lowerBound": 7,
+  "denominator": 87,
+  "records": [
+    {
+      "id": "mur-postdoc-assignments-322047",
+      "fingerprint": "49735d8a6c662843af63a622dd9a6a2ce252ca9c3bc2bf58b197a8dbaefc95fd",
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322047",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-322048",
+      "fingerprint": "60fe886c779878844a0b4e118a907873545e6810457da4eb625f9742a2c402c0",
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc",
+        "related:mur-postdoc-assignments-322054"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322048",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-322054",
+      "fingerprint": "46a123992b24e6a3463ee2dde675b56516ba25403481ff06936e0cf34ebb5d42",
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc",
+        "related:mur-postdoc-assignments-322048"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322054",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-321946",
+      "fingerprint": "acec95ee44ba9833f971b06c1756dde661b37a4bfa2381411c5018314057c5fc",
+      "surfaces": [
+        "home"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321946",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-322056",
+      "fingerprint": "6cf5f148d529b5244519c3042a6e2a164fa564b54d6c43afc915cb9eb5974503",
+      "surfaces": [
+        "home"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322056",
+      "theme": true,
+      "discipline": true,
+      "site": true,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-322091",
+      "fingerprint": "d658ad20690cd214c3ea1f6cc17bc0858aa2d8c04a6f091fe5106f65e7558b49",
+      "surfaces": [
+        "home"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322091",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-doctorates-320522",
+      "fingerprint": "ae2cff5678cc40ea1caa893315c2c614efb72c0e99b81332be678b2cc46bf978",
+      "surfaces": [
+        "related:mur-doctorates-321281"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320522",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-doctorates-320570",
+      "fingerprint": "21bb36bd8b5fc471239b82f241d7f3ea4b8b956d512a919e678afeb17395d940",
+      "surfaces": [
+        "related:mur-doctorates-321281"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320570",
+      "theme": true,
+      "discipline": false,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-doctorates-321281",
+      "fingerprint": "59f1cd03f67dd340db8041f9d28ee4911c2cf32a4d1ded210c5208517c1e2014",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321281",
+      "theme": true,
+      "discipline": false,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-doctorates-321300",
+      "fingerprint": "11cc6466cd7bfd38937ceaaa598127b7730969a26a61c40eac544f4de18b7a36",
+      "surfaces": [
+        "related:mur-doctorates-321281"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321300",
+      "theme": true,
+      "discipline": false,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-doctorates-321374",
+      "fingerprint": "0f3bb9ba08a3728c14a37f972571f2c8e0aaf0758a567fe08a6d619f8ae4eb78",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321374",
+      "theme": true,
+      "discipline": false,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-doctorates-321674",
+      "fingerprint": "bef87f255a9c449c96eb626b01fa0731ef7e2719efda70c45f4b20cdaa6f17a5",
+      "surfaces": [
+        "related:mur-doctorates-321706"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321674",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-doctorates-321679",
+      "fingerprint": "47ee790a7c7258f54903cff8de1cfc823e338c053246ac0e9dbe20c8ef235b6a",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321679",
+      "theme": true,
+      "discipline": false,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-doctorates-321697",
+      "fingerprint": "863f6a6d322e8e3b33d93fa9f50c617a5e805446c68cec7aa23e85ef3375accd",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321697",
+      "theme": false,
+      "discipline": false,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-doctorates-321698",
+      "fingerprint": "741980f417e3c5a035b2ca1a9a19d198aa0468d1525a5952f988c79bc71fff67",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321698",
+      "theme": false,
+      "discipline": false,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-doctorates-321699",
+      "fingerprint": "e035e2102c8a021b48a0a820c7af388b1a351b65cf6a5fa922f8850ad7682d7b",
+      "surfaces": [
+        "related:mur-doctorates-321706"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321699",
+      "theme": false,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-doctorates-321700",
+      "fingerprint": "9b802b5ff683e9621533d2ad4b8f421897c115bf7e28187620ba5938aa69fdcf",
+      "surfaces": [
+        "related:mur-doctorates-321706"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321700",
+      "theme": false,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-doctorates-321706",
+      "fingerprint": "a26f6778206291824c594c6c6659b0528458c9dfd4fe9e771829803d2462ef86",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321706",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-doctorates-321863",
+      "fingerprint": "3aee0114aa821f41aae3f0f19891a32b2a395c7140b2358742df6c8364357cb5",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321863",
+      "theme": true,
+      "discipline": false,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-doctorates-322071",
+      "fingerprint": "a3494155d08654313741b8387d084bfc7f87b50a0b179f78d86368bdc82dd474",
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322071",
+      "theme": true,
+      "discipline": false,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-154203",
+      "fingerprint": "b1e3c462523409701eaa101290f21d33b8a36d8b6a0e052860ea12bf9912c101",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-155386"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154203",
+      "theme": false,
+      "discipline": true,
+      "site": true,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-154225",
+      "fingerprint": "aea0b0d3564d174bd78f7d390bad6fdc000020bfb5a4aa565f0aea1dc5cfdf61",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-155293",
+        "related:mur-fixed-term-researchers-155286"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154225",
+      "theme": false,
+      "discipline": true,
+      "site": true,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-154371",
+      "fingerprint": "e1d835ff1e05b1d8dd105171c0e68cbc95b3ad0882adaf04ed6e7f64b96fb002",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-155275"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154371",
+      "theme": true,
+      "discipline": true,
+      "site": true,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-154373",
+      "fingerprint": "e6e499a874ca6ad6f6a3c09262aca242a37b189b0fef2054c9eca879c52d8bbb",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-155275"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154373",
+      "theme": true,
+      "discipline": true,
+      "site": true,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-154383",
+      "fingerprint": "29df6c5c2807f42f9dc873de79a0dd7e26484d5af98e93396fa2d11e2df41829",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-155386"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154383",
+      "theme": false,
+      "discipline": true,
+      "site": true,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-154507",
+      "fingerprint": "d25f123fcf1e0841a0f26392be7b9d4f0417b5b786770db720bf00ae791f20ed",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-155283",
+        "related:mur-fixed-term-researchers-155284",
+        "related:mur-fixed-term-researchers-155285"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154507",
+      "theme": true,
+      "discipline": true,
+      "site": true,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-154686",
+      "fingerprint": "b08c1899d5154ad9ce874fe23be718976d15a2d54b9b6c5c84ad39135902595e",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-155293",
+        "related:mur-fixed-term-researchers-155286"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154686",
+      "theme": false,
+      "discipline": true,
+      "site": true,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-154687",
+      "fingerprint": "031ba666d13f1fa13c5dc17bd10fb53161380c1166141cdc962fa2b25a5a1586",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-155293",
+        "related:mur-fixed-term-researchers-155286"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154687",
+      "theme": false,
+      "discipline": true,
+      "site": true,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-154745",
+      "fingerprint": "edda9dac39fc05958b130e799435d1ce5e9cfe993ebf61ab7d168f55d223c86e",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-155283",
+        "related:mur-fixed-term-researchers-155284",
+        "related:mur-fixed-term-researchers-155285"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154745",
+      "theme": false,
+      "discipline": true,
+      "site": true,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-154746",
+      "fingerprint": "ecfc9f09728fca3820c5db406740e79de492ad7158662274086bc2456304f04b",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-155283",
+        "related:mur-fixed-term-researchers-155284",
+        "related:mur-fixed-term-researchers-155285"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154746",
+      "theme": false,
+      "discipline": true,
+      "site": true,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-154904",
+      "fingerprint": "7c67c32746ea76e1e9f821351564e3d5982668898159ff2cbce49cb618202ba6",
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154904",
+      "theme": false,
+      "discipline": false,
+      "site": true,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-154984",
+      "fingerprint": "9e9f1521ff949559022b5c12afd030bafb7dfd4cd7c74881c1547d88372a702d",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-155275"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154984",
+      "theme": false,
+      "discipline": true,
+      "site": true,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-154985",
+      "fingerprint": "d84098fe7d18170026c5d156b53711a531f1f19f3f7804db25aee70e4a992070",
+      "surfaces": [
+        "related:mur-fixed-term-researchers-155386"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154985",
+      "theme": false,
+      "discipline": true,
+      "site": true,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-155275",
+      "fingerprint": "484951b75fd469c1faf826023f4b4fdf73046b1ca961f9ccba8d44fd539b7f76",
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155275",
+      "theme": false,
+      "discipline": true,
+      "site": true,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-155283",
+      "fingerprint": "5b6ee22dde7688239fce1ef1e91fca41f13af6da3b40a6a7ec3f2e9b3d49d9c6",
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155283",
+      "theme": true,
+      "discipline": true,
+      "site": true,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-155284",
+      "fingerprint": "a92d01c39904a82454a17e4eb96c9ee5fe2a4767aebbe5851e75823557cdc3ae",
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155284",
+      "theme": true,
+      "discipline": true,
+      "site": true,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-155285",
+      "fingerprint": "ee211c7d620d85a8a92e7adb3692a67bf1af21c5895c5db61008530ef2f2b9d4",
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155285",
+      "theme": true,
+      "discipline": true,
+      "site": true,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-155286",
+      "fingerprint": "3f9321e4335c0819d9338a501e8abc513e04d0248aa4e7b73c8f668840e520c7",
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155286",
+      "theme": true,
+      "discipline": true,
+      "site": true,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-155293",
+      "fingerprint": "6ec0ce96888499870e3eedfb059a6be84e12a9a437d7c1cfce15d1bbd07d5470",
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155293",
+      "theme": true,
+      "discipline": true,
+      "site": true,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-fixed-term-researchers-155386",
+      "fingerprint": "510687a4e5a7d297c77d75a7434450f4284ccc1d1115c8157e5e81243ba9e63c",
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155386",
+      "theme": false,
+      "discipline": false,
+      "site": true,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-320264",
+      "fingerprint": "6044a3d7d821da2cb04d651bfeb613af0259f4cb747f80c0f67f3ecef4d8008c",
+      "surfaces": [
+        "related:mur-postdoc-assignments-322047",
+        "related:mur-postdoc-assignments-322050",
+        "related:mur-postdoc-assignments-322057",
+        "related:mur-postdoc-assignments-322060"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320264",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-320365",
+      "fingerprint": "d4ed7cee183ddc6f894cbc68c7138e86a7fa5552f34c6da42a0b8cc13b3a9804",
+      "surfaces": [
+        "related:mur-postdoc-assignments-321565",
+        "related:mur-postdoc-assignments-321362",
+        "related:mur-postdoc-assignments-321373",
+        "related:mur-postdoc-assignments-321375"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320365",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-320370",
+      "fingerprint": "8be0d20879dd6d25e39be67a4da7ee5851a617aebd2393f03127987638ea4b95",
+      "surfaces": [
+        "related:mur-postdoc-assignments-322047",
+        "related:mur-postdoc-assignments-322050",
+        "related:mur-postdoc-assignments-322057",
+        "related:mur-postdoc-assignments-322060"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320370",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-320453",
+      "fingerprint": "d71b3696ebbdefa1895cf3d636c7fcaadf2a696e278661180ca3b85912aa86a2",
+      "surfaces": [
+        "related:mur-postdoc-assignments-322080",
+        "related:mur-postdoc-assignments-322082"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/320453",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-321012",
+      "fingerprint": "54880e9b762d2e01ad87fec3a04dedaa5dbf905115acc8e585b96596dad61fcc",
+      "surfaces": [
+        "related:mur-postdoc-assignments-322047",
+        "related:mur-postdoc-assignments-322050",
+        "related:mur-postdoc-assignments-322057",
+        "related:mur-postdoc-assignments-322060"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321012",
+      "theme": false,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-321014",
+      "fingerprint": "bb26bd1375d7e82d7c3031a2349ec965b63803751e3900868e9c99fe2609dfb4",
+      "surfaces": [
+        "related:mur-postdoc-assignments-322080",
+        "related:mur-postdoc-assignments-322082"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321014",
+      "theme": false,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-321017",
+      "fingerprint": "5a7a49aa763abe3cc48de30519adca5589468a6aaf81e15ee87ee45d86733e50",
+      "surfaces": [
+        "related:mur-postdoc-assignments-322080",
+        "related:mur-postdoc-assignments-322082"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321017",
+      "theme": false,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-321222",
+      "fingerprint": "1efc2bf5180b6ce68efe914ffcc6c24e630962eeff84b3f6ab86971b2f7347cf",
+      "surfaces": [
+        "related:mur-postdoc-assignments-321565",
+        "related:mur-postdoc-assignments-321362",
+        "related:mur-postdoc-assignments-321373",
+        "related:mur-postdoc-assignments-321375"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321222",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-321320",
+      "fingerprint": "0ef031da6a0db6342cec83f743b2264fafc473b8dcb2f1cd3427b02e529297fd",
+      "surfaces": [
+        "related:mur-postdoc-assignments-322048",
+        "related:mur-postdoc-assignments-322054"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321320",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-321362",
+      "fingerprint": "e6e7fa82c5f434b5a9c9b9f6ebbf59d7a7dbf52b246affa6738dab674e79dda0",
+      "surfaces": [
+        "/posizioni/psicologia",
+        "related:mur-postdoc-assignments-321565",
+        "related:mur-postdoc-assignments-321373",
+        "related:mur-postdoc-assignments-321375"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321362",
+      "theme": false,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-321373",
+      "fingerprint": "2b8986891be375e1b7bddcb96e3d599457c8224e19f4bbd79b5bf9940394a059",
+      "surfaces": [
+        "/posizioni/psicologia",
+        "related:mur-postdoc-assignments-321362"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321373",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-321375",
+      "fingerprint": "a9d12d63b1cca15faa2677b792b785c210ff8638c19cc4383f97dc02cd1d8854",
+      "surfaces": [
+        "/posizioni/psicologia"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321375",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-321480",
+      "fingerprint": "700fe82808c3dedbcabf55db9502f0572f958fdcaf340eba3ef1dea8d2543c90",
+      "surfaces": [
+        "related:mur-postdoc-assignments-322048",
+        "related:mur-postdoc-assignments-322054"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321480",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-321565",
+      "fingerprint": "a337129db8c2ebb854466a4b1332cc1539cebbd3e7cbf8a63b9372b2b1adeda2",
+      "surfaces": [
+        "/posizioni/psicologia"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321565",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-322050",
+      "fingerprint": "5e791bc9e5a8eb7dd77a050bb8510bfd691eb2f7963d1066fb32d17dc1432001",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322050",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-322057",
+      "fingerprint": "4b8060cf0071651fe31ddd2314a1107a494bc91c870b55341026b3cfd51b149e",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322057",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-322060",
+      "fingerprint": "cd74276100d6f1e541c017ecf41e16a93ee81143d4e4beeb4fadbc0192e2d467",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322060",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-322080",
+      "fingerprint": "2f269cc7c114351e1b8249a3ed121fedb76f62ca1f37a9917dbe05723946ad36",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322080",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-postdoc-assignments-322082",
+      "fingerprint": "9cc51a10eed8c376bf1c36ed8cdb249ac5b6eb55848b6010b2ea0efc992832ec",
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322082",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-319451",
+      "fingerprint": "075224a19477e3aac696b38cfea8dbe3346b3b931f475daab25912fd0f858484",
+      "surfaces": [
+        "related:mur-research-assignments-322091"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/319451",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-320406",
+      "fingerprint": "b15706eada5cd2169976a992c5e9cb28c3e8145863545d2f0735322caa626b0e",
+      "surfaces": [
+        "related:mur-research-assignments-322091"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/320406",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-320455",
+      "fingerprint": "1198bb243c361bf6e4dee4048539f47b973d422126cda4cb64aaa3f2273a90fb",
+      "surfaces": [
+        "related:mur-research-assignments-322056"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/320455",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-320622",
+      "fingerprint": "380919402ae0d0354b2f4b2a1eeacc92a8078236be5ce09f259b59b6c99f5438",
+      "surfaces": [
+        "related:mur-research-assignments-321946"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/320622",
+      "theme": true,
+      "discipline": false,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-320922",
+      "fingerprint": "47abec33d8c48d92088cbebc9365b6981b09b13ffeb763d2aeaa144b65bdcc49",
+      "surfaces": [
+        "related:mur-research-assignments-321482",
+        "related:mur-research-assignments-321483",
+        "related:mur-research-assignments-321067",
+        "related:mur-research-assignments-321068"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/320922",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-321067",
+      "fingerprint": "299bcaa22dd78f39400cb08f9b9742bceb138d15c2f453117a21297db52c2a78",
+      "surfaces": [
+        "/posizioni/psicologia",
+        "related:mur-research-assignments-321482",
+        "related:mur-research-assignments-321483"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321067",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-321068",
+      "fingerprint": "d7ce5ea969b838692921da165e5e6b240c35a1b43086ba075cbee6addfbfb249",
+      "surfaces": [
+        "/posizioni/psicologia"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321068",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-321208",
+      "fingerprint": "aee690b20298afb3025a96c0f9f41956751ea5641aca16df03577134f02464a0",
+      "surfaces": [
+        "related:mur-research-assignments-321946"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321208",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-321322",
+      "fingerprint": "5a38b71e283754d56a4620f8ddb594cc6f0a562eaf961fbca6aec66756f68cc3",
+      "surfaces": [
+        "related:mur-research-assignments-322091"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321322",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-321325",
+      "fingerprint": "47ecbec43be1769b9dade302119ff94f8f70b785dc252fdf9d48e5388941e59c",
+      "surfaces": [
+        "related:mur-research-assignments-322056"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321325",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-321407",
+      "fingerprint": "ed26a75d3a185b3b145374054cfa44b71c34d1b9df4453ad63767ca32647b52c",
+      "surfaces": [
+        "related:mur-research-assignments-322056"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321407",
+      "theme": false,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-321460",
+      "fingerprint": "2ff23adbbbc65c42221e6107337366d12bdca87c795a75aa41b2c6cb859f47ca",
+      "surfaces": [
+        "related:mur-research-assignments-321946"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321460",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-321482",
+      "fingerprint": "1da74ad6119e707860028ef1f021211dd3734a9244143da9c0f707c3b6a57b92",
+      "surfaces": [
+        "/posizioni/psicologia",
+        "related:mur-research-assignments-321483",
+        "related:mur-research-assignments-321067",
+        "related:mur-research-assignments-321068"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321482",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-assignments-321483",
+      "fingerprint": "08716d3f7c1667d514930993f369084179b856acc2e2c600f5965c6b9c2c195f",
+      "surfaces": [
+        "/posizioni/psicologia",
+        "related:mur-research-assignments-321482",
+        "related:mur-research-assignments-321067",
+        "related:mur-research-assignments-321068"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321483",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-contracts-320307",
+      "fingerprint": "1d12cef42a8deb78b30196543b3f5456f2cedb40effacfafd1936a1ccafab66e",
+      "surfaces": [
+        "related:mur-research-contracts-322067",
+        "related:mur-research-contracts-322068",
+        "related:mur-research-contracts-322063",
+        "related:mur-research-contracts-321998"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320307",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-contracts-321001",
+      "fingerprint": "cc3187490bc8ff6834d3aa0557ff433c16f96fe38ee3f6063d618d1ae9a6bf2c",
+      "surfaces": [
+        "related:mur-research-contracts-322067",
+        "related:mur-research-contracts-322068",
+        "related:mur-research-contracts-322063",
+        "related:mur-research-contracts-321998"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321001",
+      "theme": false,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-research-contracts-321002",
+      "fingerprint": "bbabac35c58c28dba22b3b02d1aea994495715a04b08e5ab58afe947a3c9b7c8",
+      "surfaces": [
+        "related:mur-research-contracts-321943",
+        "related:mur-research-contracts-321948",
+        "related:mur-research-contracts-321952"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321002",
+      "theme": false,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-research-contracts-321003",
+      "fingerprint": "0ca2a5fe2b1f5d8ce7a1496b46a46c7fb3af10b4edfdcd56ca14ca2bbd51ced9",
+      "surfaces": [
+        "related:mur-research-contracts-321943",
+        "related:mur-research-contracts-321948",
+        "related:mur-research-contracts-321952"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321003",
+      "theme": false,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-research-contracts-321004",
+      "fingerprint": "411d8826c2a9c8f18d84d6c33a30660ae9115be4089289885a641a09fefd9d87",
+      "surfaces": [
+        "related:mur-research-contracts-321943",
+        "related:mur-research-contracts-321948",
+        "related:mur-research-contracts-321952"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321004",
+      "theme": false,
+      "discipline": true,
+      "site": null,
+      "description": false,
+      "source": true
+    },
+    {
+      "id": "mur-research-contracts-321324",
+      "fingerprint": "8bb9e95350ae073b8c9b8f1ede987db8f80bf792a18cf73bfe55c5df0446b413",
+      "surfaces": [
+        "related:mur-research-contracts-322067",
+        "related:mur-research-contracts-322068",
+        "related:mur-research-contracts-322063",
+        "related:mur-research-contracts-321998"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321324",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-contracts-321943",
+      "fingerprint": "cfe409fce8a10a38e5e9373bd13dc73b1faaaed9ed45a6fff2fe08c871703d79",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321943",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-contracts-321948",
+      "fingerprint": "4a4dd286ce00e72601185f54792498c6c24ef7d8208f29f0f4fd17fa97c06764",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321948",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-contracts-321952",
+      "fingerprint": "fbaf2043b753b6a4ead0d2ea6ee28cb6e00a873c0da14c7c04aae03d6ab98ad4",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321952",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-contracts-321998",
+      "fingerprint": "cdf79ef4cf8bdc39d5fd6bbf49aacef5fe92e8a7626afe644abef579219d65ac",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321998",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-contracts-322023",
+      "fingerprint": "fb5eeff424a5a869a982526bb1f3e1c5ddecdcc49ea1d725612ccf29ede47b4c",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322023",
+      "theme": true,
+      "discipline": false,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-contracts-322063",
+      "fingerprint": "57e193fc2b8483a2b91891733743ecf348f706196f3ceef7376d871304496ed2",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322063",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-contracts-322067",
+      "fingerprint": "913f890b30f137b2974c3cd95ac26a595b76a34082de7434f899db77579242b3",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322067",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    },
+    {
+      "id": "mur-research-contracts-322068",
+      "fingerprint": "bcd3d4f1760a067f53fb20e3dc48a053f480aa379946c1b3c3fe9d31fc672571",
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322068",
+      "theme": true,
+      "discipline": true,
+      "site": null,
+      "description": true,
+      "source": true
+    }
+  ]
+}

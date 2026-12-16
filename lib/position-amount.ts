@@ -293,6 +293,22 @@ const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined
   "mur-research-contracts-321948": { raw: "48.000 Euro", label: "48.000 € annui", source: "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321948" },
   "mur-research-contracts-321998": { raw: "39.224 Euro", label: "39.224 € annui", source: "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321998" },
   "mur-research-contracts-322023": { raw: "28.456 Euro", label: "28.456 € annui", source: "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322023" },
+  // 16 December: checked individual MUR annual amounts and currencies, not indicative budgets.
+  "mur-postdoc-assignments-322047": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322047" },
+  "mur-postdoc-assignments-322048": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322048" },
+  "mur-postdoc-assignments-322054": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322054" },
+  "mur-research-contracts-322063": { raw: "48.000 Euro", label: "48.000 € annui", source: "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322063" },
+  "mur-postdoc-assignments-322043": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322043" },
+  "mur-postdoc-assignments-322044": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322044" },
+  "mur-postdoc-assignments-322069": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322069" },
+  "mur-postdoc-assignments-322072": { raw: "38.531 Euro", label: "38.531 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322072" },
+  "mur-research-assignments-322076": { raw: "23.620 Euro", label: "23.620 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322076" },
+  "mur-research-assignments-322079": { raw: "28.000 Euro", label: "28.000 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322079" },
+  "mur-research-assignments-322092": { raw: "23.265 Euro", label: "23.265 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322092" },
+  "mur-research-assignments-322095": { raw: "29.900 Euro", label: "29.900 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322095" },
+  "mur-research-assignments-322096": { raw: "23.265 Euro", label: "23.265 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322096" },
+  "mur-research-assignments-322097": { raw: "24.320 Euro", label: "24.320 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322097" },
+  "mur-research-assignments-322099": { raw: "23.265 Euro", label: "23.265 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322099" },
 };
 
 export function positionAmountLabel(position: { id: string; salaryOrAmount: string; sourceUrl: string; archivedAt?: string | null }): string | null {
