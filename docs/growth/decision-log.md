@@ -254,3 +254,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 15/12 — Limitare il fallback all’insieme esatto 2af1231, immutabile. Precedenza alle evidenze esplicite; senza prova omettere la riga, anche per importazioni tardive. Nessuna modifica alla pipeline. 321697/8: allegati Polimi 5979 e 5981 senza chiave MUR, non associare.
 
 16/12 — Bilancio: continuare il confronto Dottorati; privilegiare orario e bando dell’ateneo rispetto alla riscrittura di una procedura. Titoli ufficiali intatti, riferimenti MUR solo per omonimie confermate; nessuna attribuzione agli allegati. Correggere il metodo sulle sedi: verificare città di lavoro separatamente. Clic e impression crescono, CTR scende; dati anteriori al rilascio, nessuna inferenza sulle candidature.
+
+17/12 — Separare intervento dati dal copy. Solo 7 ID con riscontri specifici e controlli anti-variazione, nessuna regola geografica generale. 322153 e 322158 cifre divergenti; 322148 e 322150 includono oneri dell’ente: non mostrare. Nessun riuso di dati d’archivio. UniPG: PDF diretto 403 nel controllo HTTP, nessun nuovo link.

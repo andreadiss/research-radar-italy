@@ -12,6 +12,15 @@ type AmountEvidence = { raw: string; label: string; source: string };
 // Official pages checked on 8 December: "Importo annuale" and "Valuta".
 // Null means the official record did not show a complete amount.
 const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined>> = {
+  // 17 Dec: individual MUR annual euro values. Omit employer costs and inconsistent figures.
+  "mur-postdoc-assignments-322170": { raw: "38.000 Euro", label: "38.000 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322170" },
+  "mur-research-contracts-322168": { raw: "37.000 Euro", label: "37.000 € annui", source: "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322168" },
+  "mur-research-assignments-322143": { raw: "23.265 Euro", label: "23.265 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322143" },
+  "mur-postdoc-assignments-322070": { raw: "35.213 Euro", label: "35.213 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322070" },
+  "mur-research-assignments-322144": { raw: "22.500 Euro", label: "22.500 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322144" },
+  "mur-research-assignments-322152": { raw: "22.500 Euro", label: "22.500 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322152" },
+  "mur-research-assignments-322165": { raw: "28.456 Euro", label: "28.456 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322165" },
+  "mur-research-assignments-322172": { raw: "22.500 Euro", label: "22.500 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322172" },
   // Official MUR and INFN figures differ in precision: withhold the amount.
   "mur-postdoc-assignments-321529": null,
   "mur-research-contracts-321520": { raw: "48.548 Euro", label: "48.548 € annui", source: "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321520" },

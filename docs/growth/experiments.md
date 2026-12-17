@@ -243,3 +243,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 15/12 — Confronto HTML rispetto all’export #106: importi storici invariati 4065/4065. Nuove: 18 etichette annuali con fonte, 37 omissioni, link ufficiali 55/55. Test negativi per ID mai visti, variazione fonte o cifra e conflitti INFN.
 
 16/12 — Test di percorso, non A/B. Chromium 360/390/1280 px: 8/8 link distinti nello stesso ordine, 1/1 sintesi idonea (321281, non 321863); Tab/Invio, focus sulla fonte e ritorno anche su 320108 archiviata, 27 percorsi. A 360 px 321374 da 403 a 133 px, 40 settori conservati nel dettaglio. Export: 134 procedure e rinvii, 8 riferimenti MUR, 86/86 link fonte su nuovi ID.
+
+17/12 — Chromium 360/390/1280: 8 anteprime ordinate più 321698 e 320108 archivio, 30 percorsi tastiera e ritorno, 18 controlli sottolineatura e focus 3 px. Nessun overflow nel campione. Importi HTML 8/25, 17 omissioni, link MUR 25/25.

@@ -14,6 +14,15 @@ const { positionAmountLabel } = exports;
 const positions = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
 const find = (id) => positions.find((row) => row.id === id);
 
+test("17 December: exclude employer costs, conflicting figures and rounding", () => {
+  for (const id of [322148, 322150, 322153, 322158]) {
+    assert.equal(positionAmountLabel(find(`mur-postdoc-assignments-${id}`)), null);
+  }
+  const record = find("mur-research-assignments-322152");
+  assert.equal(positionAmountLabel(record), "22.500 € annui");
+  assert.equal(positionAmountLabel({ ...record, salaryOrAmount: "23.000 Euro" }), null);
+});
+
 test("16 December: a budget is not an annual award", () => {
   assert.equal(positionAmountLabel(find("mur-postdoc-assignments-322047")), "29.162 € annui");
   assert.equal(positionAmountLabel(find("mur-postdoc-assignments-322084")), null);
