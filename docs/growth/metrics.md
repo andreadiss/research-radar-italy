@@ -281,3 +281,5 @@ Snapshot 27/11: 3.533 ID, +51 rispetto al 26 (totale +173 dal 24), 20 fingerprin
 16/12 — 01:21:54 UTC MUR, 4206 ID (+86/−0, 0 hash mutati), 828 aperti. Copy 16/87, arretrato esposto 71, 5 proposte ancora pertinenti. [Qualità](editorial-quality-2026-12-16.json): 7/87 limite inferiore, completi 21/87; lacune tema 25, area 13, descrizione 35, fonte 0; 66 sedi ND. Chiarezza visiva complessiva ND.
 
 GSC Web, Grafico al 10/12 (export 12/12, ritardo 2 giorni allora, 6 oggi, consolidamento ND). Clic/impression, CTR, posizione ponderata ≈: 27/11–03/12 88/1962 4,49% 7,73 → 04–10/12 114/2787 4,09% 8,19. 16/10–12/11 121/1695 7,14% 6,76 → 13/11–10/12 261/6355 4,11% 7,73. Solo 11/09–10/12: Dottorati 124 clic, Postdoc 51, RTT 27, Contratti 11, Guide 0/16. Non-brand e indice attuale ND. Nessuna attribuzione.
+
+17/12 — 4231 ID, 812 aperti, +25/−0, nessun cambio fingerprint sugli ID precedenti. 149 PhD, 134 procedurali, 106 Altro, 4 coppie. 42 semi (6 home e prime 8 × 5 percorsi deduplicati) + 102 suggerimenti → 87 ID, copy 14/87, arretrato 73. 14 nuove esposte; nessun nuovo dato GSC.

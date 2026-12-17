@@ -1,0 +1,438 @@
+{
+  "asOf": "2026-12-17",
+  "sourceCommit": "4e3134e39955933fb1b67f4b0de594d4cd7dd94f",
+  "previousCommit": "8b0009513be41ef1bbb65d16e78d3722b4f35852",
+  "previousObservation": "2026-12-16",
+  "lastSuccessfulCheckAt": "2026-12-16T16:05:40.861Z",
+  "previousRelease": {
+    "pr": 108,
+    "merge": "b5f0486cd81d41a5f583364530dca23b0e677fc1",
+    "pages": 49751010177,
+    "live": "321697 MUR + Polimi 14:00, 17/12"
+  },
+  "catalog": 4231,
+  "exposed": 87,
+  "exposedReviewed": 14,
+  "home": 6,
+  "homeReviewed": 0,
+  "exposedBacklog": 73,
+  "catalogBacklog": 4049,
+  "invalidatedReviews": 4,
+  "changedIds": [],
+  "removedIds": [],
+  "reviewed": 10,
+  "publishedCopy": 0,
+  "proposalsExposedBeforeReview": [
+    321374,
+    321863,
+    155275,
+    321480
+  ],
+  "releaseBranch": "growth/2026-12-17-fonti-dottorati",
+  "deploy": null,
+  "notes": "05/12 + ponte 66227e4 + delta newIds e changed: 4206/4206 riconciliati. 14 nuovi esposti. Denominatore e copertura prima di questa revisione. Originali in originalRef al sourceCommit; fingerprint dopo correzioni di presentazione, inputFingerprint prima ove diverso. Le correzioni delle sedi non sono pubblicazioni copy. Proposte bloccate fino allo sblocco esplicito del modulo. Importi: confronto Importo annuale e Valuta MUR; omessi se discordanti o costi.",
+  "newIds": [
+    {
+      "id": "mur-postdoc-assignments-322153",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "d1bfe1f06ab4ec9540983e2f3cf4929651986a5be1a499bc19eab1143d00a8ae",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "Sezione INFN Roma, non Frascati. Importo discordante per centesimi.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322153",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322153",
+      "inputFingerprint": "68baef8799544741e59e1c50693e04f0fcc3195e488e62d0872309fa0db897ff",
+      "original": "Test della natura dei buchi neri tramite le onde gravitazionali emesse da oggetti compatti senza orizzonte.",
+      "proposal": null,
+      "verifiedFields": {
+        "location": "Roma",
+        "verificationUrl": "https://jobs.dsi.infn.it/borseassegni/pdf/getfile.php?filename=29442.pdf"
+      },
+      "amount": "omesso: valori divergenti"
+    },
+    {
+      "id": "mur-postdoc-assignments-322170",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "745fbe1a3226377d8cbe1cd5401e54967e519cdfb4893fc2da4cc5cd1c4c5062",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "Titolo specifico. Descrizione sintetica, non ampliare senza evidenza.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322170",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322170",
+      "original": "Simulazioni atomistiche dell’attrito aerodinamico in condizioni di gas rarefatto e regime ipersonico",
+      "proposal": null,
+      "amount": "38.000 € annui"
+    },
+    {
+      "id": "mur-research-assignments-322151",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "88980a8bc13f8b3e4f7a229895dadc7e4a1e91ac6f9bc2f1d4de12f402cfa020",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "reason": "IFC-CNR URT Firenze, non Pisa. Descrizione esplicita sul MUR.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322151",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322151",
+      "inputFingerprint": "d85a87a0107e8c54e9f066077b7013dc6dc320629b9957770d37c52f947b7f21",
+      "original": "(EDTGS) – caratterizzazione delle alterazioni delle modifiche post-trascrizionali nel cancro, sia a livello del singolo gene sia a livello dell’intero trascrittoma",
+      "proposal": null,
+      "verifiedFields": {
+        "location": "Firenze"
+      },
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-research-contracts-322168",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "4a9bdf93f9482ad716b0febe07af8a748074aa517331ce38c34c60137bf20a74",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "revisionata",
+      "reason": "Il titolo riporta il tema; non inferire altri requisiti.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322168",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322168",
+      "original": "Dinamiche di apprendimento di rete neurali biologici e artificiali",
+      "proposal": null,
+      "amount": "37.000 € annui"
+    },
+    {
+      "id": "mur-research-contracts-322174",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "da7af67fc2af9fa81bdb187f7989e09f172a78e4ff641f3b644bd51c1c44fc59",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "bloccata",
+      "reason": "Titolo generico; proposta sul melanoma dal testo MUR. Upload modulo bloccato.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322174",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322174",
+      "original": "INNOVATION",
+      "proposal": {
+        "title": "Melanoma metastatico: come si sviluppa la resistenza alle terapie mirate"
+      },
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-doctorates-322123",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "c6843cd74b22553fbffa197799c215fb62d86ec5ee51b93892d62955282999b9",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "bloccata",
+      "reason": "Ammissione aggregata, cinque posti. MUR settori 06/12/14. Non assegnare un solo tema né una sede didattica. Verificare link diretto accessibile UniPG, D.R. 3117/2026.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-322123",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322123",
+      "original": "Bando per l'ammissione a 5 posizioni Corsi di Dottorato XLII ciclo a.a. 2026_2027",
+      "proposal": null,
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-fixed-term-researchers-154883",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "662bd7a901105039027ab6fe4a157b4ce99055b07862286fbc96003b676380a0",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-154883",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154883",
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155323",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "a41db639a382b63d3823874717e4897d8c5a46f475ff08f33eb3a3a7e87f8251",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "status": "revisionata",
+      "reason": "MUR conferma San Michele all’Adige come luogo attività. Non dedurre tema dal settore.",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155323",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155323",
+      "original": "Valutazione comparativa a n. 1 posto di ricercatore a tempo determinato L. 240/2010 – gsd 07/AGRI-03, ssd AGRI-03/A (Arboricoltura generale e coltivazioni arboree) - Centro Agricoltura Alimenti Ambiente",
+      "proposal": null,
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155324",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "5d6618a5a1cddbaad606b86ab95a221e8455e3716b6c9b3617a388cac9ca6b3f",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155324",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155324",
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155325",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "56484348ba7fa9bc15c9c124780f7f6bd13b590e0747e7bc396cb774387c7a80",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155325",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155325",
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-postdoc-assignments-322148",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "99c7ebddedb1f531a4726654ae8967711a002f85871b39a51ccf0db458c6a76e",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "Sede e durata esplicite nel bando UniCal, non usare il costo per l’ente.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322148",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322148",
+      "inputFingerprint": "4b79f32eb158a333892f90b09ae025a2c780453b6aa042f0115bcff2d3a4511d",
+      "original": "Sintesi e caratterizzazione di film elettrocromici ed elettrofluorocromici per lo sviluppo di dispositivi innovativi contenenti sistemi plasmonici e per lo scale-up dei dimostratori.",
+      "proposal": null,
+      "verifiedFields": {
+        "institution": "Università della Calabria",
+        "department": "Dipartimento di Fisica",
+        "location": "Rende",
+        "region": "Calabria",
+        "duration": "12 mesi",
+        "verificationUrl": "https://unical.portaleamministrazionetrasparente.it/archivio22_bandi-di-concorso_0_36952_874_1.html"
+      },
+      "amount": "omesso: oneri amministrazione inclusi"
+    },
+    {
+      "id": "mur-postdoc-assignments-322150",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "12872e7dbe2a55ebd81f7936ed7e933b87c352db01ddb38c79806dd1e384a20f",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "Postdoc, non iscrizione al master. Sede principale DiBEST, previste anche attività esterne.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322150",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322150",
+      "original": "Master di II livello in “Innovazione Tecnologica, progettazione e gestione sostenibile degli impianti di acquacoltura”, - Patti Territoriali per l’alta formazione delle imprese (art. 14 bis, comma 2, del D.L. 152/2021) – CUP H22C24000120001",
+      "proposal": null,
+      "verifiedFields": {
+        "department": "Dipartimento di Biologia, Ecologia e Scienze della Terra",
+        "region": "Calabria",
+        "duration": "12 mesi",
+        "verificationUrl": "https://unical.portaleamministrazionetrasparente.it/archivio22_bandi-di-concorso_0_36955_874_1.html"
+      },
+      "amount": "omesso: oneri amministrazione inclusi"
+    },
+    {
+      "id": "mur-postdoc-assignments-322158",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "dd26ed9b591ba3e0c2e7f60515bcb8b5c516acadc992ebdfd9d58ca809110388",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322158",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322158",
+      "inputFingerprint": "db73323672b50f81bf71885d9a5c33ac35fcaa320f8ab74495e7e09e4f7bda09",
+      "verifiedFields": {
+        "institution": "Sapienza Università di Roma",
+        "department": "Dipartimento di Ingegneria Meccanica e Aerospaziale",
+        "region": "Lazio",
+        "duration": "24 mesi",
+        "verificationUrl": "https://trasparenza.uniroma1.it/download/2880925.html"
+      },
+      "amount": "omesso: valori divergenti"
+    },
+    {
+      "id": "mur-research-assignments-322143",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "8dde23345cf10d287d85b8f6becb752dabaafbd70724c8270e2aeeb08b5c052e",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/psicologia"
+      ],
+      "status": "revisionata",
+      "reason": "Tema riconoscibile dal titolo. Non dedurre sede dal finanziatore.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322143",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322143",
+      "original": "Assessment psicosomatico ed interventi psicologici nella fibromialgia",
+      "proposal": null,
+      "amount": "23.265 € annui"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155483",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "1816b4344452749cddbc2af982e41391f5924afb0c305e37c46c8dec64ea6eaf",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155483",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155483",
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155484",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "c1ec06bc9d26841635a68c8852eda68f5f2ac3f010dea723f7570647a61d3d3e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155484",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155484",
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-postdoc-assignments-322070",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "172285a6ec983fcd1c7ced919d6f267eb9b3d09fe4973933d1a9fb2b75e1624d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322070",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322070",
+      "amount": "35.213 € annui"
+    },
+    {
+      "id": "mur-professor-calls-155403",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "43aab4ae21b6ef16858b71f7393efc0d28079ef3c4da0fa4582ba0c5664d6f7c",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155403",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155403",
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-professor-calls-155504",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "b8060fb4a36f0232d9d47b8a75813d194f01f39f0d659ef621399b452219175c",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155504",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155504",
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-research-assignments-322144",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "cefb1efdf88efc09cd5cedd44096dbab4ffa4c59e52ffb4282f46c1d8a24d06e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322144",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322144",
+      "amount": "22.500 € annui"
+    },
+    {
+      "id": "mur-research-assignments-322149",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "a3c889c828e03af121954b022f16dcb1868a669f749308d7eb04cb935c102274",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322149",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322149",
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-research-assignments-322152",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "998f2f736166c88f6c19389fe71a8cb133ba7c58752a88c0258c2ad19cb60b40",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322152",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322152",
+      "inputFingerprint": "751164190c2e7eec4928d9a3bb26ba1ad629b4145414ee82f0ed8544be476f6f",
+      "verifiedFields": {
+        "institution": "Sapienza Università di Roma",
+        "department": "Dipartimento di Ingegneria Meccanica e Aerospaziale",
+        "region": "Lazio",
+        "duration": "12 mesi",
+        "verificationUrl": "https://trasparenza.uniroma1.it/download/2880898.html"
+      },
+      "amount": "22.500 € annui"
+    },
+    {
+      "id": "mur-research-assignments-322165",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "e00ff6da7a0ed9e144e83317145cc04927db4dc9608e4c3107a2e354e5ad4de7",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322165",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322165",
+      "amount": "28.456 € annui"
+    },
+    {
+      "id": "mur-research-assignments-322172",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "1b3434742d0834c1d79e98686b2bcb85ea8b7e56cdb8204e5fa93622b1089edc",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322172",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322172",
+      "inputFingerprint": "38d078a202a0c1437c7895e187d1b749d1b93bcd15f334a41d343159d6413157",
+      "verifiedFields": {
+        "institution": "Sapienza Università di Roma",
+        "department": "Dipartimento di Ingegneria Meccanica e Aerospaziale",
+        "region": "Lazio",
+        "duration": "12 mesi",
+        "verificationUrl": "https://trasparenza.uniroma1.it/download/2881490.html"
+      },
+      "amount": "22.500 € annui"
+    },
+    {
+      "id": "mur-research-assignments-322173",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "08c12e6d0746daf12847d46ccd987fec54257d3d464527e3078998d1c1595c02",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322173",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322173",
+      "amount": "omesso: dato assente"
+    }
+  ]
+}

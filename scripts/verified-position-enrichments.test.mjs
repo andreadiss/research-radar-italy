@@ -304,6 +304,26 @@ test("bare postdoc summaries retain verified topic context after sync", () => {
   ));
 });
 
+test("17 December: verified workplaces and contract durations require unchanged evidence", () => {
+  const rows = JSON.parse(fs.readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
+  for (const [id, location, region, duration] of [
+    [322151, "Firenze", "Toscana"], [322153, "Roma", "Lazio"],
+    [322148, "Rende", "Calabria", "12 mesi"], [322150, "Rende", "Calabria", "12 mesi"],
+    [322152, "Roma", "Lazio", "12 mesi"], [322158, "Roma", "Lazio", "24 mesi"],
+    [322172, "Roma", "Lazio", "12 mesi"]
+  ]) {
+    const row = rows.find(item => item.id.endsWith("-" + id));
+    const result = applyVerifiedPositionEnrichment(row);
+    assert.deepEqual([result.location, result.region, result.duration], [location, region, duration ?? row.duration]);
+    assert.equal(result.title, row.title);
+    assert.equal(result.sourceUrl, row.sourceUrl);
+    for (const field of ["sourceUrl", "title", "deadline", "location", "region", "archivedAt", duration ? "duration" : "summary"]) {
+      const changed = { ...row, [field]: "changed" };
+      assert.deepEqual(applyVerifiedPositionEnrichment(changed), changed, row.id + " " + field);
+    }
+  }
+});
+
 test("uses the verified INFN work site, not the funder's city, for specific calls", () => {
   const cases = [
     ["mur-postdoc-assignments-321529", "incarichipostdoc.php", "Catania", "Sicilia", "29403"],
