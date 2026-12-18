@@ -1,0 +1,346 @@
+{
+  "asOf": "2026-12-18",
+  "sourceCommit": "0cd70d9e70454d608eb433c948b0387e6d2c684d",
+  "previousCommit": "4e3134e39955933fb1b67f4b0de594d4cd7dd94f",
+  "previousObservation": "2026-12-17",
+  "lastSuccessfulCheckAt": "2026-12-17T11:47:48.457Z",
+  "previousRelease": {
+    "pr": 109,
+    "merge": "84e345d29f7e62d7e0edf5d1821696d146002367",
+    "pages": 50008014735,
+    "live": "322153 Roma"
+  },
+  "catalog": 4247,
+  "exposed": 82,
+  "exposedReviewed": 13,
+  "home": 6,
+  "homeReviewed": 0,
+  "exposedBacklog": 69,
+  "catalogBacklog": 4065,
+  "invalidatedReviews": 4,
+  "changedIds": [],
+  "removedIds": [],
+  "reviewed": 10,
+  "publishedCopy": 0,
+  "proposalsExposedBeforeReview": [
+    321374,
+    321863,
+    155275,
+    321480,
+    322174
+  ],
+  "releaseBranch": "growth/2026-12-18-dottorati-perugia",
+  "deploy": null,
+  "notes": "05/12 + ponte 66227e4 + delta: 4231/4231 riconciliati. 13 nuovi esposti. OriginalRef al sourceCommit; fingerprint dopo correzioni, inputFingerprint prima ove diverso. Copertura copy distinta da interventi sui dati. Proposte bloccate fino a sblocco esplicito del modulo. Importi annuali in euro solo da campi individuali MUR verificati, senza divergenze rilevate.",
+  "newIds": [
+    {
+      "id": "mur-postdoc-assignments-322226",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "cc67e5f1a616a2d196ac55e3f426a73fce2567aaced449fb88f5b34935e02dda",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "Sigla generica; il tema è esplicito nella descrizione. Durata da bando Federico II.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322226",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322226",
+      "original": "HFSP",
+      "proposal": "Struttura e funzione dei glicani virali",
+      "verifiedFields": {
+        "duration": "18 mesi"
+      },
+      "evidence": "https://www.unina.it/documents/d/guest/IR_SCH_2026_10_Bando",
+      "amount": "omesso: centesimi diversi da Federico II"
+    },
+    {
+      "id": "mur-research-assignments-322145",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "1b7978f62292a7699635312b4aa3434989fc59dfc9cd58de90c31e7ec820ce87",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "reason": "IR-2026-131: distinguere la risonanza dalla procedura parallela EEG.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322145",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322145",
+      "original": "Codice bando PICA IR-2026-131 Collegare la struttura del cervello umano alla sua funzione all’interno dei circuiti della lettura",
+      "proposal": "Lettura in adulti e bambini: esperimenti di risonanza magnetica e prove comportamentali",
+      "amount": "28.104 € annui"
+    },
+    {
+      "id": "mur-research-assignments-322147",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "1ad7f9a99f790d63edf05327720554912ea8e6559048605bd996ce154fea1fd3",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "reason": "IR-2026-132: distinguere EEG dal bando sulla risonanza.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322147",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322147",
+      "original": "Codice bando PICA IR-2026-132 Collegare la struttura del cervello umano alla sua funzione all’interno dei circuiti della lettura",
+      "proposal": "Lettura in adulti e bambini: esperimenti EEG e prove comportamentali",
+      "amount": "28.104 € annui"
+    },
+    {
+      "id": "mur-research-assignments-322224",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "7f6e7368f8ee258ee58ac3aaaa9f9f7cf988afae9441f41630bb4bfdb12f55ca",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "reason": "Titolo già specifico sui fasci di neutrini.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322224",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322224",
+      "original": "Sistemi di monitoring per fasci di neutrino presenti e futuri: da Hyper-Kamiokande a nuSCOPE",
+      "proposal": null,
+      "amount": "22.699 € annui"
+    },
+    {
+      "id": "mur-research-contracts-322183",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "0cbd7a9ead109a207c4b7e63da80ba749590fe632033692f14ccd4fa49f9474a",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca",
+        "related:mur-research-contracts-322211"
+      ],
+      "status": "revisionata",
+      "reason": "Il MUR indica Mazara solo per il finanziatore; sede di lavoro non dimostrata.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322183",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322183",
+      "inputFingerprint": "b11ffc1a42ed39ae65c3fc5dc25b61c53ee9f06be36544237c0a2d38c0604e3d",
+      "original": "Innovazione tecnologica e Ricerca su Biologia marina, biodiversità, pesca e acquacoltura, oceanografia, ed Impatti antropici sul biota Marino",
+      "proposal": null,
+      "verifiedFields": {
+        "location": "Sede da verificare",
+        "region": "Italia"
+      },
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-research-contracts-322227",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "0a51f85f95ebbd83e0a47fef3e7d4d72c5601ee9f77702aafab0009e2cb08d07",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "revisionata",
+      "reason": "Confermati ateneo, sede e durata. Titolo specifico, non riscrivere.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322227",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322227",
+      "inputFingerprint": "5e294326044e065dbeb6a5a92fb05eabc01b0bf3ca54eaf6b5a077b6a6a5b9a3",
+      "original": "Comunicazione scientifica digitale, public engagement e storytelling immersivo per l'Infrastruttura di Ricerca STAR",
+      "proposal": null,
+      "verifiedFields": {
+        "institution": "Università della Calabria",
+        "department": "Dipartimento di Fisica – Infrastruttura di Ricerca STAR",
+        "location": "Arcavacata di Rende (CS)",
+        "region": "Calabria",
+        "duration": "24 mesi",
+        "verificationUrl": "https://unical.portaleamministrazionetrasparente.it/archivio22_bandi-di-concorso_0_36969_874_1.html"
+      },
+      "evidence": "https://unical.portaleamministrazionetrasparente.it/moduli/downloadFile.php?file=oggetto_allegati/263509480963082150O__Obando_contratto_ricerca_resp_agostino_star_signed_1.pdf",
+      "amount": "omesso: costo con oneri"
+    },
+    {
+      "id": "mur-postdoc-assignments-322205",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "7bd6261aa600622e9b45f9ebf5864b461388a8b325bc8ad173766dbd27751522",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "Il titolo esplicita già il sistema radar.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322205",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322205",
+      "original": "Codice bando PICA IPD-2026-070 Ricerca e sviluppo di un sistema di percezione avanzato basato su radar per veicoli a guida autonoma in contesti off-road",
+      "proposal": null,
+      "amount": "40.197 € annui"
+    },
+    {
+      "id": "mur-postdoc-assignments-322229",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "d9ba4f033024c60216e8e3dbb49220c8688d21635c3f4876dd7a5f759b0c7f3b",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "Correggere la durata: mensile non è una durata. Conservare il titolo del progetto.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322229",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322229",
+      "inputFingerprint": "8c8583ee90b95f4a88680730357efc39e72fe5e442198f029e0f3945db1dca33",
+      "original": "Targeting ENdocrine-vascular FLOWs to Reset metabolism",
+      "proposal": null,
+      "verifiedFields": {
+        "institution": "Sapienza Università di Roma",
+        "department": "Dipartimento di Medicina Sperimentale",
+        "duration": "12 mesi",
+        "verificationUrl": "https://trasparenza.uniroma1.it/download/2884538.html"
+      },
+      "evidence": "https://trasparenza.uniroma1.it/download/2884538.html",
+      "amount": "omesso: centesimi diversi da Sapienza"
+    },
+    {
+      "id": "mur-postdoc-assignments-322236",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "6dd56d551932bc8b879f64069264a6369b4adb377e4c3cdc1cc3fafb942e7ce7",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "Titolo e testo sovrapposti; non ampliare senza attività distinte.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322236",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322236",
+      "original": "attività di ricerca preclinica e traslazionale nell’ambito della neurobiologia e della farmacologia del sistema visivo e neurosensoriale",
+      "proposal": null,
+      "evidence": "https://trasparenza.uniroma1.it/download/2884810.html",
+      "amount": "omesso: totale biennale, non convertire"
+    },
+    {
+      "id": "mur-postdoc-assignments-322238",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "9f3b130a59f01ce9cab27f151d21bb19a187048f227377fd82f3fea6912374a9",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "Il titolo identifica il tema; nessuna riscrittura necessaria.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322238",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322238",
+      "original": "Infrastrutture della mobilità, servizi collettivi e spazi della vita quotidiana nei territori metropolitani e intermedi. Progetti pilota e linee guida - 2026_IPD_DASTU_8",
+      "proposal": null,
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-postdoc-assignments-322239",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "6cc6701417cf9c8afd7eeb45081b96782778da72a562ed6b6fa278c37827afe4",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322239",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322239",
+      "original": "Architettura paradigmatica e progettazione partecipata in carcere - 2026_IPD_DASTU_9",
+      "proposal": null,
+      "amount": "omesso: dato assente"
+    },
+    {
+      "id": "mur-research-contracts-322211",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "bc71ba6dfe3a1da8b0c9198a628989fa8d479c8f6539d811ce3f945317f07bd7",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca",
+        "related:mur-research-contracts-322183"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322211",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322211",
+      "original": "Caratterizzazione biochimica e valutazione dell’attività biologica di matrici vegetali e sottoprodotti agroalimentari per potenziali applicazioni funzionali",
+      "proposal": null,
+      "amount": "29.162 € annui"
+    },
+    {
+      "id": "mur-research-contracts-322225",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "87c4d2f215dc4182240ef5352d7b0ea1fcc2ade6dee9619abc2a6fd639aebe92",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322225",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322225",
+      "original": "Progetto DFM.AD003.739 Two-Dimensional Materials Enabling Augmented Performance Technologies “2DMFactory”",
+      "proposal": null,
+      "verifiedFields": {
+        "region": "Lombardia"
+      },
+      "amount": "48.000 € annui"
+    },
+    {
+      "id": "mur-research-assignments-321814",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "9402764e1d693a78ee9f91cd66cace0af19820aef07535b0aa603da570646e2d",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-321814",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321814",
+      "original": "Sistemi embedded e intelligenza artificiale per l’acquisizione e l’elaborazione di dati multisensore nel progetto SAVES",
+      "proposal": null,
+      "amount": "22.754 € annui"
+    },
+    {
+      "id": "mur-research-assignments-322203",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "81ce70615beeab23ad17999b2f410b1aa44afd8290b8bec92b4a7842fa56b7a7",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322203",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322203",
+      "original": "Validazione fitopatologica di sistemi non invasivi per il rilevamento precoce di patogeni post-raccolta in prodotti ortofrutticoli",
+      "proposal": null,
+      "amount": "omesso: costi inclusi"
+    },
+    {
+      "id": "mur-research-assignments-322223",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "b171961c5b0ef6a91c3188a21d5efabe5f93fff6c0e902e30a9001d505945982",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322223",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322223",
+      "original": "Sistemi di agenti di Intelligenza Artificiale specializzati, trasparenti ed etici per la formazione e la gestione della conoscenza",
+      "proposal": null,
+      "amount": "omesso: dato assente"
+    }
+  ],
+  "revalidations": [
+    {
+      "id": "mur-doctorates-322123",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "c6843cd74b22553fbffa197799c215fb62d86ec5ee51b93892d62955282999b9",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "bloccata",
+      "reason": "Solo accesso HTTP diretto al PDF non confermato; mantenuto il link MUR. Nessuna riscrittura del titolo.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-322123",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322123",
+      "original": "Bando per l'ammissione a 5 posizioni Corsi di Dottorato XLII ciclo a.a. 2026_2027",
+      "proposal": null,
+      "verifiedAdmissionData": "D.R. 3117/2026, Allegato 1 pp. 2/5/10/14: DR202 1, DR209 1, DR210 2 (una borsa condizionata), DR211 1. Domande distinte. Anteprima e scheda, non copy.",
+      "evidence": [
+        "https://www.unipg.it/didattica/percorsi-post-laurea/dottorati-di-ricerca/dottorati-di-ricerca-old/bandi-avvisi-e-modulistica?idConcorso=60414&layout=concorso&view=elenco",
+        "https://ginko.unipg.it/ws/concorsi/scaricadocumento.php?iddocumento=104358",
+        "https://ginko.unipg.it/ws/concorsi/scaricadocumento.php?iddocumento=104359"
+      ]
+    }
+  ]
+}

@@ -379,3 +379,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 16/12 — 148 PhD aperti: 134 stessa procedura, 105 Altro, 4 coppie (321697/8, 321699/700, 321707/8, 321719/20), non duplicati accertati. Il [3° bando Polimi](https://www.polimi.it/dottorato/futuri-dottorandi/ammissione/bandi-e-posizioni-aperte/ciclo-42/3-bando) indica 14/01/2027 ore 14 italiane; MUR 321697 indica 23:59. Rinvio comune per 134 ID verificati (133 titoli normalizzati e uno troncato), non ai singoli allegati. Nuovi importi: 15/17 cifre confermate annuali in euro; esclusi budget 322084 e 322088, oltre a 69 segnaposto.
 
 17/12 — MUR 16/12 16:05:40 UTC. Due su sei in home mostravano la città del finanziatore (322153 e 322151). Controllati i 25 nuovi ID MUR; 12 cifre, due costi UniCal, due divergenze INFN/Sapienza. Link Polimi e correlate indistinguibili dal testo (9/9 verifiche su 3 larghezze).
+
+18/12 — MUR 17/12 11:47:48 UTC. /posizioni/dottorati/ 1/8 sintesi prima: per 322123 il bando aggregato non distingueva i corsi. Tra 16 nuovi ID, 12 cifre MUR, 5 non utilizzabili. 322227 mostrava la città del finanziatore, 322183 regione non fondata.
