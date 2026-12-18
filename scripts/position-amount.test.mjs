@@ -14,6 +14,26 @@ const { positionAmountLabel } = exports;
 const positions = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
 const find = (id) => positions.find((row) => row.id === id);
 
+test("18 December: exact annual MUR figures only, no employer costs or rounded values", () => {
+  for (const [id, label] of Object.entries({
+    "mur-research-assignments-322145": "28.104 € annui",
+    "mur-research-assignments-322147": "28.104 € annui",
+    "mur-research-assignments-322224": "22.699 € annui",
+    "mur-postdoc-assignments-322205": "40.197 € annui",
+    "mur-research-contracts-322211": "29.162 € annui",
+    "mur-research-contracts-322225": "48.000 € annui",
+    "mur-research-assignments-321814": "22.754 € annui",
+  })) {
+    const row = find(id);
+    assert.equal(positionAmountLabel(row), label);
+    assert.equal(positionAmountLabel({ ...row, sourceUrl: "changed" }), null);
+    assert.equal(positionAmountLabel({ ...row, salaryOrAmount: "changed" }), null);
+  }
+  for (const id of [322226, 322227, 322229, 322236, 322203]) {
+    assert.equal(positionAmountLabel(positions.find(p => p.id.endsWith("-" + id))), null);
+  }
+});
+
 test("17 December: exclude employer costs, conflicting figures and rounding", () => {
   for (const id of [322148, 322150, 322153, 322158]) {
     assert.equal(positionAmountLabel(find(`mur-postdoc-assignments-${id}`)), null);

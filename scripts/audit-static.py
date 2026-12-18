@@ -209,16 +209,25 @@ card_copy = json.loads(subprocess.run([
     "node", "--input-type=module", "-e",
     "import fs from 'node:fs'; import {positionCardPresentation, reviewedPositionCardSummary} from './lib/position-card-copy.mjs'; "
     "import {applyVerifiedPositionEnrichment} from './lib/verified-position-enrichments.mjs'; "
+    "import {doctoralCourses} from './lib/position-topic.mjs'; "
     "const records=JSON.parse(fs.readFileSync('lib/generated/mur-positions.json')); "
     "console.log(JSON.stringify(Object.fromEntries(records.map(raw=>{const p=applyVerifiedPositionEnrichment(raw); "
     "const title=positionCardPresentation(p).title; const summary=reviewedPositionCardSummary(p)?.trim(); "
-    "return [p.id,{title:title!==p.title?title:null,summary:summary && summary!==title.trim()?summary:null}];}))));"
+    "return [p.id,{region:p.region,courses:doctoralCourses(p),title:title!==p.title?title:null,summary:summary && summary!==title.trim()?summary:null}];}))));"
 ], check=True, capture_output=True, text=True).stdout)
 phd_page = pages["/posizioni/dottorati/"]
 for href, _ in phd_page.discovery_links:
     record_id = unquote(urlsplit(href).path).rstrip("/").split("/")[-1]
-    if phd_page.discovery_summaries.get(href) != card_copy[record_id]["summary"]:
-        errors.append(f"PhD preview must contain only the current reviewed summary: {href}")
+    expected_summary = card_copy[record_id]["summary"]
+    courses = card_copy[record_id]["courses"]
+    if courses:
+        expected_summary = " · ".join(f"{row['name']} ({row['places']})" for row in courses)
+        detail = (root / "positions" / record_id / "index.html").read_text().split("</article>")[0]
+        for row in courses:
+            if row["name"] not in detail or row["code"] not in detail:
+                errors.append(f"Missing course on detail page: {row['code']} {href}")
+    if phd_page.discovery_summaries.get(href) != expected_summary:
+        errors.append(f"PhD preview differs from verified courses or reviewed summary: {href}")
 for route, page in pages.items():
     for href, text in page.discovery_links:
         match = re.fullmatch(r"/positions/([^/]+)/?", unquote(urlsplit(href).path))
@@ -339,13 +348,14 @@ for position_type, route in (
     ("Postdoc", "/posizioni/postdoc/"),
     ("Contratto di ricerca", "/posizioni/contratti-di-ricerca/"),
 ):
+    # Compare against guarded work sites, not the funder's raw address.
     regions = {
-        record["region"] for record in records
+        card_copy[record["id"]]["region"] for record in records
         if record["positionType"] == position_type
         and not record.get("archivedAt")
         and record["deadline"] >= today
-        and record.get("region")
-        and record["region"] != "Italia"
+        and card_copy[record["id"]].get("region")
+        and card_copy[record["id"]]["region"] != "Italia"
     }
     expected = {
         f"/posizioni/?type={quote(position_type, safe='')}&region={quote(region, safe='')}"

@@ -11,7 +11,7 @@ import { positionMetadataTitle } from "@/lib/position-metadata-title.mjs";
 import { positionAmountLabel } from "@/lib/position-amount";
 import { positionTitleContext } from "@/lib/position-title-context.mjs";
 import { positionCardPresentation } from "@/lib/position-card-copy.mjs";
-import { doctoralCallUrl, positionTopicPresentation } from "@/lib/position-topic.mjs";
+import { doctoralCallUrl, doctoralCourses, positionTopicPresentation } from "@/lib/position-topic.mjs";
 import { relatedPositions } from "@/lib/related-positions";
 import { seoLandingPages } from "@/lib/seo-landing-pages";
 import { italyToday, isOpenPosition } from "@/lib/opportunity-status";
@@ -80,6 +80,7 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
   const active = isOpenPosition(position);
   const topic = positionTopicPresentation(position.title, position.summary, active);
   const callUrl = active ? doctoralCallUrl(position) : null;
+  const courses = active ? doctoralCourses(position) : null;
 
   // These records contain short source extracts, not complete job descriptions.
   // Use WebPage until the requirements for truthful JobPosting markup are met.
@@ -135,7 +136,7 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
             {titleContext.murReference ? <span>{titleContext.murReference}</span> : null}
             <span>{position.institution}</span>
             <span>{position.department}</span>
-            <span>{position.location}</span>
+            <span>{courses ? "Sede amministrativa: " : ""}{position.location}</span>
           </div>
 
           <div className="detail-grid">
@@ -155,8 +156,19 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
               le <strong>14:00 del 14 gennaio 2027</strong> (ora italiana). Verifica l’orario e gli allegati sul sito dell’ateneo prima di candidarti.
             </p>
           ) : null}
-          <h2>{topic.label}</h2>
-          <p className="summary">{topic.text}</p>
+          {courses ? <>
+            <h2>Posti per corso</h2>
+            <ul className="summary">
+              {courses.map(({ code, name, places }) => (
+                <li key={code}><strong>{name}</strong> ({code}): {places} {places === 1 ? "posto" : "posti"}</li>
+              ))}
+            </ul>
+            <p className="summary">Per Medicina clinica e molecolare, la borsa sul monitoraggio della leucemia linfatica cronica dipende dalla stipula della convenzione di finanziamento.</p>
+            <p className="summary">Se scegli più corsi, presenta una domanda distinta per ciascuno. Verifica requisiti, sedi e prove nell’Allegato 1 del bando UniPG (D.R. 3117/2026).</p>
+          </> : <>
+            <h2>{topic.label}</h2>
+            <p className="summary">{topic.text}</p>
+          </>}
 
           {topic.text !== position.summary ? <>
             <h2>Descrizione del bando</h2>

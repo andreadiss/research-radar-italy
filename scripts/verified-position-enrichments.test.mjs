@@ -3,6 +3,25 @@ import fs from "node:fs";
 import test from "node:test";
 import { applyVerifiedPositionEnrichment } from "../lib/verified-position-enrichments.mjs";
 
+test("18 December: distinguish workplaces from funders and durations from payment intervals", () => {
+  const rows = JSON.parse(fs.readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
+  for (const [id, fields] of Object.entries({
+    "mur-research-contracts-322227": { location: "Arcavacata di Rende (CS)", duration: "24 mesi", region: "Calabria" },
+    "mur-research-contracts-322183": { location: "Sede da verificare", region: "Italia" },
+    "mur-research-contracts-322225": { region: "Lombardia" },
+    "mur-postdoc-assignments-322226": { duration: "18 mesi" },
+    "mur-postdoc-assignments-322229": { duration: "12 mesi" }
+  })) {
+    const row = rows.find(p => p.id === id);
+    const result = applyVerifiedPositionEnrichment(row);
+    for (const [key, value] of Object.entries(fields)) assert.equal(result[key], value, id);
+    for (const key of ["archivedAt", "sourceUrl", "title", "duration", "location", "deadline"]) {
+      const changed = { ...row, [key]: "changed" };
+      assert.deepEqual(applyVerifiedPositionEnrichment(changed), changed, id);
+    }
+  }
+});
+
 test("enriches the verified Sapienza postdoc with official details", () => {
   const position = applyVerifiedPositionEnrichment({
     id: "mur-postdoc-assignments-317743",

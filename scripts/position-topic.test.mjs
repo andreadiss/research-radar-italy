@@ -1,7 +1,17 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { doctoralCallUrl, positionTopicPresentation } from "../lib/position-topic.mjs";
+import { doctoralCallUrl, doctoralCourses, positionTopicPresentation } from "../lib/position-topic.mjs";
 import { readFileSync } from "node:fs";
+
+test("UniPG: four courses share one call for five places; fail closed on changed evidence", () => {
+  const rows = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
+  const row = rows.find(item => item.id === "mur-doctorates-322123");
+  assert.deepEqual(doctoralCourses(row).map(({ code, places }) => [code, places]),
+    [["DR202", 1], ["DR209", 1], ["DR210", 2], ["DR211", 1]]);
+  for (const key of ["id", "title", "deadline", "publishedAt", "institution", "positionType", "summary", "sourceUrl", "archivedAt"]) {
+    assert.equal(doctoralCourses({ ...row, [key]: "different" }), null, key);
+  }
+});
 
 test("link only verified doctoral records to the university call, never infer an annex", () => {
   const rows = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));

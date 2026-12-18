@@ -1,5 +1,6 @@
 import type { Position } from "./types";
 
+export function doctoralCourses(position: Position): { code: string; name: string; places: number }[] | null;
 export function doctoralCallUrl(position: Position): string | null;
 
 export type PositionTopicPresentation = {
