@@ -247,3 +247,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 17/12 — Chromium 360/390/1280: 8 anteprime ordinate più 321698 e 320108 archivio, 30 percorsi tastiera e ritorno, 18 controlli sottolineatura e focus 3 px. Nessun overflow nel campione. Importi HTML 8/25, 17 omissioni, link MUR 25/25.
 
 18/12 — Chromium 360/390/1280: 2/2 anteprime idonee su 8 intere (321281, 322123), ordine invariato. 9 percorsi con focus fonte e ritorno (322123, 321697, archivio 320108), senza overflow. Contratti → Calabria a 390 px porta a 322227. HTML: 7/16 importi, 9 omissioni, 16/16 link MUR.
+
+19/12 — Chromium 360/390/1280: 19/21 destinazioni dell’indice coperte dalla barra prima del margine; dopo, 21/21 visibili. Home → guida → Dottorati → 322123 → ritorno e filtro incarichi verificati via tastiera. 16 riferimenti esterni della guida HTTP 200. Export: 55/55 link MUR sui nuovi, nessuna cifra attivata.

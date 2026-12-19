@@ -285,3 +285,5 @@ GSC Web, Grafico al 10/12 (export 12/12, ritardo 2 giorni allora, 6 oggi, consol
 17/12 — 4231 ID, 812 aperti, +25/−0, nessun cambio fingerprint sugli ID precedenti. 149 PhD, 134 procedurali, 106 Altro, 4 coppie. 42 semi (6 home e prime 8 × 5 percorsi deduplicati) + 102 suggerimenti → 87 ID, copy 14/87, arretrato 73. 14 nuove esposte; nessun nuovo dato GSC.
 
 18/12 — 4247 ID, 775 aperti, +16/−0, 0 cambi fonte sui precedenti. 147 PhD, 134 procedurali, 105 Altro, 4 coppie non necessariamente duplicate. 43 semi (6 home + prime 8 × 5 percorsi deduplicati) e 94 suggerimenti → 82 ID unici, copy 13/82, scoperti 69. Nessun aggiornamento GSC.
+
+19/12 — 4302 ID, 787 aperti, +55/−0, 2 proroghe. 147 PhD, 134 procedurali, 105 Altro e 4 coppie indistinguibili (non duplicati accertati). 43 semi (6 home + prime 8 × 5 percorsi deduplicati) e 103 suggerimenti → 99 ID, copy 12/99, arretrato esposto 87. GSC non aggiornato.

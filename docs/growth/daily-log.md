@@ -287,3 +287,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 17/12 — 08:02:45–08:10:44 UTC osservati fino al registro, priorità veridicità e accessibilità. Verificata #108 b5f0486 Pages 49751010177; main 4e3134e, [delta](copy-delta-2026-12-17.json), 10 riviste, 0 copy attivati (upload bloccato). 344 test, TypeScript, produzione e audit superati. Rilascio da verificare.
 
 18/12 — 07:55:30–08:06:11 UTC osservati fino al registro, priorità veridicità e Dottorati; tempi paralleli non sommati. Verificata #109 84e345d Pages 50008014735; main 0cd70d9, [delta](copy-delta-2026-12-18.json). Riviste 10, 0 nuovi copy attivati (upload bloccato). 347 test, TypeScript, produzione e audit superati. Rilascio da verificare.
+
+19/12 — 07:56:40–08:04:36 UTC fino al registro, unica sessione su guida e confronto Dottorati (tempi paralleli non sommati). Verificata #110 3f92464 Pages 50254734529, main da30858. [Delta](copy-delta-2026-12-19.json): 55 accodate, 10 riviste, 0 copy attivati (upload bloccato). 349 test, TypeScript, produzione e audit superati. Rilascio da verificare.

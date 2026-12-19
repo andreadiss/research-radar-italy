@@ -97,6 +97,19 @@ for edition in ("/insights/2026-11/", "/insights/2026-10/", "/insights/2026-09/"
     if pages["/insights/"].links.count(edition) != 1:
         errors.append(f"Expected one archive link to {edition}")
 reading_guide = "/guide/leggere-bando-ricerca/"
+roles_guide = "/guide/cercare-opportunita-ricerca/"
+if roles_guide not in pages or "https://rritaly.com" + roles_guide not in urls:
+    errors.append("Academic roles guide missing from export or sitemap")
+else:
+    for entry in ("/", "/guide/", reading_guide):
+        if roles_guide not in pages[entry].links:
+            errors.append(f"Missing route to academic roles from {entry}")
+    roles_html = (root / roles_guide.strip("/") / "index.html").read_text().split("</article>")[0]
+    for link in pages[roles_guide].links:
+        if link.startswith("#") and roles_html.count(f'id="{link[1:]}"') != 1:
+            errors.append(f"Missing or ambiguous academic role anchor: {link}")
+    if "/posizioni/dottorati/" not in pages[roles_guide].links:
+        errors.append("Academic roles guide must link to doctoral calls")
 if reading_guide not in pages or "https://rritaly.com" + reading_guide not in urls:
     errors.append("Reading-call guide missing from export or sitemap")
 for route in ("/guide/", "/guide/cercare-opportunita-ricerca/"):

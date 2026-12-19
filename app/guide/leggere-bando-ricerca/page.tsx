@@ -34,7 +34,7 @@ export default function ReadingCallGuide() {
       <p>Fonti ufficiali consultate il 28 ottobre 2026: <a href="https://www.unimi.it/it/ateneo/lavora-con-noi/reclutamento-ricercatori/selezioni-ricercatori/incarico-post-doc-gsd-10/asia-01-ssd-asia-01/codice-700059">UniMi, codice 700059: bando, allegati e partecipazione</a>; <a href="https://www.unifi.it/it/ateneo/lavora-con-noi/reclutamento-bandi-di-concorso/1-incarico-post-doc-dr-12972026">UniFi, D.R. 1297/2026: documenti e termine</a>.</p>
       <p>Questa è una checklist orientativa, non una verifica di ammissibilità né consulenza legale. Fanno fede il bando ufficiale, gli allegati e le successive comunicazioni dell’ente.</p>
     </aside>
-    <p>Devi ancora scegliere cosa cercare? <Link href="/guide/cercare-opportunita-ricerca">Esplora anche le tipologie diverse dai Postdoc</Link>.</p>
+    <p>Devi ancora scegliere cosa cercare? <Link href="/guide/cercare-opportunita-ricerca">Confronta ruoli, requisiti e stipendi</Link>.</p>
     <p>Hai già individuato i criteri che ti interessano? <Link href="/posizioni/indice">Confronta le opportunità aperte per scadenza</Link>.</p>
   </EditorialArticle>;
 }
