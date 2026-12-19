@@ -20,8 +20,8 @@ export function HomeEditorialLinks() {
   return <section className="home-editorial" aria-label="Guide e analisi sulla ricerca universitaria">
     <Link className="editorial-entry" href="/guide/cercare-opportunita-ricerca">
       <Compass className="editorial-entry-icon" size={23} aria-hidden="true" />
-      <div className="editorial-entry-copy"><span className="editorial-kicker">Guida alla ricerca</span><h2>Stai cercando solo Postdoc?</h2>
-      <p>Scopri quali altre opportunità valutare</p></div><strong><span className="editorial-entry-cta">Leggi la guida </span><span aria-hidden="true">→</span></strong>
+      <div className="editorial-entry-copy"><span className="editorial-kicker">Guida alla ricerca</span><h2>Quale posizione fa per te?</h2>
+      <p>Confronta ruoli, requisiti e stipendi dal dottorato alla docenza</p></div><strong><span className="editorial-entry-cta">Leggi la guida </span><span aria-hidden="true">→</span></strong>
     </Link>
     <Link className="editorial-entry editorial-entry-insights" href={latestInsight.path}>
       <ChartNoAxesCombined className="editorial-entry-icon" size={23} aria-hidden="true" />

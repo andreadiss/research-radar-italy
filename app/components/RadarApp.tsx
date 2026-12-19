@@ -307,7 +307,7 @@ export function RadarApp({ initialIntent = "home" }: { initialIntent?: Intent } 
               </div>
           </div>
           <nav className="editorial-nav" aria-label="Guide e insight per la ricerca">
-            <Link href="/guide/cercare-opportunita-ricerca">Guida: non cercare solo Postdoc</Link>
+            <Link href="/guide/cercare-opportunita-ricerca">Guida: ruoli, requisiti e stipendi</Link>
             <Link href={latestInsight.path}>Insights: {latestInsight.month}</Link>
           </nav>
           {canShowPositionResults ? (

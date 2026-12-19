@@ -381,3 +381,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 17/12 — MUR 16/12 16:05:40 UTC. Due su sei in home mostravano la città del finanziatore (322153 e 322151). Controllati i 25 nuovi ID MUR; 12 cifre, due costi UniCal, due divergenze INFN/Sapienza. Link Polimi e correlate indistinguibili dal testo (9/9 verifiche su 3 larghezze).
 
 18/12 — MUR 17/12 11:47:48 UTC. /posizioni/dottorati/ 1/8 sintesi prima: per 322123 il bando aggregato non distingueva i corsi. Tra 16 nuovi ID, 12 cifre MUR, 5 non utilizzabili. 322227 mostrava la città del finanziatore, 322183 regione non fondata.
+
+19/12 — MUR 18/12 11:27:44 UTC. La guida di ottobre non collegava Dottorati, non distingueva RAL e borsa e citava solo repository. UniCal 322306: «mensile» come durata, costo comprensivo di oneri. MUR conferma proroghe 321920 al 02/01 e 322149 al 18/01/2027.

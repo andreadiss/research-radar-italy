@@ -283,3 +283,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 17/12 — I/C/E/R 9/10/3/2 — /positions/mur-doctorates-321697/ e 321281: distinguere link nel testo e focus su tre larghezze. Sedi: privilegiare il luogo di attività. Prossimo: verificare accesso al bando aggregato UniPG 322123 (5 posti, allegato D.R. 3117/2026); guida separata entro 23/12, non unire #67.
 
 18/12 — I/C/E/R 9/9/3/2 — /positions/mur-doctorates-322123/: da una voce generica a 4 corsi con 5 posti e vincolo di finanziamento. Prossimi: sede di attività IRBIM 322183; guida accademia→azienda separata entro 23/12, non unire #67.
+
+19/12 — I/C/E/R 9/9/3/2 — /guide/cercare-opportunita-ricerca/: sostituzione richiesta, stesso URL. Obiettivo: dal titolo posseduto al bando di dottorato, distinguendo borsa, compenso, RAL e costo. Prossimi: verificare gli importi dei nuovi esposti, 322310/311; proposta accademia→azienda separata entro 23/12, non unire #67.

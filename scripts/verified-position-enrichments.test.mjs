@@ -3,6 +3,19 @@ import fs from "node:fs";
 import test from "node:test";
 import { applyVerifiedPositionEnrichment } from "../lib/verified-position-enrichments.mjs";
 
+test("UniCal 322306: monthly payment is not the term of the assignment", () => {
+  const rows = JSON.parse(fs.readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
+  const row = rows.find(p => p.id === "mur-research-assignments-322306");
+  const verified = applyVerifiedPositionEnrichment(row);
+  assert.equal(verified.duration, "12 mesi");
+  assert.equal(verified.region, "Calabria");
+  assert.equal(verified.title, row.title);
+  for (const key of ["archivedAt", "deadline", "duration", "title", "sourceUrl", "institution"]) {
+    const changed = { ...row, [key]: "other" };
+    assert.deepEqual(applyVerifiedPositionEnrichment(changed), changed);
+  }
+});
+
 test("18 December: distinguish workplaces from funders and durations from payment intervals", () => {
   const rows = JSON.parse(fs.readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
   for (const [id, fields] of Object.entries({

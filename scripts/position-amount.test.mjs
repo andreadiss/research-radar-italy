@@ -14,6 +14,10 @@ const { positionAmountLabel } = exports;
 const positions = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
 const find = (id) => positions.find((row) => row.id === id);
 
+test("UniCal 322306 includes employer contributions, not a gross salary", () => {
+  assert.equal(positionAmountLabel(find("mur-research-assignments-322306")), null);
+});
+
 test("18 December: exact annual MUR figures only, no employer costs or rounded values", () => {
   for (const [id, label] of Object.entries({
     "mur-research-assignments-322145": "28.104 € annui",

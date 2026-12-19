@@ -258,3 +258,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 17/12 — Separare intervento dati dal copy. Solo 7 ID con riscontri specifici e controlli anti-variazione, nessuna regola geografica generale. 322153 e 322158 cifre divergenti; 322148 e 322150 includono oneri dell’ente: non mostrare. Nessun riuso di dati d’archivio. UniPG: PDF diretto 403 nel controllo HTTP, nessun nuovo link.
 
 18/12 — UniPG D.R. 3117/2026 + Allegato 1: non attribuire un tema unico né dedurre la sede didattica. Nessun link PDF diretto (403 HTTP). Audit confronta con corsi verificati e sedi effettive. 322226, 322229 cifre divergenti; 322236 totale biennale; 322203 e 322227 costi. Per 321697/8 ancora nessuna chiave univoca.
+
+19/12 — Guida richiesta al posto di quella del 26/10. MUR e UniBo per requisiti e borse, UniMi 2026 per le retribuzioni: distinguere minimo, livelli e classi a tempo pieno, non medie italiane. Esempio D.D. 340 UniCal, 322306: 12 mesi, non mostrare il costo ente. Nessuna modifica archivio o modulo copy.
