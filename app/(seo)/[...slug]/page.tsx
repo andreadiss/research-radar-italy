@@ -8,7 +8,7 @@ import { positions } from "@/lib/positions";
 import { isAvailableGrant, isOpenPosition } from "@/lib/opportunity-status";
 import { absoluteUrl, jsonLd } from "@/lib/seo";
 import { getSeoLandingPage, seoLandingPages, type SeoLandingPage } from "@/lib/seo-landing-pages";
-import { doctoralCourses } from "@/lib/position-topic.mjs";
+import { doctoralCourses, doctoralIntake } from "@/lib/position-topic.mjs";
 import { positionTitleContext } from "@/lib/position-title-context.mjs";
 import { positionCardPresentation, reviewedPositionCardSummary } from "@/lib/position-card-copy.mjs";
 
@@ -293,6 +293,8 @@ function doctoralSectorPreview(ssd: string) {
 }
 
 function doctoralSummary(position: (typeof positions)[number]) {
+  const intake = doctoralIntake(position);
+  if (intake) return intake.preview;
   const courses = doctoralCourses(position);
   if (courses) return courses.map(({ name, places }) => `${name} (${places})`).join(" · ");
   // Many PhD source summaries describe the admissions process, not the research.

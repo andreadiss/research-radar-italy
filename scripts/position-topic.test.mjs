@@ -1,7 +1,33 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { doctoralCallUrl, doctoralCourses, positionTopicPresentation } from "../lib/position-topic.mjs";
+import { doctoralCallUrl, doctoralCourses, doctoralIntake, positionTopicPresentation } from "../lib/position-topic.mjs";
 import { readFileSync } from "node:fs";
+
+test("OPENSPACE and Politics: distinguish scholarships, course languages and institutional closing times", () => {
+  const rows = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
+  const venice = doctoralIntake(rows.find(p => p.id === "mur-doctorates-322364"));
+  const politics = doctoralIntake(rows.find(p => p.id === "mur-doctorates-322363"));
+  assert.equal(venice.time, "13:00");
+  assert.match(venice.preview, /4 posti con borsa e 2 senza.*13:00/);
+  assert.equal(venice.language, "Italiano");
+  assert.equal(venice.options.length, 3);
+  assert.match(venice.funding, /16\.243,00 € lordi annui/);
+  assert.equal(politics.time, "16:00");
+  assert.equal(politics.language, "Inglese");
+  assert.match(politics.options[0], /5 borse ordinarie da 16\.243,00 €/);
+  assert.match(politics.options[1], /1 borsa maggiorata da 22\.171,88 €/);
+});
+
+test("never transfer call details to changed, archived or unrelated doctoral records", () => {
+  const rows = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
+  assert.equal(doctoralIntake(rows.find(p => p.id === "mur-doctorates-321863")), null);
+  for (const id of ["mur-doctorates-322363", "mur-doctorates-322364"]) {
+    const row = rows.find(p => p.id === id);
+    for (const key of ["id", "title", "summary", "deadline", "publishedAt", "institution", "positionType", "sourceUrl", "archivedAt", "salaryOrAmount", "duration", "language", "location", "ssd", "gsd"]) {
+      assert.equal(doctoralIntake({ ...row, [key]: "different" }), null, key);
+    }
+  }
+});
 
 test("UniPG: four courses share one call for five places; fail closed on changed evidence", () => {
   const rows = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));

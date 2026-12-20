@@ -1,0 +1,565 @@
+{
+  "asOf": "2026-12-20",
+  "sourceCommit": "69850f3c95e988eb292777888c202b4327651aa2",
+  "previousCommit": "00cc0e6a559d3063f386baa4c1b6878a399a9d23",
+  "previousObservation": "2026-12-19",
+  "lastSuccessfulCheckAt": "2026-12-19T10:53:19.430Z",
+  "previousRelease": {
+    "pr": 111,
+    "merge": "00cc0e6",
+    "pages": 50463471983,
+    "live": "Guida, home, UniCal 322306, Dottorati, Postdoc OK"
+  },
+  "catalog": 4333,
+  "exposed": 92,
+  "exposedReviewed": 11,
+  "home": 6,
+  "homeReviewed": 0,
+  "exposedBacklog": 81,
+  "catalogBacklog": 4151,
+  "invalidatedReviews": 4,
+  "changedIds": [
+    "mur-research-contracts-322248"
+  ],
+  "changed": [
+    {
+      "id": "mur-research-contracts-322248",
+      "firstSeen": "2026-12-19T07:59:00Z",
+      "fingerprint": "f6e349264aef0eb3991565be31ad166343ce5b0a23dd7c69ee15ff1d04c8198b",
+      "priority": 2,
+      "surfaces": [
+        "related:mur-research-contracts-322305",
+        "related:mur-research-contracts-322323"
+      ],
+      "status": "da_revisionare",
+      "reason": "Scadenza prorogata, verificata su MUR",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322248",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322248",
+      "original": "2026_552442 Nano-materials interaction with brain cells in extreme environments.",
+      "proposal": null,
+      "previousFingerprint": "51687573a1868f84a48643737d634bf949f41297884236a588090a86e2d28f44",
+      "previousDeadline": "2027-01-11",
+      "deadline": "2027-01-12"
+    }
+  ],
+  "denominator": "6 home + prime 8 per 5 percorsi: 42 semi distinti, 103 suggerimenti (max 3 per seme), 92 ID unici.",
+  "reconciliation": "3770 al 05/12 + 39 ponte al 07/12 + delta 08–19/12 = 4302 ID. Diff diretto con 00cc0e6. Proposte distinte per ID+fingerprint: 45 corrispondenti, 38 aperte, 6 in evidenza.",
+  "exposedProposals": [
+    321480,
+    322226,
+    322314,
+    322288,
+    322256,
+    321863
+  ],
+  "review": "10 revisioni, 0 attivazioni copy. Upload bloccato, nessun tentativo. Dati dei due bandi PhD separati dal copy. PR e deploy da verificare.",
+  "phdSeeds": [
+    "mur-doctorates-321281",
+    "mur-doctorates-322364",
+    "mur-doctorates-322363",
+    "mur-doctorates-322123",
+    "mur-doctorates-321863",
+    "mur-doctorates-322071",
+    "mur-doctorates-321679",
+    "mur-doctorates-321706"
+  ],
+  "newIds": [
+    {
+      "id": "mur-postdoc-assignments-322326",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "3554c0eef8a4131f3523ae1546491e810f91e93055e0dae135b04bf20a566006",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "Titolo e descrizione pertinenti, senza importo MUR utilizzabile. Nessuna riscrittura.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322326",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322326",
+      "original": "Modellazione computazionale della litotrissia intravascolare per il trattamento di placche calcifiche aterosclerotiche",
+      "proposal": null,
+      "evidence": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322326"
+    },
+    {
+      "id": "mur-postdoc-assignments-322327",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "089d0e977f98f92b2079810d94e1c47eafb59a5ac18e34d667d5b2167785b6c6",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "Titolo e descrizione pertinenti, senza importo MUR utilizzabile. Nessuna riscrittura.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322327",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322327",
+      "original": "Studio e caratterizzazione di molecole autoassemblanti (SAM) per celle e moduli fotovoltaici a perovskite",
+      "proposal": null,
+      "evidence": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322327"
+    },
+    {
+      "id": "mur-research-assignments-322325",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "360ec9dfe680cd1c0b7ddea99d6d2f5dda18f3c8b462656e665f966cdb8d3d78",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "reason": "Titolo e descrizione pertinenti, senza importo MUR utilizzabile. Nessuna riscrittura.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322325",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322325",
+      "original": "REPROnetWORK - Esposizioni occupazionali e salute riproduttiva: un progetto nazionale multicentrico retrospettivo",
+      "proposal": null,
+      "evidence": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322325"
+    },
+    {
+      "id": "mur-research-contracts-322328",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "ecf8083b09b91833ea07aaa231d6bceb12211e6dd24ced7fb5102f1ae41a9878",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "revisionata",
+      "reason": "Titolo e descrizione pertinenti, senza importo MUR utilizzabile. Nessuna riscrittura.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322328",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322328",
+      "original": "Inferenza bayesiana e basata su simulazioni per l’analisi distributiva della multimorbilità nell’ambito del progetto STAGE",
+      "proposal": null,
+      "evidence": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322328"
+    },
+    {
+      "id": "mur-doctorates-322363",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "4f49b5fea904a9523a25ef0d887948b0b57c1a299842428357861c27713b2732",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "revisionata",
+      "reason": "D.R. 410, art. 8 e Allegato A: 5 ordinarie 16.243,00 € e 1 maggiorata 22.171,88 € lordi annui con requisiti; no importo unico.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-322363",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322363",
+      "original": "PhD in Politics XLIII",
+      "proposal": "Dottorato in inglese su politiche pubbliche, elezioni, relazioni internazionali e innovazione sociale",
+      "evidence": "https://phd.luiss.it/politics/activities/open-calls/"
+    },
+    {
+      "id": "mur-doctorates-322364",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "1af5c54bf66f224e567b0242e178aeb7762d602617b0086f936e6b7de678fe4b",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati",
+        "related:mur-doctorates-321281"
+      ],
+      "status": "revisionata",
+      "reason": "Art. 7: ore 13 italiane, non 23:59 MUR. Art. 11: 16.243,00 € lordi annui solo per i 4 posti finanziati. Allegato A T1/T2/T3. Titolo conservato.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-322364",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322364",
+      "original": "OPENSPACE - Intersezioni multimediali fra arti visive e digitali con le produzioni imprenditoriali, le ricerche scientifiche e culturali contemporanee",
+      "proposal": null,
+      "evidence": "https://www.accademiavenezia.it/dottorati-ricerca/ammissioni-299.html"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155203",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "7e0b2078d35de60bab6fc71828036dc930afa07e2c723ae1803f69ec4f3bd7b5",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/ricercatori-tempo-determinato"
+      ],
+      "status": "revisionata",
+      "reason": "Sede Jolanda di Savoia verificata, nessuna nuova cifra.",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155203",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155203",
+      "original": "Interazioni microrganismi-pianta-suolo e biotecnologie microbiche per sistemi agricoli e ambientali sostenibili in contesti europei e africani",
+      "proposal": null,
+      "evidence": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155203"
+    },
+    {
+      "id": "mur-postdoc-assignments-322318",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "7170ab4aff71be09c8f2a39dd11aba1ee4558819d199cd3fcc5cb2eba10b56a5",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "Non usare valori privi di base annua certa. MUR indica durata massima, non durata effettiva.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322318",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322318",
+      "original": "Sviluppo di nanosensori a Carbon Quantum Dots da scarti agrumari per il rilevamento selettivo di VOC associati al deterioramento degli alimenti",
+      "proposal": null,
+      "evidence": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322318"
+    },
+    {
+      "id": "mur-research-contracts-322305",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "6465a0eb2f9fdc90b028229bd8c7e230b5e87d076f3702d4bf5daff386a82c10",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca",
+        "related:mur-research-contracts-322323"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322305",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322305",
+      "original": "Sviluppo e validazione di metodologie per la caratterizzazione comportamentale e la valutazione del benessere animale nell'ambito delle infrastrutture di ricerca biomedica",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-contracts-322323",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "25b3553c490162301b25cc2427688cb4ead90682f5c41b1d29d6ba8c673096ff",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322323",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322323",
+      "original": "Regolazione del miRNoma e dei meccanismi endocrino-metabolici in modelli sperimentali di alterazione del comportamento alimentare e dell'omeostasi energetica",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-contracts-322324",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "ef54d12b6182358104f623106457e8771c5b1392d2f7526945b6bfb3bc61051c",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322324",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322324",
+      "original": "Probabilità e sue applicazioni alla fisica statistica",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-contracts-322329",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "85d351400a8a077a500dfa45084b6018161fcf80289b3dd569765f3581074201",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322329",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322329",
+      "original": "REUSE – Recupero di composti ad alto valore aggiunto dalle acque reflue della lavorazione del caffè e dell’olio d’oliva",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-postdoc-assignments-321969",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "f61a52c72ca54bab12ce73bd5bfc2c4f6bae0a881f09083ed82917a770535473",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-321969",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321969",
+      "original": "Caratterizzazione delle proprietà di trasporto delle argille smectitiche mediante prove di laboratorio in cella osmotica - Rif. 36/26/IPD",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-postdoc-assignments-321970",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "4728798581070e74c63410bd68593fb134fb529015ea0e3118bb5b0faef2a48b",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-321970",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321970",
+      "original": "Chemical looping alimentato con irraggiamento solare per scissione molecola acqua - Rif. 37/26/IPD",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-postdoc-assignments-321983",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "1ecaf046193cdb392c1f25d349cc33415abdc96b8e2f5d9a579ab3d1c1de35ec",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-321983",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321983",
+      "original": "Sviluppo di materiali magnetici innovativi per la realizzazione di macchine elettriche - Rif. 38/26/IPD",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-postdoc-assignments-321984",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "cd504ebcd5faa5bbe2cb6b979b8c00f9033b08f93cbef68b1b317ea56fba49e1",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-321984",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321984",
+      "original": "Valutazione dinamica multi-rischio di stabilimenti a rischio di incidente rilevante e infrastrutture critiche esposti a pericoli naturali e climatici - Rif. 39/26/IPD",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-postdoc-assignments-321986",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "4a4907d36f14b2bb09a39c2bc566ace0756022d565c92e94483121e3215e53af",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-321986",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321986",
+      "original": "Studio computazionale di sistemi elettrodo-elettrolita innovativi per processi di elettrosintesi sostenibili: produzione di idrogeno verde e conversione elettrochimica della CO₂ in prodotti chimici ad alto valore aggiunto - Rif. 40/26/IPD",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-postdoc-assignments-322313",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "26d5f4fe20255b007ee836225ebe8919a2e4b99ebbfd27831d21ca9092ecad7e",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322313",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322313",
+      "original": "2026-IpdDip-04-giur -Ragionamento generico: temi di logica e sematica",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-postdoc-assignments-322317",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "f3895e49cf92fb393e55cf6a745d008b89cc5bbffb787c9ba81a1c4d316b3d47",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322317",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322317",
+      "original": "2026-IpdDip-09-DBBS - Approcci strutturali e neurofisiologici nello studio dei neuroni e dei circuiti del cervelletto: implicazioni nella patogenesi dell'atassia di Friedreich.",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-assignments-322252",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "7a8790894c37cf01f16bc8d32f606a5bd612e7a357947f4fc1678bbaee3878b5",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322252",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322252",
+      "original": "Codice bando PICA IR-2026-133 Agenti multimodali basati su modelli visione-linguaggio: adattamento al dominio e uso di strumenti",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-assignments-322254",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "e985f3c7819c25137fcb94a872ac17740d1278d93e8b9f022a5994216b7a98f0",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322254",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322254",
+      "original": "2026_IR_52_DIBIO procedura comparativa per n.1 Incarico di Ricerca - “BIOGENIUS: BIOfabbriche a cianobatteri e microalGhe per l’utilizzo delle risorsE iN sItU e produzione di osSigeno e nutrienti su Luna e Marte”",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-assignments-322255",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "c43958db7f9d49a5cfde303255ab4ea6ef5643de47a9048c33e62cff7668dfc2",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322255",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322255",
+      "original": "2026_IR_53_DIBIO procedura comparativa per n.1 Incarico di Ricerca “VISAGE: Genomica integrata per i tumori viscerali: dall'adenocarcinoma duttale pancreatico all'implementazione multicentrica multi-istotipo”",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-assignments-322315",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "36d5b57bf8b00762c366919b362b63ca07c16ddb89bbe122d30324574c163ce5",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322315",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322315",
+      "original": "Tecniche di analisi di LHC applicate ai dati su larga statistica del progetto EEE e studio delle prestazioni di rivelatori con miscele a basso impatto ambientale",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-assignments-322316",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "dc8793e8ad496a3d085b285297aaa216704fdc9d30d2de892772a8b5eb98ad03",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322316",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322316",
+      "original": "Incarico per l'applicazione di tecniche di Federated Learning a una federazione di accademie per la formazione nell'ambito dei Mondi Virtuali",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-assignments-322319",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "df81abbf6fa3b6827d4e785c18e6b1ef65b1090d3cd3f6b8535e4160a2bcb7da",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322319",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322319",
+      "original": "2026-IdrDip-08-DBBS - Modelli di cervello virtuale avanzati per predire gli effetti della stimolazione cerebrale profonda sull’attività neuronale (AVATAR)",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-contracts-321958",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "a16e0e1ef811776de66442ab84ca6ff81d1f96e3d67a276d883302457e54aa68",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-321958",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321958",
+      "original": "SYSMAGRAD: Accoppiamento di Materiali Supramolecolari Sintetici con Gradienti Chimici Controllati - Rif. 50/26/CR",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-contracts-321960",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "c4beee2560d8c6198d63342e50c2c650553f26cdeaae6b203eb8735e61fed281",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-321960",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321960",
+      "original": "Intelligenza Artificiale per il progetto di modelli a puntoni e tiranti - Rif. 51/26/CR",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-contracts-321963",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "b5e8f660fb597bc9675d721cc26b0116ae029b955b9cd7376b438e619d81f5df",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-321963",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321963",
+      "original": "Impronta idrica verde 2.0: come passare da una quantificazione volumetrica a una quantificazione di impatto sul sistema terrestre - Rif. 52/26/CR",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-contracts-322330",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "681cd67eb26767c997bb25473309563177b546a3376f369ec754cd31a1e4e9e2",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322330",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322330",
+      "original": "Metodologie sperimentali e computazionali per l'affidabilità delle tecnologie fotovoltaiche a perovskite",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-contracts-322331",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "e4bdf6f280881a877024981852e0fb601a92787f2d2ee539e63d384edf9c3679",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322331",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322331",
+      "original": "CONCORSO A N. 1 CONTRATTO DI RICERCA, GRUPPI 01/INFO-01 INFORMATICA e 01/MATH-06 RICERCA OPERATIVA, DIP. COMPUTING SCIENCES, UNIVERSITÀ COMMERCIALE “LUIGI BOCCONI” DI MILANO",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    },
+    {
+      "id": "mur-research-contracts-322343",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "7bbfde538b8ecc678d7f6eea6cb90b6207a27d015d25fcc77580b1a840466819",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322343",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322343",
+      "original": "DTA.AD001.616 PROGRAMMA DI RICERCHE IN ARTICO (PRA) (FOE 2025) – CUP B53C25008200001",
+      "proposal": null,
+      "amount": "omesso: evidenza non completa"
+    }
+  ],
+  "cards": [
+    {
+      "id": "mur-postdoc-assignments-322310",
+      "firstSeen": "2026-12-19T07:59:00Z",
+      "fingerprint": "678b8c869042a3dfa329c7991350c366c73d95724253ef1349c0013774435aaa",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "UniPa DR 13986, art. 1: importo per 12 mesi diverso da MUR. Omettere.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322310",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322310",
+      "original": "Ruolo delle varianti genetiche nonsense nel tumore, prospettive terapeutiche innovative e personalizzate, con particolare attenzione alle specificità di genere e al contesto metabolico del paziente",
+      "proposal": null,
+      "evidence": "https://www.unipa.it/servizi/assegnidiricerca/.content/documenti/incarichi_post-doc/bandi_post_doc/Bandi_2026/DR_13986_bind_pibiri/6476701-bando-incarico-post-doc-proff.-vitabile-pibiri_it.pdf"
+    },
+    {
+      "id": "mur-postdoc-assignments-322311",
+      "firstSeen": "2026-12-19T07:59:00Z",
+      "fingerprint": "3bceba449e019f6fb3479d87cd66660211237705c0e6af928b78fd30b65b5efc",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "UniPa DR 13987, art. 1: importo per 12 mesi diverso da MUR. Omettere.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322311",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322311",
+      "original": "Caratterizzazione dei meccanismi immunologici nell’ambito del dismetabolismo e la progressione tumorale per l’identificazione di nuovi biomarcatori",
+      "proposal": null,
+      "evidence": "https://www.unipa.it/servizi/assegnidiricerca/.content/documenti/incarichi_post-doc/bandi_post_doc/Bandi_2026/DR_13987_bind_turdo/6476951-bando-incarico-post-doc-proff.-vitabile-turdo_it.pdf"
+    }
+  ]
+}
