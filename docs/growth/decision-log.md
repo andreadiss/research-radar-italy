@@ -260,3 +260,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 18/12 — UniPG D.R. 3117/2026 + Allegato 1: non attribuire un tema unico né dedurre la sede didattica. Nessun link PDF diretto (403 HTTP). Audit confronta con corsi verificati e sedi effettive. 322226, 322229 cifre divergenti; 322236 totale biennale; 322203 e 322227 costi. Per 321697/8 ancora nessuna chiave univoca.
 
 19/12 — Guida richiesta al posto di quella del 26/10. MUR e UniBo per requisiti e borse, UniMi 2026 per le retribuzioni: distinguere minimo, livelli e classi a tempo pieno, non medie italiane. Esempio D.D. 340 UniCal, 322306: 12 mesi, non mostrare il costo ente. Nessuna modifica archivio o modulo copy.
+
+20/12 — Venezia: bando XLII artt. 7, 11 e Allegato A (4 con borsa, 2 senza); LUISS D.R. 410 art. 8 e Allegato A (5 ordinarie, 1 maggiorata condizionata). Orari e dati solo su fonti invariate, nessun valore unico. UniPa 322310/311: €29.162 MUR vs €29.162,20 nei decreti 13986/13987, cifre omesse. Nessuna modifica archivio o modulo copy.

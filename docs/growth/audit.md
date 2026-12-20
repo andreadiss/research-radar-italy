@@ -383,3 +383,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 18/12 — MUR 17/12 11:47:48 UTC. /posizioni/dottorati/ 1/8 sintesi prima: per 322123 il bando aggregato non distingueva i corsi. Tra 16 nuovi ID, 12 cifre MUR, 5 non utilizzabili. 322227 mostrava la città del finanziatore, 322183 regione non fondata.
 
 19/12 — MUR 18/12 11:27:44 UTC. La guida di ottobre non collegava Dottorati, non distingueva RAL e borsa e citava solo repository. UniCal 322306: «mensile» come durata, costo comprensivo di oneri. MUR conferma proroghe 321920 al 02/01 e 322149 al 18/01/2027.
+
+20/12 — MUR 19/12 10:53:19 UTC. 322364 OPENSPACE: il MUR indica 23:59 ma il bando firmato (art. 7) chiude alle 13:00 italiane del 18/01/2027. LUISS 322363: il singolo valore MUR non distingue la borsa riservata. Per 322248 confermata la proroga dal giorno 11 al 12/01/2027.

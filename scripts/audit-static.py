@@ -222,16 +222,23 @@ card_copy = json.loads(subprocess.run([
     "node", "--input-type=module", "-e",
     "import fs from 'node:fs'; import {positionCardPresentation, reviewedPositionCardSummary} from './lib/position-card-copy.mjs'; "
     "import {applyVerifiedPositionEnrichment} from './lib/verified-position-enrichments.mjs'; "
-    "import {doctoralCourses} from './lib/position-topic.mjs'; "
+    "import {doctoralCourses, doctoralIntake} from './lib/position-topic.mjs'; "
     "const records=JSON.parse(fs.readFileSync('lib/generated/mur-positions.json')); "
     "console.log(JSON.stringify(Object.fromEntries(records.map(raw=>{const p=applyVerifiedPositionEnrichment(raw); "
     "const title=positionCardPresentation(p).title; const summary=reviewedPositionCardSummary(p)?.trim(); "
-    "return [p.id,{region:p.region,courses:doctoralCourses(p),title:title!==p.title?title:null,summary:summary && summary!==title.trim()?summary:null}];}))));"
+    "return [p.id,{region:p.region,intake:doctoralIntake(p),courses:doctoralCourses(p),title:title!==p.title?title:null,summary:summary && summary!==title.trim()?summary:null}];}))));"
 ], check=True, capture_output=True, text=True).stdout)
 phd_page = pages["/posizioni/dottorati/"]
 for href, _ in phd_page.discovery_links:
     record_id = unquote(urlsplit(href).path).rstrip("/").split("/")[-1]
     expected_summary = card_copy[record_id]["summary"]
+    intake = card_copy[record_id]["intake"]
+    if intake:
+        expected_summary = intake["preview"]
+        article = (root / "positions" / record_id / "index.html").read_text().split("<article")[-1].split("</article>")[0]
+        for field in [intake["time"], intake["funding"], *intake["options"], f'href="{intake["url"]}"']:
+            if field not in article:
+                errors.append(f"Missing verified doctoral call detail: {field} {href}")
     courses = card_copy[record_id]["courses"]
     if courses:
         expected_summary = " · ".join(f"{row['name']} ({row['places']})" for row in courses)

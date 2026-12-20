@@ -249,3 +249,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 18/12 — Chromium 360/390/1280: 2/2 anteprime idonee su 8 intere (321281, 322123), ordine invariato. 9 percorsi con focus fonte e ritorno (322123, 321697, archivio 320108), senza overflow. Contratti → Calabria a 390 px porta a 322227. HTML: 7/16 importi, 9 omissioni, 16/16 link MUR.
 
 19/12 — Chromium 360/390/1280: 19/21 destinazioni dell’indice coperte dalla barra prima del margine; dopo, 21/21 visibili. Home → guida → Dottorati → 322123 → ritorno e filtro incarichi verificati via tastiera. 16 riferimenti esterni della guida HTTP 200. Export: 55/55 link MUR sui nuovi, nessuna cifra attivata.
+
+20/12 — Dottorati: 2→4 anteprime verificate su 8, ordine invariato. In Chromium 360/390/1280: 6/6 percorsi verso 322364 e 322363 con focus sulle due fonti e ritorno, 3/3 ritorni da 315970 scaduta senza correlate. Export: 31/31 link MUR, solo le 2 schede PhD espongono borse distinte.

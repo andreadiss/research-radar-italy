@@ -285,3 +285,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 18/12 — I/C/E/R 9/9/3/2 — /positions/mur-doctorates-322123/: da una voce generica a 4 corsi con 5 posti e vincolo di finanziamento. Prossimi: sede di attività IRBIM 322183; guida accademia→azienda separata entro 23/12, non unire #67.
 
 19/12 — I/C/E/R 9/9/3/2 — /guide/cercare-opportunita-ricerca/: sostituzione richiesta, stesso URL. Obiettivo: dal titolo posseduto al bando di dottorato, distinguendo borsa, compenso, RAL e costo. Prossimi: verificare gli importi dei nuovi esposti, 322310/311; proposta accademia→azienda separata entro 23/12, non unire #67.
+
+20/12 — I/C/E/R 9/10/3/2 — /posizioni/dottorati/: due nuove schede senza ora e senza ripartizione delle borse. Obiettivo: 2/2 anteprime e dettagli fedeli agli allegati, con fonti e ritorno. Prossimi: verificare i contratti esposti 322305 e 322324; guida accademia→azienda separata entro 23/12, non unire #67.

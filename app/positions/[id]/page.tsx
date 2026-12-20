@@ -11,7 +11,7 @@ import { positionMetadataTitle } from "@/lib/position-metadata-title.mjs";
 import { positionAmountLabel } from "@/lib/position-amount";
 import { positionTitleContext } from "@/lib/position-title-context.mjs";
 import { positionCardPresentation } from "@/lib/position-card-copy.mjs";
-import { doctoralCallUrl, doctoralCourses, positionTopicPresentation } from "@/lib/position-topic.mjs";
+import { doctoralCallUrl, doctoralCourses, doctoralIntake, positionTopicPresentation } from "@/lib/position-topic.mjs";
 import { relatedPositions } from "@/lib/related-positions";
 import { seoLandingPages } from "@/lib/seo-landing-pages";
 import { italyToday, isOpenPosition } from "@/lib/opportunity-status";
@@ -81,6 +81,8 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
   const topic = positionTopicPresentation(position.title, position.summary, active);
   const callUrl = active ? doctoralCallUrl(position) : null;
   const courses = active ? doctoralCourses(position) : null;
+  const intake = active ? doctoralIntake(position) : null;
+  const verificationUrl = intake?.url ?? position.verificationUrl;
 
   // These records contain short source extracts, not complete job descriptions.
   // Use WebPage until the requirements for truthful JobPosting markup are met.
@@ -93,7 +95,7 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
     inLanguage: "it-IT",
     datePublished: position.publishedAt,
     ...(modifiedTime ? { dateModified: modifiedTime } : {}),
-    citation: position.verificationUrl ? [position.sourceUrl, position.verificationUrl] : position.sourceUrl,
+    citation: verificationUrl ? [position.sourceUrl, verificationUrl] : position.sourceUrl,
     about: { "@type": "Organization", name: position.institution },
     url: absoluteUrl(`/positions/${position.id}`),
     sameAs: position.sourceUrl,
@@ -140,14 +142,14 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
           </div>
 
           <div className="detail-grid">
-            <DetailItem label="Deadline" value={formatDate(position.deadline)} />
+            <DetailItem label={intake ? "Scadenza" : "Deadline"} value={formatDate(position.deadline) + (intake ? ` · ore ${intake.time} (ora italiana)` : "")} />
             <DetailItem label="Pubblicato" value={formatDate(position.publishedAt)} />
             {position.updatedAt ? <DetailItem label="Aggiornamento scheda" value={formatDate(position.updatedAt)} /> : null}
             <DetailItem label="Settore scientifico-disciplinare (SSD)" value={position.ssd} />
             {position.gsd ? <DetailItem label="Gruppo scientifico-disciplinare (GSD)" value={position.gsd} /> : null}
-            <DetailItem label="Durata" value={position.duration} />
-            {amountLabel !== null ? <DetailItem label="Importo" value={amountLabel} /> : null}
-            <DetailItem label="Lingua" value={position.language} />
+            <DetailItem label="Durata" value={intake ? "3 anni" : position.duration} />
+            {!intake && amountLabel !== null ? <DetailItem label="Importo" value={amountLabel} /> : null}
+            <DetailItem label="Lingua" value={intake?.language ?? position.language} />
           </div>
 
           {callUrl ? (
@@ -156,7 +158,14 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
               le <strong>14:00 del 14 gennaio 2027</strong> (ora italiana). Verifica l’orario e gli allegati sul sito dell’ateneo prima di candidarti.
             </p>
           ) : null}
-          {courses ? <>
+          {intake ? <>
+            <p className="summary">{intake.note}</p>
+            <h2>{intake.heading}</h2>
+            <ul className="summary">
+              {intake.options.map(option => <li key={option}>{option}</li>)}
+            </ul>
+            <p className="summary">{intake.funding}</p>
+          </> : courses ? <>
             <h2>Posti per corso</h2>
             <ul className="summary">
               {courses.map(({ code, name, places }) => (
@@ -170,7 +179,7 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
             <p className="summary">{topic.text}</p>
           </>}
 
-          {topic.text !== position.summary ? <>
+          {!intake && topic.text !== position.summary ? <>
             <h2>Descrizione del bando</h2>
             <p className="summary">{position.summary}</p>
           </> : null}
@@ -187,10 +196,10 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
               <ExternalLink size={17} />
               Apri fonte ufficiale
             </OfficialSourceLink>
-            {position.verificationUrl ? (
-              <OfficialSourceLink className="button secondary" href={position.verificationUrl}>
+            {verificationUrl ? (
+              <OfficialSourceLink className="button secondary" href={verificationUrl}>
                 <ExternalLink size={17} />
-                Apri il bando completo dell’ateneo
+                {intake ? "Bando e allegati dell’istituzione" : "Apri il bando completo dell’ateneo"}
               </OfficialSourceLink>
             ) : null}
           </div>
