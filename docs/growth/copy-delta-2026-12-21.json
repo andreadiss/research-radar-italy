@@ -1,0 +1,203 @@
+{
+  "asOf": "2026-12-21",
+  "sourceCommit": "d85ad3836a7570eb6db90cd278dfe965cca509ec",
+  "previousCommit": "69850f3c95e988eb292777888c202b4327651aa2",
+  "previousObservation": "2026-12-20",
+  "lastSuccessfulCheckAt": "2026-12-20T10:58:27.157Z",
+  "previousRelease": {
+    "pr": 112,
+    "merge": "8a70ee0a5c25c7aced4a48cdbcdc8e3f13c713d3",
+    "pages": 50600269465,
+    "live": "Home, Dottorati, 322363 e 322364 verificati"
+  },
+  "catalog": 4333,
+  "exposed": 92,
+  "exposedReviewed": 11,
+  "home": 6,
+  "homeReviewed": 0,
+  "exposedBacklog": 81,
+  "catalogBacklog": 4151,
+  "invalidatedReviews": 4,
+  "newIds": [],
+  "removedIds": [],
+  "changedIds": [],
+  "presentationChanges": [
+    "mur-research-contracts-322305",
+    "mur-research-contracts-322323"
+  ],
+  "method": "Nessuna variazione ID/hash fonte. Due fingerprint di presentazione riaccodati e rivisti dopo correzione sedi. Copertura solo da copy attivato. 42 semi (6 home + prime 8 per 5 percorsi, deduplicati) più fino a 3 correlate ciascuno.",
+  "cards": [
+    {
+      "id": "mur-research-contracts-320710",
+      "firstSeen": "2026-11-29T11:17:00+01:00",
+      "fingerprint": "e1dc88b08675f0ca4b7de4eec22de7d32b9c098ac459fd7fed3522b1ea3a8f19",
+      "priority": 2,
+      "surfaces": [
+        "related:mur-research-contracts-322309"
+      ],
+      "status": "bloccata",
+      "reason": "Titolo amministrativo. Tema nel testo MUR; proposta non applicata, upload copy bloccato.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-320710",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320710",
+      "original": "Procedura selettiva per il conferimento di n. 1 contratto di ricerca",
+      "previousFingerprint": "e1dc88b08675f0ca4b7de4eec22de7d32b9c098ac459fd7fed3522b1ea3a8f19",
+      "proposal": "Probiotici, bioterapeutici vivi e postbiotici per la salute umana",
+      "evidence": [
+        "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320710"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-research-contracts-321563",
+      "firstSeen": "2026-12-10T09:00:00+01:00",
+      "fingerprint": "1e0f090e7e805960cae59f2c552c01d0007286643c7a309bae18494989890d66",
+      "priority": 2,
+      "surfaces": [
+        "related:mur-research-contracts-322312",
+        "related:mur-research-contracts-322324",
+        "related:mur-research-contracts-322329"
+      ],
+      "status": "revisionata",
+      "reason": "Titolo specifico, sintesi amministrativa: non inferire altre attività.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-321563",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321563",
+      "original": "Modelli matematici avanzati e tecniche di IA per la dinamica asteroidale e la difesa planetaria",
+      "previousFingerprint": "1e0f090e7e805960cae59f2c552c01d0007286643c7a309bae18494989890d66",
+      "proposal": null,
+      "evidence": [
+        "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321563"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-research-contracts-322211",
+      "firstSeen": "2026-12-18T07:57:47Z",
+      "fingerprint": "bc71ba6dfe3a1da8b0c9198a628989fa8d479c8f6539d811ce3f945317f07bd7",
+      "priority": 2,
+      "surfaces": [
+        "related:mur-research-contracts-322305"
+      ],
+      "status": "revisionata",
+      "reason": "Titolo esplicito, nessuna nuova attività da aggiungere.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322211",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322211",
+      "original": "Caratterizzazione biochimica e valutazione dell’attività biologica di matrici vegetali e sottoprodotti agroalimentari per potenziali applicazioni funzionali",
+      "previousFingerprint": "bc71ba6dfe3a1da8b0c9198a628989fa8d479c8f6539d811ce3f945317f07bd7",
+      "proposal": null,
+      "evidence": [
+        "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322211"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-research-contracts-322248",
+      "firstSeen": "2026-12-19T07:59:00Z",
+      "fingerprint": "f6e349264aef0eb3991565be31ad166343ce5b0a23dd7c69ee15ff1d04c8198b",
+      "priority": 2,
+      "surfaces": [
+        "related:mur-research-contracts-322305",
+        "related:mur-research-contracts-322323"
+      ],
+      "status": "revisionata",
+      "reason": "Proroga MUR al 12 gennaio ore 18, nessun intervento sul titolo.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322248",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322248",
+      "original": "2026_552442 Nano-materials interaction with brain cells in extreme environments.",
+      "previousFingerprint": "f6e349264aef0eb3991565be31ad166343ce5b0a23dd7c69ee15ff1d04c8198b",
+      "proposal": null,
+      "evidence": [
+        "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322248"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-research-contracts-322305",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "ab6a3cbc741f96ed8a283450a8e95280ef3f08e274b437da3b09803fa6426922",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca",
+        "related:mur-research-contracts-322323"
+      ],
+      "status": "revisionata",
+      "reason": "MUR include costi di ricerca. Omettere importo; progetto e città del finanziatore non identificano la sede. Ente CNR–IBBC, sede da verificare.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322305",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322305",
+      "original": "Sviluppo e validazione di metodologie per la caratterizzazione comportamentale e la valutazione del benessere animale nell'ambito delle infrastrutture di ricerca biomedica",
+      "previousFingerprint": "6465a0eb2f9fdc90b028229bd8c7e230b5e87d076f3702d4bf5daff386a82c10",
+      "proposal": null,
+      "evidence": [
+        "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322305"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-research-contracts-322323",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "c0fbd9a13e384fc33dcd14997e027f06f0412a71391cd090440440c161550c4d",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "revisionata",
+      "reason": "UniCam D.R. 101376 art. 1: San Benedetto del Tronto, 24 mesi, 30.002,00 € lordi annui; escluso costo ente.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322323",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322323",
+      "original": "Regolazione del miRNoma e dei meccanismi endocrino-metabolici in modelli sperimentali di alterazione del comportamento alimentare e dell'omeostasi energetica",
+      "previousFingerprint": "25b3553c490162301b25cc2427688cb4ead90682f5c41b1d29d6ba8c673096ff",
+      "proposal": null,
+      "evidence": [
+        "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322323",
+        "https://www.unicam.it/bandi/2026/bando-dr-protn-101376-del-18122026",
+        "https://www.unicam.it/sites/default/files/bandi/procedure/Bando_contratto_ricerca_BIOS-04A_Palermo_Cifani%20%282%29_signed%20%281%29.pdf"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-research-contracts-322324",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "ef54d12b6182358104f623106457e8771c5b1392d2f7526945b6bfb3bc61051c",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "revisionata",
+      "reason": "Sapienza 2026CDR5 artt. 1 e 13: 24 mesi, 28.456,48 € lordi annui in rate mensili; escluso costo ente.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322324",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322324",
+      "original": "Probabilità e sue applicazioni alla fisica statistica",
+      "previousFingerprint": "ef54d12b6182358104f623106457e8771c5b1392d2f7526945b6bfb3bc61051c",
+      "proposal": null,
+      "evidence": [
+        "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322324",
+        "https://web.uniroma1.it/trasparenza/dettaglio_bando_albo/248575"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-research-contracts-322329",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "85d351400a8a077a500dfa45084b6018161fcf80289b3dd569765f3581074201",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "revisionata",
+      "reason": "REUSE: titolo esplicito, nessun importo aggiunto.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322329",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322329",
+      "original": "REUSE – Recupero di composti ad alto valore aggiunto dalle acque reflue della lavorazione del caffè e dell’olio d’oliva",
+      "previousFingerprint": "85d351400a8a077a500dfa45084b6018161fcf80289b3dd569765f3581074201",
+      "proposal": null,
+      "evidence": [
+        "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322329"
+      ],
+      "copyActivated": false
+    }
+  ],
+  "release": {
+    "branch": "growth/2026-12-21-contratti-verificati",
+    "status": "Verifica remota e pubblicazione da confermare",
+    "copyActivated": 0
+  }
+}

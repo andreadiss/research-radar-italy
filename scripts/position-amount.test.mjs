@@ -4,6 +4,7 @@ import test from "node:test";
 import { createRequire } from "node:module";
 import { createHash } from "node:crypto";
 import ts from "typescript";
+import { applyVerifiedPositionEnrichment } from "../lib/verified-position-enrichments.mjs";
 
 const source = readFileSync(new URL("../lib/position-amount.ts", import.meta.url), "utf8");
 const { outputText } = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, esModuleInterop: true } });
@@ -13,6 +14,32 @@ new Function("require", "exports", outputText)(requireLib, exports);
 const { positionAmountLabel } = exports;
 const positions = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
 const find = (id) => positions.find((row) => row.id === id);
+
+test("21 December: pay comes from the matched university call, never the MUR budget", () => {
+  for (const [number, label, site, url] of [
+    [322324, "28.456,48 € lordi annui, in rate mensili", "Roma", "https://web.uniroma1.it/trasparenza/dettaglio_bando_albo/248575"],
+    [322323, "30.002,00 € lordi annui", "San Benedetto del Tronto (AP)", "https://www.unicam.it/bandi/2026/bando-dr-protn-101376-del-18122026"]
+  ]) {
+    const raw = { ...find("mur-research-contracts-" + number), archivedAt: null };
+    const verified = applyVerifiedPositionEnrichment(raw);
+    assert.equal(positionAmountLabel(raw), null);
+    assert.equal(positionAmountLabel(verified), label);
+    assert.equal(verified.duration, "24 mesi");
+    assert.equal(verified.location, site);
+    assert.equal(verified.verificationUrl, url);
+    assert.equal(verified.title, raw.title);
+    assert.equal(verified.salaryOrAmount, raw.salaryOrAmount);
+    for (const key of ["id", "sourceUrl", "title", "institution", "location", "deadline", "duration", "salaryOrAmount", "archivedAt", "verificationUrl"]) {
+      const changed = { ...raw, [key]: "other" };
+      const result = applyVerifiedPositionEnrichment(changed);
+      assert.deepEqual(result, changed, key);
+      assert.equal(positionAmountLabel(result), null, key);
+    }
+    assert.equal(positionAmountLabel({ ...verified, verificationUrl: undefined }), null);
+    assert.equal(positionAmountLabel({ ...verified, archivedAt: "2027-02-01" }), null);
+  }
+  assert.equal(positionAmountLabel(applyVerifiedPositionEnrichment(find("mur-research-contracts-322305"))), null);
+});
 
 test("UniCal 322306 includes employer contributions, not a gross salary", () => {
   assert.equal(positionAmountLabel(find("mur-research-assignments-322306")), null);

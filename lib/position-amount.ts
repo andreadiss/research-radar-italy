@@ -6,12 +6,28 @@ const legacyAmounts = new Set(Object.entries(legacyIds).flatMap(
   ([prefix, numbers]) => numbers.map(number => `${prefix}-${number}`)
 ));
 
-type AmountEvidence = { raw: string; label: string; source: string };
+type AmountEvidence = { raw: string; label: string; source: string; verificationUrl?: string };
 
 // First observed in the 7 December 2026 MUR sync, compared by ID.
 // Official pages checked on 8 December: "Importo annuale" and "Valuta".
 // Null means the official record did not show a complete amount.
 const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined>> = {
+  // 21 Dec: raw is only a change detector. Labels come from the individual
+  // university calls, never from rounding the MUR value or dividing a budget.
+  "mur-research-contracts-322324": {
+    raw: "28.456 Euro",
+    label: "28.456,48 € lordi annui, in rate mensili",
+    source: "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322324",
+    verificationUrl: "https://web.uniroma1.it/trasparenza/dettaglio_bando_albo/248575"
+  },
+  "mur-research-contracts-322323": {
+    raw: "Da bando ufficiale",
+    label: "30.002,00 € lordi annui",
+    source: "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322323",
+    verificationUrl: "https://www.unicam.it/bandi/2026/bando-dr-protn-101376-del-18122026"
+  },
+  // MUR explicitly includes research costs in this figure.
+  "mur-research-contracts-322305": null,
   // 18 Dec: individual MUR annual amounts in euros; no rounding or conversion of totals.
   "mur-research-assignments-322145": { raw: "28.104 Euro", label: "28.104 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322145" },
   "mur-research-assignments-322147": { raw: "28.104 Euro", label: "28.104 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322147" },
@@ -328,7 +344,7 @@ const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined
   "mur-research-assignments-322099": { raw: "23.265 Euro", label: "23.265 € annui", source: "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322099" },
 };
 
-export function positionAmountLabel(position: { id: string; salaryOrAmount: string; sourceUrl: string; archivedAt?: string | null }): string | null {
+export function positionAmountLabel(position: { id: string; salaryOrAmount: string; sourceUrl: string; verificationUrl?: string; archivedAt?: string | null }): string | null {
   // INFN 29373/2026: the MUR value is the employer cost, not the gross award.
   if (!position.archivedAt &&
       position.id === "mur-research-assignments-321025" &&
@@ -338,5 +354,6 @@ export function positionAmountLabel(position: { id: string; salaryOrAmount: stri
   }
   const evidence = verifiedAmounts[position.id];
   if (!evidence || evidence.raw !== position.salaryOrAmount || evidence.source !== position.sourceUrl) return null;
+  if (evidence.verificationUrl && (position.archivedAt || position.verificationUrl !== evidence.verificationUrl)) return null;
   return evidence.label;
 }

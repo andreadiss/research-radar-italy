@@ -251,3 +251,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 19/12 — Chromium 360/390/1280: 19/21 destinazioni dell’indice coperte dalla barra prima del margine; dopo, 21/21 visibili. Home → guida → Dottorati → 322123 → ritorno e filtro incarichi verificati via tastiera. 16 riferimenti esterni della guida HTTP 200. Export: 55/55 link MUR sui nuovi, nessuna cifra attivata.
 
 20/12 — Dottorati: 2→4 anteprime verificate su 8, ordine invariato. In Chromium 360/390/1280: 6/6 percorsi verso 322364 e 322363 con focus sulle due fonti e ritorno, 3/3 ritorni da 315970 scaduta senza correlate. Export: 31/31 link MUR, solo le 2 schede PhD espongono borse distinte.
+
+21/12 — Contratti: distinguere stipendio e budget per confrontare offerte. Export 2/2 importi con durata e link di ateneo (prima 0/2), 1/1 budget misto omesso. Controllare su live e al cambio fonte. Nessuna inferenza sul comportamento.

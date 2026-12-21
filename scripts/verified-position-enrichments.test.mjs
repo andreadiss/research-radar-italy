@@ -3,6 +3,20 @@ import fs from "node:fs";
 import test from "node:test";
 import { applyVerifiedPositionEnrichment } from "../lib/verified-position-enrichments.mjs";
 
+test("IBBC: do not present the funder's city or the project name as the workplace", () => {
+  const rows = JSON.parse(fs.readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
+  const raw = { ...rows.find(p => p.id === "mur-research-contracts-322305"), archivedAt: null };
+  const verified = applyVerifiedPositionEnrichment(raw);
+  assert.equal(verified.institution, "CNR – Istituto di Biochimica e Biologia Cellulare");
+  assert.equal(verified.location, "Sede da verificare");
+  assert.equal(verified.region, "Italia");
+  assert.equal(verified.duration, raw.duration);
+  for (const key of ["archivedAt", "sourceUrl", "institution", "title", "location", "deadline", "duration"]) {
+    const changed = { ...raw, [key]: "other" };
+    assert.deepEqual(applyVerifiedPositionEnrichment(changed), changed);
+  }
+});
+
 test("UniCal 322306: monthly payment is not the term of the assignment", () => {
   const rows = JSON.parse(fs.readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
   const row = rows.find(p => p.id === "mur-research-assignments-322306");
