@@ -262,3 +262,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 19/12 — Guida richiesta al posto di quella del 26/10. MUR e UniBo per requisiti e borse, UniMi 2026 per le retribuzioni: distinguere minimo, livelli e classi a tempo pieno, non medie italiane. Esempio D.D. 340 UniCal, 322306: 12 mesi, non mostrare il costo ente. Nessuna modifica archivio o modulo copy.
 
 20/12 — Venezia: bando XLII artt. 7, 11 e Allegato A (4 con borsa, 2 senza); LUISS D.R. 410 art. 8 e Allegato A (5 ordinarie, 1 maggiorata condizionata). Orari e dati solo su fonti invariate, nessun valore unico. UniPa 322310/311: €29.162 MUR vs €29.162,20 nei decreti 13986/13987, cifre omesse. Nessuna modifica archivio o modulo copy.
+
+21/12 — Sapienza 2026CDR5 artt. 1/13 e UniCam D.R. 101376 art. 1 prevalgono sul dato incompleto; non derivare la retribuzione dai costi. Per 322305 non dedurre la sede dal finanziatore. Solo tre ID attivi, controlli su fonte e archivio; nessuna modifica pipeline.
