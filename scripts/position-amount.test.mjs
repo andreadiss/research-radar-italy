@@ -20,10 +20,17 @@ test("21 December: pay comes from the matched university call, never the MUR bud
     [322324, "28.456,48 € lordi annui, in rate mensili", "Roma", "https://web.uniroma1.it/trasparenza/dettaglio_bando_albo/248575"],
     [322323, "30.002,00 € lordi annui", "San Benedetto del Tronto (AP)", "https://www.unicam.it/bandi/2026/bando-dr-protn-101376-del-18122026"]
   ]) {
-    const raw = { ...find("mur-research-contracts-" + number), archivedAt: null };
+    const cached = { ...find("mur-research-contracts-" + number), archivedAt: null };
+    // Reconstruct the input before enrichment even after a sync persisted it.
+    const raw = {
+      ...cached, verificationUrl: undefined, duration: "Da bando ufficiale",
+      department: "Da bando ufficiale", location: number === 322323 ? "Camerino" : "Roma"
+    };
     const verified = applyVerifiedPositionEnrichment(raw);
     assert.equal(positionAmountLabel(raw), null);
     assert.equal(positionAmountLabel(verified), label);
+    assert.equal(positionAmountLabel(applyVerifiedPositionEnrichment(cached)), label);
+    assert.deepEqual(applyVerifiedPositionEnrichment(verified), verified);
     assert.equal(verified.duration, "24 mesi");
     assert.equal(verified.location, site);
     assert.equal(verified.verificationUrl, url);
@@ -34,9 +41,13 @@ test("21 December: pay comes from the matched university call, never the MUR bud
       const result = applyVerifiedPositionEnrichment(changed);
       assert.deepEqual(result, changed, key);
       assert.equal(positionAmountLabel(result), null, key);
+      assert.equal(positionAmountLabel({ ...verified, [key]: "other" }), null, "cached " + key);
     }
     assert.equal(positionAmountLabel({ ...verified, verificationUrl: undefined }), null);
     assert.equal(positionAmountLabel({ ...verified, archivedAt: "2027-02-01" }), null);
+    for (const key of ["department", "region", "positionType", "ssd", "publishedAt"]) {
+      assert.equal(positionAmountLabel({ ...verified, [key]: "other" }), null, key);
+    }
   }
   assert.equal(positionAmountLabel(applyVerifiedPositionEnrichment(find("mur-research-contracts-322305"))), null);
 });

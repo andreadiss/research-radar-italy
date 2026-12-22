@@ -1,4 +1,5 @@
 import legacyIds from "./legacy-amount-ids.json";
+import { matchesVerifiedCall } from "./verified-position-enrichments.mjs";
 
 // Exact membership at 2af1231 (before the 14 December intake). Never extend
 // this snapshot: even an old notice can be imported for the first time.
@@ -354,6 +355,6 @@ export function positionAmountLabel(position: { id: string; salaryOrAmount: stri
   }
   const evidence = verifiedAmounts[position.id];
   if (!evidence || evidence.raw !== position.salaryOrAmount || evidence.source !== position.sourceUrl) return null;
-  if (evidence.verificationUrl && (position.archivedAt || position.verificationUrl !== evidence.verificationUrl)) return null;
+  if (evidence.verificationUrl && (position.verificationUrl !== evidence.verificationUrl || !matchesVerifiedCall(position))) return null;
   return evidence.label;
 }
