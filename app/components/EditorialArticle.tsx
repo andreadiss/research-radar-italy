@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { ArrowRight, BookOpen, Compass, ChartNoAxesCombined } from "lucide-react";
+import { ArrowRight, Compass, ChartNoAxesCombined } from "lucide-react";
 import { SiteTopbar } from "@/app/components/SiteTopbar";
 import { latestInsight } from "@/lib/insight-editions";
 
@@ -17,10 +17,9 @@ export function EditorialArticle({ title, category, children, publishedOn = "26 
 }
 
 export function GuidesLink() {
-  return <Link className="button guides-link" href="/guide">
-    <BookOpen size={18} aria-hidden="true" />
+  return <Link className="guides-link" href="/guide">
     Vedi tutte le guide
-    <ArrowRight size={18} aria-hidden="true" />
+    <ArrowRight size={16} aria-hidden="true" />
   </Link>;
 }
 
