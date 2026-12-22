@@ -69,6 +69,7 @@ for path in root.rglob("index.html"):
 
 errors = []
 editorial_destinations = (
+    "/guide/",
     "/guide/cercare-opportunita-ricerca/",
     "/insights/2026-11/",
 )
@@ -96,6 +97,11 @@ for edition in ("/insights/2026-11/", "/insights/2026-10/", "/insights/2026-09/"
         errors.append(f"Insight missing from export or sitemap: {edition}")
     if pages["/insights/"].links.count(edition) != 1:
         errors.append(f"Expected one archive link to {edition}")
+if urls.count("https://rritaly.com/guide/") != 1:
+    errors.append("Expected one guide index in the sitemap")
+for path in pages:
+    if re.fullmatch(r"/(?:guide|insights)/[^/]+/", path) and pages["/guide/"].links.count(path) != 1:
+        errors.append(f"Expected exactly one guide index link to {path}")
 reading_guide = "/guide/leggere-bando-ricerca/"
 roles_guide = "/guide/cercare-opportunita-ricerca/"
 if roles_guide not in pages or "https://rritaly.com" + roles_guide not in urls:

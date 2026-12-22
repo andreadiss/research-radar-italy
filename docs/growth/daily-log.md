@@ -293,3 +293,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 20/12 — 07:59:05–08:06:29 UTC osservati fino al registro, priorità scadenze e confronto Dottorati. Verificata #111 00cc0e6 Pages 50463471983, main 69850f3. [Delta](copy-delta-2026-12-20.json): 31 accodate, 10 riviste, 0 copy attivati (upload bloccato). 351 test, TypeScript, produzione e audit superati. Rilascio da verificare.
 
 21/12 — 07:55:28–08:03:27 UTC fino al registro, qualità dati (veridicità prima della rotazione PhD; agenti paralleli non sommati). Verificata #112 8a70ee0 Pages 50600269465, main d85ad38. [Delta](copy-delta-2026-12-21.json): 0 nuove, 8 riviste, 0 copy attivati (upload bloccato), 3 schede con dati in verifica. 353 test, TypeScript, produzione e audit superati; Chromium locale 9/9 andata e ritorno a 360/390/1280 px. Rilascio da verificare.
+
+22/12 — Richiesta diretta: hub Guide e insight con CTA home e Posizioni. Build, TS, audit statico/dati, 103 test operativi e 233 editoriali OK. Suite totale 352/353 (test importi preesistente). Nessuna nuova sessione copy o modifica di catalogo. Non pubblicato.

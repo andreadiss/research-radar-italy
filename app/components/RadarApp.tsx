@@ -10,7 +10,7 @@ import { isAvailableGrant, isOpenPosition, italyToday } from "@/lib/opportunity-
 import { FloatingIntentMenu } from "@/app/components/FloatingIntentMenu";
 import { HomeFavoritesPreview } from "@/app/components/HomeFavoritesPreview";
 import { NextBestActions } from "@/app/components/NextBestActions";
-import { HomeEditorialLinks } from "@/app/components/EditorialArticle";
+import { GuidesLink, HomeEditorialLinks } from "@/app/components/EditorialArticle";
 import { latestInsight } from "@/lib/insight-editions";
 import { OpportunityActions } from "@/app/components/OpportunityActions";
 import { OpportunityPreview } from "@/app/components/OpportunityPreview";
@@ -306,9 +306,10 @@ export function RadarApp({ initialIntent = "home" }: { initialIntent?: Intent } 
                 </div>
               </div>
           </div>
-          <nav className="editorial-nav" aria-label="Guide e insight per la ricerca">
+          <nav className="editorial-nav position-resources" aria-label="Guide e insight per la ricerca">
             <Link href="/guide/cercare-opportunita-ricerca">Guida: ruoli, requisiti e stipendi</Link>
             <Link href={latestInsight.path}>Insights: {latestInsight.month}</Link>
+            <GuidesLink />
           </nav>
           {canShowPositionResults ? (
             <>
