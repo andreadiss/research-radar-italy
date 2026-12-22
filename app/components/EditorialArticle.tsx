@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { Compass, ChartNoAxesCombined } from "lucide-react";
+import { ArrowRight, Compass, ChartNoAxesCombined } from "lucide-react";
 import { SiteTopbar } from "@/app/components/SiteTopbar";
 import { latestInsight } from "@/lib/insight-editions";
 
@@ -16,6 +16,13 @@ export function EditorialArticle({ title, category, children, publishedOn = "26 
   </main>;
 }
 
+export function GuidesLink() {
+  return <Link className="guides-link" href="/guide">
+    Vedi tutte le guide
+    <ArrowRight size={16} aria-hidden="true" />
+  </Link>;
+}
+
 export function HomeEditorialLinks() {
   return <section className="home-editorial" aria-label="Guide e analisi sulla ricerca universitaria">
     <Link className="editorial-entry" href="/guide/cercare-opportunita-ricerca">
@@ -28,5 +35,6 @@ export function HomeEditorialLinks() {
       <div className="editorial-entry-copy"><span className="editorial-kicker">Insights · {latestInsight.month}</span><h2>{latestInsight.title}</h2>
       <p>{latestInsight.summary}</p></div><strong><span className="editorial-entry-cta">Leggi gli insight </span><span aria-hidden="true">→</span></strong>
     </Link>
+    <GuidesLink />
   </section>;
 }

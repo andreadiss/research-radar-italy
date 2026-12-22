@@ -291,3 +291,5 @@ GSC Web, Grafico al 10/12 (export 12/12, ritardo 2 giorni allora, 6 oggi, consol
 20/12 — 4333 ID, 796 aperti, +31/−0, 1 proroga. 147 PhD, 134 procedurali, 104 Altro, 4 coppie indistinguibili (non duplicati accertati). 42 semi (6 home + prime 8 × 5 percorsi deduplicati) e 103 suggerimenti → 92 ID, copy 11/92, arretrato esposto 81. Nessun aggiornamento GSC.
 
 21/12 — MUR 20/12 10:58:27 UTC: 4.333 ID, 796 aperti, +0/−0, 0 cambi fonte; 2 fingerprint di presentazione variati. Copy attivo 11/92 (6 home + 5×8 landing + ≤3 correlate per seme, unione), arretrato 81 esposte / 4.151 catalogo. PhD 147: 134 stessa procedura, 104 Altro, 4 coppie non distinguibili, non necessariamente duplicati. Nessun aggiornamento GSC.
+
+22/12 — Export: 0→1 link a /guide/ per ciascuna delle due pagine di ingresso; 2 guide e 3 edizioni mensili raggiungibili. Nessun dato di utilizzo inferito.
