@@ -253,3 +253,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 20/12 — Dottorati: 2→4 anteprime verificate su 8, ordine invariato. In Chromium 360/390/1280: 6/6 percorsi verso 322364 e 322363 con focus sulle due fonti e ritorno, 3/3 ritorni da 315970 scaduta senza correlate. Export: 31/31 link MUR, solo le 2 schede PhD espongono borse distinte.
 
 21/12 — Contratti: distinguere stipendio e budget per confrontare offerte. Export 2/2 importi con durata e link di ateneo (prima 0/2), 1/1 budget misto omesso. Controllare su live e al cambio fonte. Nessuna inferenza sul comportamento.
+
+22/12 — Ipotesi: un annuncio illustrativo e tre episodi aiutano a distinguere contributi dimostrabili e lacune. Criterio editoriale: ricostruire una frase CV e due risposte senza esiti inventati. Chromium 6/6 percorsi locali; utilità effettiva non misurata.

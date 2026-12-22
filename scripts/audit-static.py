@@ -98,6 +98,17 @@ for edition in ("/insights/2026-11/", "/insights/2026-10/", "/insights/2026-09/"
         errors.append(f"Expected one archive link to {edition}")
 reading_guide = "/guide/leggere-bando-ricerca/"
 roles_guide = "/guide/cercare-opportunita-ricerca/"
+skills_guide = "/guide/dottorato-azienda-competenze/"
+if skills_guide not in pages or "https://rritaly.com" + skills_guide not in urls:
+    errors.append("Transferable skills guide missing from export or sitemap")
+else:
+    for entry in ("/guide/", roles_guide):
+        if entry not in pages or pages[entry].links.count(skills_guide) != 1:
+            errors.append(f"Expected one link to the transferable skills guide from {entry}")
+    if skills_guide in pages["/"].links:
+        errors.append("Unexpected direct homepage link to the transferable skills guide")
+    if "/guide/" not in pages[skills_guide].links:
+        errors.append("Transferable skills guide must link back to the guide index")
 if roles_guide not in pages or "https://rritaly.com" + roles_guide not in urls:
     errors.append("Academic roles guide missing from export or sitemap")
 else:

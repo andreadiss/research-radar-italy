@@ -264,3 +264,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 20/12 — Venezia: bando XLII artt. 7, 11 e Allegato A (4 con borsa, 2 senza); LUISS D.R. 410 art. 8 e Allegato A (5 ordinarie, 1 maggiorata condizionata). Orari e dati solo su fonti invariate, nessun valore unico. UniPa 322310/311: €29.162 MUR vs €29.162,20 nei decreti 13986/13987, cifre omesse. Nessuna modifica archivio o modulo copy.
 
 21/12 — Sapienza 2026CDR5 artt. 1/13 e UniCam D.R. 101376 art. 1 prevalgono sul dato incompleto; non derivare la retribuzione dai costi. Per 322305 non dedurre la sede dal finanziatore. Solo tre ID attivi, controlli su fonte e archivio; nessuna modifica pipeline.
+
+22/12 — Solo Markdown #67 (85052db), niente pilota #68 o deploy. Esempi illustrativi, REA ed Europass verificati; nessuna statistica occupazionale. Attendere approvazione esplicita e tutti i gate. Test importi fallisce anche sulla base 0f2f9bb: dopo sync 322323/322324 hanno già verificationUrl; in simulazione modificare titolo, durata o sede non sopprime la cifra. Nessuna modifica dati in questa PR.

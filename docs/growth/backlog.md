@@ -289,3 +289,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 20/12 — I/C/E/R 9/10/3/2 — /posizioni/dottorati/: due nuove schede senza ora e senza ripartizione delle borse. Obiettivo: 2/2 anteprime e dettagli fedeli agli allegati, con fonti e ritorno. Prossimi: verificare i contratti esposti 322305 e 322324; guida accademia→azienda separata entro 23/12, non unire #67.
 
 21/12 — I/C/E/R 9/10/2/2 — /posizioni/contratti-di-ricerca/: priorità veridicità. Due contratti con lordo annuo e durata documentati, nessun costo come stipendio. Per 322305 servono sede e retribuzione separate nel bando CNR. Entro 23/12 proposta guida accademia→azienda distinta da #67.
+
+22/12 — I/C/E/R 8/9/3/2 — traguardo 23/12: anteprima unica su tre episodi, CV e colloquio; 0/3 guide del ciclo pubblicate, non contare #111. Prima del rilascio risolvere separatamente il controllo degli importi su cache già arricchita (test riga 25), poi rivalidare 322392 e ora UniBg 26CR009.
