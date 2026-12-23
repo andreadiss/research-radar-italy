@@ -28,6 +28,11 @@ const guides = [
     path: "/guide/leggere-bando-ricerca",
     title: "Come leggere un bando di ricerca",
     summary: "Otto controlli su requisiti, allegati e scadenze prima di candidarti."
+  },
+  {
+    path: "/guide/dottorato-azienda-competenze",
+    title: "Dal dottorato all’azienda: come raccontare le tue competenze",
+    summary: "Trasforma tre episodi di ricerca in una riga di CV e due risposte per il colloquio."
   }
 ] as const;
 

@@ -291,3 +291,7 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 21/12 — I/C/E/R 9/10/2/2 — /posizioni/contratti-di-ricerca/: priorità veridicità. Due contratti con lordo annuo e durata documentati, nessun costo come stipendio. Per 322305 servono sede e retribuzione separate nel bando CNR. Entro 23/12 proposta guida accademia→azienda distinta da #67.
 
 22/12 — I/C/E/R 8/9/3/2 — accesso editoriale in un passaggio da / e /posizioni/. Dopo il rilascio riallineare la bozza #114 al nuovo elenco solo se approvata; non unire #67.
+
+22/12 — I/C/E/R 8/9/3/2 — traguardo 23/12: anteprima unica su tre episodi, CV e colloquio; 0/3 guide del ciclo pubblicate, non contare #111. Prima del rilascio risolvere separatamente il controllo degli importi su cache già arricchita (test riga 25), poi rivalidare 322392 e ora UniBg 26CR009.
+
+23/12 — I/C/E/R 8/9/3/2: chiudere conflitto #114 su b12e01c salvaguardando #115. Milestone: anteprima unica, 0/3 pubblicate; #111 distinta. Pubblicazione subordinata ad approvazione, data reale e nuova QA. Prossimo: verificare 321281 (data MUR futura e contatto nei requisiti) con fonte dell’ente e caso negativo; non dedurre date. 322392 resta troncata, upload copy bloccato fino a risoluzione esplicita.

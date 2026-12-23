@@ -389,3 +389,7 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 21/12 — Contratti, anteprime 3/6/7 su 8: 322305 indica il finanziamento come ente e Roma senza prova della sede; 322324 e 322323 senza durata e retribuzione verificate. Bandi e riscontri nel [delta](copy-delta-2026-12-21.json).
 
 22/12 — In home e Posizioni i link in evidenza non portavano all’indice Guide. Nuovo accesso diretto con link verde e freccia; /guide/ raccoglie i soli contenuti pubblicati.
+
+22/12 — Su main nessuna guida pratica dottorato→azienda. In anteprima /guide/dottorato-azienda-competenze/ raggiungibile da Guide e ruoli (una volta ciascuno), nessun link diretto in home. In dati: 322392 troncata, 322397 ore discordanti (solo data su RR).
+
+23/12 — #115 verificata: CTA home e /posizioni/ → /guide/ (2 guide e 3 insight). Nella sola #114: terza card /guide/dottorato-azienda-competenze/ e un rinvio dalla guida ai ruoli; nessun collegamento diretto dalla home. Pagina invariata rispetto a 4321315 (SHA256 f6fd9844f2728a59ae4d7f6aaf9058bcb63699555bfdd6f713f4082a28f6d8ab). REA ed Europass 200. Audit dati senza errori ma due date future; 321281 ha anche un contatto fra i requisiti.

@@ -63,5 +63,6 @@ export default function Guide() {
       <li>Confronta solo cifre riferite allo stesso periodo e alla stessa voce. Se leggi solo il costo per l’ente o il budget del progetto, segna “compenso da verificare”.</li>
     </ol>
     <p>Prima di inviare la domanda, <Link href="/guide/leggere-bando-ricerca">controlla allegati, scadenze e modalità di candidatura</Link>.</p>
+    <p>Valuti anche un ruolo in azienda? <Link href="/guide/dottorato-azienda-competenze">Trasforma tre episodi del dottorato in esempi per il CV e il colloquio</Link>.</p>
   </EditorialArticle>;
 }
