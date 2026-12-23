@@ -254,4 +254,8 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 
 21/12 — Contratti: distinguere stipendio e budget per confrontare offerte. Export 2/2 importi con durata e link di ateneo (prima 0/2), 1/1 budget misto omesso. Controllare su live e al cambio fonte. Nessuna inferenza sul comportamento.
 
+22/12 — Ipotesi: un solo indice consente di scegliere tra guide e insight senza aprire prima un articolo. Verificati 6/6 accessi e 15/15 percorsi articolo→ritorno a 360/390/1280 in Chromium, non un test con utenti.
+
 22/12 — Ipotesi: un annuncio illustrativo e tre episodi aiutano a distinguere contributi dimostrabili e lacune. Criterio editoriale: ricostruire una frase CV e due risposte senza esiti inventati. Chromium 6/6 percorsi locali; utilità effettiva non misurata.
+
+23/12 — Continuare l’ipotesi dei tre episodi solo in anteprima. Convalidata la raggiungibilità da indice e ruoli (6/6 con ritorno); non misurata l’utilità per il lettore. Correggere prima le indicazioni ambigue sui PhD. Nessun A/B.

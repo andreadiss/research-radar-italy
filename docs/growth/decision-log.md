@@ -265,4 +265,8 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 
 21/12 — Sapienza 2026CDR5 artt. 1/13 e UniCam D.R. 101376 art. 1 prevalgono sul dato incompleto; non derivare la retribuzione dai costi. Per 322305 non dedurre la sede dal finanziatore. Solo tre ID attivi, controlli su fonte e archivio; nessuna modifica pipeline.
 
+22/12 — Mantenere /guide/ e /insights/ con URL esistenti, riusare insightEditions e conservare le scorciatoie editoriali. Nessun contenuto in bozza o evento di tracking aggiunto. Per sbloccare il rilascio richiesto, validare i campi dei due bandi già arricchiti anche dopo sync; nessuna modifica a cache, importi o pipeline.
+
 22/12 — Solo Markdown #67 (85052db), niente pilota #68 o deploy. Esempi illustrativi, REA ed Europass verificati; nessuna statistica occupazionale. Attendere approvazione esplicita e tutti i gate. Test importi fallisce anche sulla base 0f2f9bb: dopo sync 322323/322324 hanno già verificationUrl; in simulazione modificare titolo, durata o sede non sopprime la cifra. Nessuna modifica dati in questa PR.
+
+23/12 — Riallineare solo la bozza #114 a b12e01c, conservare #115 e il fix cache, non unire #67 né pubblicare. Nessuna modifica dati, importi, copy o pipeline. Priorità editoriale per la scadenza, non una seconda sessione. Electronics: 5979-5774 e 5981-5775 non collegabili in modo univoco a 321697/8.

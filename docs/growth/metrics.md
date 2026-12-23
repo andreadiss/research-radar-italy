@@ -292,4 +292,10 @@ GSC Web, Grafico al 10/12 (export 12/12, ritardo 2 giorni allora, 6 oggi, consol
 
 21/12 — MUR 20/12 10:58:27 UTC: 4.333 ID, 796 aperti, +0/−0, 0 cambi fonte; 2 fingerprint di presentazione variati. Copy attivo 11/92 (6 home + 5×8 landing + ≤3 correlate per seme, unione), arretrato 81 esposte / 4.151 catalogo. PhD 147: 134 stessa procedura, 104 Altro, 4 coppie non distinguibili, non necessariamente duplicati. Nessun aggiornamento GSC.
 
+22/12 — Export: 0→1 link a /guide/ per ciascuna delle due pagine di ingresso; 2 guide e 3 edizioni mensili raggiungibili. Nessun dato di utilizzo inferito.
+
 22/12 — MUR 21/12 13:06:12 UTC: 4.358 ID, 727 aperti, +25 (14 esposti), −0, Δhash arricchiti 0. Al 22/12: copy 10/105 (46 semi da 6 home e 5×8 landing + 103 occorrenze correlate ≤3, deduplicati); 95 esposti e 4.176 totali in arretrato. 47 proposte ID+hash coincidenti, 39 aperte, 6 esposte. PhD 134/148 testo procedurale identico, 105 Altro, 4 coppie indistinguibili. Nessun nuovo GSC.
+
+23/12 — [Delta](copy-delta-2026-12-23.json): MUR fermo al controllo 21/12 13:06 UTC, 4358 ID, 705 aperti. 10/101 copy applicabili, 91 scoperti. PhD 134/148 stessa procedura, 105 Altro, 4 coppie non necessariamente duplicate. [Qualità](editorial-quality-2026-12-23.json): 4/101 limite inferiore; esaminate prime 8 PhD + 8 RTT, 8 complete. Lacune/ND: tema 5/85, disciplina 8/85, sede 0/93, descrizione 6/85, fonte 0/85. Campione non comparabile al 16/12; chiarezza complessiva ND.
+
+GSC Web, ultimo Grafico fornito 12/12 fino al 10/12 (ritardo 2 giorni allora, 13 oggi, consolidamento ND). Clic/impression, CTR, posizione ponderata ≈: 27/11–03/12 88/1962 4,49% 7,73 → 04–10/12 114/2787 4,09% 8,19. 16/10–12/11 121/1695 7,14% 6,76 → 13/11–10/12 261/6355 4,11% 7,73. Solo 11/09–10/12: Dottorati 124 clic, Postdoc 51, RTT 27, Contratti 11, Guide 0/16. Non-brand, indice e crescita di questa settimana ND.
