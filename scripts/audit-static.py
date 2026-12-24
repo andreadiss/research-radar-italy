@@ -229,8 +229,9 @@ card_copy = json.loads(subprocess.run([
     "import fs from 'node:fs'; import {positionCardPresentation, reviewedPositionCardSummary} from './lib/position-card-copy.mjs'; "
     "import {applyVerifiedPositionEnrichment} from './lib/verified-position-enrichments.mjs'; "
     "import {doctoralCourses, doctoralIntake} from './lib/position-topic.mjs'; "
+    "import {withDoctoralSubmission} from './lib/doctoral-submission.mjs'; "
     "const records=JSON.parse(fs.readFileSync('lib/generated/mur-positions.json')); "
-    "console.log(JSON.stringify(Object.fromEntries(records.map(raw=>{const p=applyVerifiedPositionEnrichment(raw); "
+    "console.log(JSON.stringify(Object.fromEntries(records.map(raw=>{const p=withDoctoralSubmission(applyVerifiedPositionEnrichment(raw)); "
     "const title=positionCardPresentation(p).title; const summary=reviewedPositionCardSummary(p)?.trim(); "
     "return [p.id,{region:p.region,intake:doctoralIntake(p),courses:doctoralCourses(p),title:title!==p.title?title:null,summary:summary && summary!==title.trim()?summary:null}];}))));"
 ], check=True, capture_output=True, text=True).stdout)

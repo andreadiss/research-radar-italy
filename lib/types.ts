@@ -54,6 +54,7 @@ export type Position = {
   sourceName: string;
   sourceUrl: string;
   verificationUrl?: string;
+  submission?: { time: string; closesAt: string; pec: string };
   salaryOrAmount: string;
   duration: string;
   language: "IT" | "EN" | "IT/EN";

@@ -3,6 +3,7 @@ import ts from 'typescript';
 import { buildCopyQueue } from './copy-queue.mjs';
 import { reviewedCardCopy } from '../lib/position-card-copy.mjs';
 import { applyVerifiedPositionEnrichment } from '../lib/verified-position-enrichments.mjs';
+import { withDoctoralSubmission } from '../lib/doctoral-submission.mjs';
 
 const asOf = process.argv[2];
 if (!asOf || !Number.isFinite(Date.parse(asOf))) throw new Error('Supply an explicit ISO reporting instant');
@@ -15,7 +16,8 @@ const { relatedPositions } = await loadTs('lib/related-positions.ts');
 const { seoLandingPages } = await loadTs('lib/seo-landing-pages.ts');
 const { isOpenPosition } = await loadTs('lib/opportunity-status.ts');
 const records = JSON.parse(fs.readFileSync('lib/generated/mur-positions.json', 'utf8')).map(applyVerifiedPositionEnrichment);
-const open = records.filter(record => isOpenPosition(record, day));
+// Sort visible cards by the verified publication date; fingerprint the source records.
+const open = records.filter(record => isOpenPosition(record, day)).map(withDoctoralSubmission);
 const recent = rows => [...rows].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 const surfaces = { home: recent(open.filter(record => record.publishedAt <= day)).slice(0, 6).map(record => record.id) };
 for (const page of seoLandingPages.filter(page => page.kind === 'positions')) {

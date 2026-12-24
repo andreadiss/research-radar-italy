@@ -1,0 +1,405 @@
+{
+  "asOf": "2026-12-22",
+  "sourceCommit": "0f2f9bb3d6303cbd8aab389a7205ce474728e4f2",
+  "previousCommit": "4fa999d6eed00dce36c06da9dbace808073efaef",
+  "previousObservation": "2026-12-21",
+  "lastSuccessfulCheckAt": "2026-12-21T13:06:12.002Z",
+  "previousRelease": {
+    "pr": 113,
+    "merge": "4fa999d6eed00dce36c06da9dbace808073efaef",
+    "pages": 50757074344,
+    "live": "Home, Contratti, 322323 e 322305 ricontrollati. 322324 già chiusa."
+  },
+  "catalog": 4358,
+  "exposed": 105,
+  "exposedReviewed": 10,
+  "home": 6,
+  "homeReviewed": 0,
+  "exposedBacklog": 95,
+  "catalogBacklog": 4176,
+  "invalidatedReviews": 4,
+  "changedIds": [],
+  "removedIds": [],
+  "method": "Confronto con #113 applicando gli arricchimenti a entrambe le versioni: cambi grezzi 322305/322323 già registrati il 21, zero invalidazioni nuove. Superfici al 22/12 su main, non HTML statico del 21. Copertura solo da copy attivato. Nuovi ID accodati in PR non pubblicata.",
+  "newIds": [
+    {
+      "id": "mur-research-assignments-322237",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "64e0e248dab57db35b63e22589d2fe051ff3b3c7afc807ab1e33e003ff01cd24",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "reason": "Tema tecnico presente; non aggiungere cifra non verificata.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322237",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322237",
+      "original": "BANDO IR N. 3 ISOF BO_Sintesi e caratterizzazione di materiali a base di ciclodestrine e loro complessi supramolecolari",
+      "evidence": [
+        "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322237"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-research-assignments-322385",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "7303668b8f53381c8f59d17b6ed6bf72aec7a96a5b20c3d73c8425f289704110",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "reason": "Titolo di progetto, non dedurre responsabilità.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322385",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322385",
+      "original": "Next-GoProFor - Strumenti di Nuova Generazione per il Ripristino degli Habitat Forestali e la Selvicoltura Più Vicina alla Natura",
+      "evidence": [
+        "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322385"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-research-assignments-322388",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "08d260377278742a3f5b7a5cd4107b8907a5ff09ef8058f04b6f38430d97388f",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "reason": "Verificare sede UniFi: refuso nella città del finanziatore, non correggere per inferenza.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322388",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322388",
+      "original": "Realizzazione di un magnetometro compatto con atomi ultra-freddi di potassio",
+      "evidence": [
+        "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322388"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-research-assignments-322393",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "7573ee51c07bcc33e0287fb96035cf19e466f46f4c3f175682aeda25fab764cb",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "reason": "Obiettivo sul modello socratico leggibile; nessun risultato dedotto.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322393",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322393",
+      "original": "LLM Socratico: progettazione, ingegnerizzazione e validazione di un harness didattico per il contrasto al cognitive offloading",
+      "evidence": [
+        "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322393"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-research-assignments-322424",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "beb577a230ac93ec374e5b7bdde2761f5bd247b40c5c3aa77ec15f0052d5171e",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "revisionata",
+      "reason": "Tema esplicito, non ampliare l’ambito della traduzione.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322424",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322424",
+      "original": "La traduzione della narrativa contemporanea ispanica in Italia (2000 2026) e il suo impatto sociale",
+      "evidence": [
+        "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322424"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-doctorates-322392",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "ad21047832a294f22300bcbdf95f28c23f063c88d4117bdda204642a3dc4db46",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "bloccata",
+      "reason": "Testo troncato in scheda. MUR e inPA confermano temi e termine 18/01/2027 ore 23; posti discordanti inPA, nessuna cifra dedotta. Upload copy bloccato.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-322392",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322392",
+      "original": "Nuovi Media e Pratiche Critico-Curatoriali della Creazione Contemporanea",
+      "evidence": [
+        "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322392",
+        "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=abfe1fa070e742c6974b6511b476b1e6"
+      ],
+      "copyActivated": false,
+      "originalSummary": "Il programma di dottorato … in grado di interagire c...",
+      "proposal": {
+        "summary": "Il dottorato studia come le pratiche artistiche producono conoscenza. Tra i temi possibili: ecologia, studi di genere e transizione digitale."
+      }
+    },
+    {
+      "id": "mur-postdoc-assignments-322075",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "10392e28c3bc030d181ee8808abe44f387e2b8344001a7a0597c049e1350309c",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "revisionata",
+      "reason": "Selezione per 20 incarichi, non ridurre a una disciplina.",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322075",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322075",
+      "original": "n. 20 incarichi post-doc art. 22bis L. 240/2010 - 2026IPD19",
+      "evidence": [
+        "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322075"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-postdoc-assignments-322389",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "c51e91b603f6526bbc571316cee99e289bc5f499ad3a2b8babafe083420bf15b",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/postdoc"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322389",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322389",
+      "original": "La visione degli Aldobrandini. Architettura, committenza e Roma nell’età di Clemente VIII"
+    },
+    {
+      "id": "mur-research-assignments-322383",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "0dafffad537f60a23b964b1667b63c530bbb7e8a51d6dae6a8d92a5b64156489",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/psicologia"
+      ],
+      "status": "revisionata",
+      "reason": "Tema già esplicito, importo non verificato.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322383",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322383",
+      "original": "Sviluppo e valutazione di percorsi formativi digitali per docenti e di Unità didattiche per promuovere l'inclusione e il senso di appartenenza degli studenti ospedalizzati o in istruzione domiciliare",
+      "evidence": [
+        "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322383"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-research-contracts-320648",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "447f968cb0e3fff6252d9e791892c1ec734ad008bd325f89471d8d15e4094efc",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-320648",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320648",
+      "original": "“Implementazione della qualità nutrizionale di prodotti carnei ad alto contenuto di servizio grazie all'introduzione di processi innovativi di trasformazione, conservazione e controllo” (ReadySafeMeat)"
+    },
+    {
+      "id": "mur-research-contracts-322077",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "acf31fbe57afbd77be389ce5b543137b289c130b6ede09f44c4aa48b70aa6032",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "revisionata",
+      "reason": "Titolo amministrativo, non ricavare il tema dal settore.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322077",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322077",
+      "original": "n. 1 contratto di ricerca art. 22 L. 240/2010 - 2026CR16",
+      "evidence": [
+        "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322077"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-research-contracts-322390",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "3a84a18d3613d463c98ae273e3bb6cdb3d845ff03ef14f977abbdc6f3b992f89",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322390",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322390",
+      "original": "Sviluppo di metodologie innovative per la progettazione di traiettorie nel sistema Sole-Terra-Luna - 2026_CDR_DAER_7"
+    },
+    {
+      "id": "mur-research-contracts-322397",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "acc97ae6f002bce52c3e64292cde7a16f1dd38c67c7392b0169b160ff1abdf9c",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "revisionata",
+      "reason": "UniBg 26CR009: 20/01 ore 12; MUR 23:59. Solo data su RR. Verificare PDF prima di aggiungere ora.",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322397",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322397",
+      "original": "Procedura pubblica di selezione per 1 contratto di ricerca",
+      "evidence": [
+        "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322397",
+        "https://www.unibg.it/bandi/codice-pica-26cr009-procedura-pubblica-selezione-conferimento-n-1-contratto-ricerca-presso"
+      ],
+      "copyActivated": false
+    },
+    {
+      "id": "mur-research-contracts-322423",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "dbf5f789c927490140ba6b7de6afb3f056b7ac670a3b810e06045b24a958ec21",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322423",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322423",
+      "original": "CR-001-2026-INM-RM TRITON - Propulsion, cavitation and multiphase flows"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155204",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "0812dae841a27aefdd0a89957b11cf7ce76caf833b20f4868e7701f5b3a653e3",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155204",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155204",
+      "original": "PROCEDURE DI VALUTAZIONE COMPARATIVA PER LA COPERTURA DI N. 11 POSTI DI RICERCATORE UNIVERSITARIO A TEMPO DETERMINATO IN TENURE TRACK (RTT), di cui all'art. 24 co. 3 della Legge 30 dicembre 2010, n. 240 come modificato dalla L. 79/2022-D.M. 193/2026"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155205",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "2822dfc1183a9e76dd93bce9a6494a2950f1ffbb550bbe7ed08fc73ca6ed28c8",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155205",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155205",
+      "original": "PROCEDURE DI VALUTAZIONE COMPARATIVA PER LA COPERTURA DI N. 3 POSTI DI RICERCATORE UNIVERSITARIO A TEMPO DETERMINATO IN TENURE TRACK (RTT), di cui all'art. 24 co. 3 della Legge 30 dicembre 2010, n. 240 come modificato dalla L. 79/2022 - DM 193/2026"
+    },
+    {
+      "id": "mur-fixed-term-researchers-155264",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "180b6f9012c290d8cd9dbee53ecfeb4c915fcc385d497cce977b787407ab4b3c",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-fixed-term-researchers-155264",
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155264",
+      "original": "PROCEDURE DI VALUTAZIONE COMPARATIVA PER LA COPERTURA DI N. 12 POSTI DI RICERCATORE UNIVERSITARIO A TEMPO DETERMINATO IN TENURE TRACK (RTT), di cui all'art. 24 co. 3 della Legge 30 dicembre 2010, n. 240 come modificato dalla L. 79/2022"
+    },
+    {
+      "id": "mur-professor-calls-155163",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "eb62bc4d089610719a2c259964e13a0bb4d50a718db083b8f54f99c71f94e806",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155163",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155163",
+      "original": "PROCEDURE SELETTIVE PER IL RECLUTAMENTO DI 5 POSTI DI PROFESSORE ORDINARIO MEDIANTE CHIAMATA DI CUI ALL’ART. 18 CO. 1, LEGGE 240/2010"
+    },
+    {
+      "id": "mur-professor-calls-155643",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "82b09c5f9c15e473daf59bf7d26dd094e418aea279827dabc5546a3a37e3d895",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155643",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155643",
+      "original": "Professore di II fascia - GSD 05/BIOS-12, SSD BIOS-12/A Anatomia umana (D.R. n. 156/2026)"
+    },
+    {
+      "id": "mur-professor-calls-155644",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "56f974a0f7ef0afc1655c5e23251af34b1d8dfd35c6045c80a7d03cfcfeec254",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-professor-calls-155644",
+      "sourceUrl": "https://bandi.mur.gov.it/profcalls.php/public/job/id_job/155644",
+      "original": "PROCEDURA SELETTIVA PER IL RECLUTAMENTO DI N. 1 POSTO DI PROFESSORE DI I FASCIA MEDIANTE CHIAMATA DI CUI ALL’ART. 18 COMMA 1, LEGGE n. 240/2010"
+    },
+    {
+      "id": "mur-research-assignments-322395",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "b2df2f5718198b8faa4b01cd41b5b5796b3ce30ffb9c71c3af0caf7e78992913",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322395",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322395",
+      "original": "Rischi climatici e ambientali in agricoltura: impatti, vulnerabilità e capacità di adattamento"
+    },
+    {
+      "id": "mur-research-assignments-322396",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "a65a8c830766156ed74ebc04a4f149e27371b7bcc26ea751cf1627c23ec49333",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322396",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322396",
+      "original": "Procedura pubblica di selezione per 1 incarico di ricerca"
+    },
+    {
+      "id": "mur-research-assignments-322398",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "f7a4976571334fffe1333b678b4640a855c56cca83ac33021aabe3be6c7f3629",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322398",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322398",
+      "original": "Dinamiche e performance di impresa nella transizione ecologica"
+    },
+    {
+      "id": "mur-research-assignments-322402",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "9acc0ee99bfdae3f51d1121117da4d69f56a8bcb4eec3b34162062eb386ef2d9",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322402",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322402",
+      "original": "Produzione ibrida di metano mediante energia solare e utilizzo bioelettrochimico della CO₂"
+    },
+    {
+      "id": "mur-research-assignments-322406",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "fe54bf58e4371a66c54c0bdfbbee02b13029009e7b8313db489d8610fe52e0ae",
+      "priority": 3,
+      "surfaces": [],
+      "status": "da_revisionare",
+      "reason": "new-id",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322406",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322406",
+      "original": "Bando di selezione per titoli e colloquio per il conferimento di n 1 “Incarico di Ricerca”, ai sensi dell'art. 22-ter della Legge 30/12/2010 n. 240, durata di 18 mesi Istituto per la Scienza e la Tecnologia dei Plasmi, sede di lavoro di Rende (CS)"
+    }
+  ],
+  "release": {
+    "branch": "growth/2026-12-22-guida-dottorato-azienda",
+    "status": "anteprima guida, non pubblicata",
+    "copyActivated": 0
+  }
+}

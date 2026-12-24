@@ -266,3 +266,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 21/12 — Sapienza 2026CDR5 artt. 1/13 e UniCam D.R. 101376 art. 1 prevalgono sul dato incompleto; non derivare la retribuzione dai costi. Per 322305 non dedurre la sede dal finanziatore. Solo tre ID attivi, controlli su fonte e archivio; nessuna modifica pipeline.
 
 22/12 — Mantenere /guide/ e /insights/ con URL esistenti, riusare insightEditions e conservare le scorciatoie editoriali. Nessun contenuto in bozza o evento di tracking aggiunto. Per sbloccare il rilascio richiesto, validare i campi dei due bandi già arricchiti anche dopo sync; nessuna modifica a cache, importi o pipeline.
+
+24/12 — Correzione di presentazione circoscritta a DOT2684YBC, con controllo campi fonte. Nessuna modifica cache, importi, algoritmi o workflow. DOT255CFSZ nel paragrafo posti: non dedurre quantità. Data di pubblicazione da albo, non da timestamp di importazione. #114 respinta, fuori roadmap: recuperati esclusivamente registri coda 22–23, nessuna guida.
