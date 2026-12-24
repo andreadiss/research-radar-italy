@@ -389,3 +389,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 21/12 — Contratti, anteprime 3/6/7 su 8: 322305 indica il finanziamento come ente e Roma senza prova della sede; 322324 e 322323 senza durata e retribuzione verificate. Bandi e riscontri nel [delta](copy-delta-2026-12-21.json).
 
 22/12 — In home e Posizioni i link in evidenza non portavano all’indice Guide. Nuovo accesso diretto con link verde e freccia; /guide/ raccoglie i soli contenuti pubblicati.
+
+24/12 — Controllo sostitutivo: 25 ID aggiunti tra i due snapshot verificabili; 13 correzioni circoscritte, incluso il bando Cagliari e la revoca dell’allegato 9 UniPD. [Fonti](qa-2026-12-24.md).

@@ -188,3 +188,20 @@ test("does not display the INFN Lecce employer cost as the award", () => {
   assert.equal(positionAmountLabel({ ...record, archivedAt: "2026-12-12" }), record.salaryOrAmount);
   assert.equal(positionAmountLabel({ ...record, sourceUrl: "https://example.org/" }), record.salaryOrAmount);
 });
+
+test("24 December: only the verified recipient gross annual amount is shown for three exact calls", () => {
+  for (const [id,label] of [
+    ["mur-research-contracts-322077","35.162,00 € lordi annui"],
+    ["mur-research-assignments-322385","25.000,00 € lordi annui"],
+    ["mur-research-assignments-322383","23.265,00 € lordi annui"]
+  ]) {
+    const raw=find(id), verified=applyVerifiedPositionEnrichment(raw);
+    assert.equal(positionAmountLabel(raw),null,id);
+    assert.equal(positionAmountLabel(verified),label,id);
+    assert.equal(positionAmountLabel(JSON.parse(JSON.stringify(verified))),label,id);
+    for(const k of ["sourceUrl","summary","deadline","salaryOrAmount","verificationUrl","archivedAt"]){
+      assert.equal(positionAmountLabel({...verified,[k]:"changed"}),null,id+" "+k);
+    }
+  }
+  assert.equal(positionAmountLabel(applyVerifiedPositionEnrichment(find("mur-doctorates-321281"))),null);
+});

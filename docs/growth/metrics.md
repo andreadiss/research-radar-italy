@@ -293,3 +293,5 @@ GSC Web, Grafico al 10/12 (export 12/12, ritardo 2 giorni allora, 6 oggi, consol
 21/12 — MUR 20/12 10:58:27 UTC: 4.333 ID, 796 aperti, +0/−0, 0 cambi fonte; 2 fingerprint di presentazione variati. Copy attivo 11/92 (6 home + 5×8 landing + ≤3 correlate per seme, unione), arretrato 81 esposte / 4.151 catalogo. PhD 147: 134 stessa procedura, 104 Altro, 4 coppie non distinguibili, non necessariamente duplicati. Nessun aggiornamento GSC.
 
 22/12 — Export: 0→1 link a /guide/ per ciascuna delle due pagine di ingresso; 2 guide e 3 edizioni mensili raggiungibili. Nessun dato di utilizzo inferito.
+
+24/12 — Snapshot main MUR 21/12 ore 13:06 UTC, 4.358 ID vs 4.333, +25. Campione controllato sui campi fonte; 11/25 coinvolti nella correzione, non indicatore di qualità completa. Due ulteriori schede attive corrette. GSC non rinnovato.

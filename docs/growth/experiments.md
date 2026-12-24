@@ -255,3 +255,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 21/12 — Contratti: distinguere stipendio e budget per confrontare offerte. Export 2/2 importi con durata e link di ateneo (prima 0/2), 1/1 budget misto omesso. Controllare su live e al cambio fonte. Nessuna inferenza sul comportamento.
 
 22/12 — Ipotesi: un solo indice consente di scegliere tra guide e insight senza aprire prima un articolo. Verificati 6/6 accessi e 15/15 percorsi articolo→ritorno a 360/390/1280 in Chromium, non un test con utenti.
+
+24/12 — Test mirati sulle correzioni, confronto con dataset precedente e audit produzione; nessuna stima di impatto sul traffico.

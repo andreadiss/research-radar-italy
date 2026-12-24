@@ -266,3 +266,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 21/12 — Sapienza 2026CDR5 artt. 1/13 e UniCam D.R. 101376 art. 1 prevalgono sul dato incompleto; non derivare la retribuzione dai costi. Per 322305 non dedurre la sede dal finanziatore. Solo tre ID attivi, controlli su fonte e archivio; nessuna modifica pipeline.
 
 22/12 — Mantenere /guide/ e /insights/ con URL esistenti, riusare insightEditions e conservare le scorciatoie editoriali. Nessun contenuto in bozza o evento di tracking aggiunto. Per sbloccare il rilascio richiesto, validare i campi dei due bandi già arricchiti anche dopo sync; nessuna modifica a cache, importi o pipeline.
+
+24/12 — Fonte universitaria prevale su importo/orario MUR; match invariato obbligatorio per i 13 ID, niente importi non verificati. Titoli ufficiali intatti.
