@@ -1,0 +1,259 @@
+{
+  "asOf": "2026-12-23",
+  "sourceCommit": "b12e01c0909d22fc006ac35e161943915b937d9f",
+  "previousCommit": "43213156b394034bf56ad4589f333efa8c22cec3",
+  "previousObservation": "2026-12-22",
+  "lastSuccessfulCheckAt": "2026-12-21T13:06:12.002Z",
+  "cacheSha256": "85a07ac8c41ebe139d17c523aa737d816a3b9a9b745aa74e12a645ae11707766",
+  "previousRelease": {
+    "pr": 115,
+    "merge": "52da68599a6eb89b605d651e1f8070b0a473c5e6",
+    "pages": 51011139864,
+    "live": "CTA home e Posizioni, due guide e tre insight."
+  },
+  "catalog": 4358,
+  "exposed": 101,
+  "exposedReviewed": 10,
+  "home": 6,
+  "homeReviewed": 0,
+  "exposedBacklog": 91,
+  "catalogBacklog": 4176,
+  "invalidatedReviews": 4,
+  "open": 705,
+  "newIds": [],
+  "changedIds": [],
+  "removedIds": [],
+  "method": "Stessa cache di #114 del 22/12; confronto diretto ID e fingerprint dopo arricchimento. Non usare il 05/12 come giorno precedente. Registro completo + delta e revisione PhD del 12/12: 48 proposte (cards + newIds, ID e hash unici) ancora corrispondenti, 35 aperte. Non sono attivazioni. 45 semi e 100 occorrenze correlate. 5/10 copy applicabili con ricevuta esplicita nella coda.",
+  "proposedExposed": [
+    321480,
+    322314,
+    322363,
+    322392,
+    321863
+  ],
+  "phd": {
+    "open": 148,
+    "sameAdmissionText": 134,
+    "other": 105,
+    "indistinguishableNotDuplicates": [
+      [
+        321697,
+        321698
+      ],
+      [
+        321699,
+        321700
+      ],
+      [
+        321707,
+        321708
+      ],
+      [
+        321719,
+        321720
+      ]
+    ]
+  },
+  "pr": 114,
+  "deploy": null,
+  "activatedToday": 0,
+  "cards": [
+    {
+      "id": "mur-doctorates-321281",
+      "firstSeen": "2026-12-02T09:00:00+01:00",
+      "fingerprint": "59f1cd03f67dd340db8041f9d28ee4911c2cf32a4d1ded210c5208517c1e2014",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati",
+        "related:mur-doctorates-322364"
+      ],
+      "status": "revisionata",
+      "reason": "Sintesi già visibile. Segnalare data futura presente anche su MUR e contatto email nei requisiti, non dedurre una data diversa.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-321281",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321281",
+      "reviewRef": "lib/position-card-copy.mjs#mur-doctorates-321281",
+      "publication": {
+        "pr": 95,
+        "verifiedOn": "2026-12-05",
+        "evidence": "https://github.com/andreadiss/research-radar-italy/actions/runs/47299530961"
+      },
+      "original": "BANDO DI CONCORSO PER L’AMMISSIONE AL CORSO DI DOTTORATO IN “LA COMPOSIZIONE MUSICALE COME ECOSISTEMA SONORO: PROCESSI CREATIVI TRA SCRITTURA STRUMENTALE, TECNOLOGIE DIGITALI E INTELLIGENZA ARTIFICIALE” (DOT2684YBC)",
+      "evidence": [
+        "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321281"
+      ],
+      "proposalRef": null,
+      "copyActivated": false
+    },
+    {
+      "id": "mur-doctorates-322364",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "1af5c54bf66f224e567b0242e178aeb7762d602617b0086f936e6b7de678fe4b",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati",
+        "related:mur-doctorates-321281"
+      ],
+      "status": "revisionata",
+      "reason": "Sintesi utile con posti e orario prudente già presente; non integrare testo troncato per deduzione.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-322364",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322364",
+      "original": "OPENSPACE - Intersezioni multimediali fra arti visive e digitali con le produzioni imprenditoriali, le ricerche scientifiche e culturali contemporanee",
+      "evidence": [
+        "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322364"
+      ],
+      "proposalRef": null,
+      "copyActivated": false
+    },
+    {
+      "id": "mur-doctorates-322392",
+      "firstSeen": "2026-12-22T08:06:00Z",
+      "fingerprint": "ad21047832a294f22300bcbdf95f28c23f063c88d4117bdda204642a3dc4db46",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "bloccata",
+      "reason": "Proposta #114 già riscontrata su MUR e inPA; testo troncato, upload bloccato. Non dedurre posti o importi.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-322392",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322392",
+      "original": "Nuovi Media e Pratiche Critico-Curatoriali della Creazione Contemporanea",
+      "evidence": [
+        "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322392",
+        "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=abfe1fa070e742c6974b6511b476b1e6"
+      ],
+      "proposalRef": "copy-delta-2026-12-22.json",
+      "copyActivated": false
+    },
+    {
+      "id": "mur-doctorates-322363",
+      "firstSeen": "2026-12-20T08:01:00Z",
+      "fingerprint": "4f49b5fea904a9523a25ef0d887948b0b57c1a299842428357861c27713b2732",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "revisionata",
+      "reason": "Sintesi equivalente alla proposta già in anteprima. Non duplicare.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-322363",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322363",
+      "original": "PhD in Politics XLIII",
+      "evidence": [
+        "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322363"
+      ],
+      "proposalRef": "copy-delta-2026-12-20.json",
+      "copyActivated": false
+    },
+    {
+      "id": "mur-doctorates-322123",
+      "firstSeen": "2026-12-17T08:04:47Z",
+      "fingerprint": "c6843cd74b22553fbffa197799c215fb62d86ec5ee51b93892d62955282999b9",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "revisionata",
+      "reason": "Ammissione aggregata a più corsi, mantenere la ripartizione esistente.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-322123",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322123",
+      "original": "Bando per l'ammissione a 5 posizioni Corsi di Dottorato XLII ciclo a.a. 2026_2027",
+      "evidence": [
+        "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322123"
+      ],
+      "proposalRef": null,
+      "copyActivated": false
+    },
+    {
+      "id": "mur-doctorates-321863",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "3aee0114aa821f41aae3f0f19891a32b2a395c7140b2358742df6c8364357cb5",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "revisionata",
+      "reason": "Descrizione utile in scheda, non usare la proposta come fallback.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-321863",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321863",
+      "original": "Al di là del paesaggio sonoro: prospettive musicologiche nella mappatura sonora degli ecosistemi e nell’interpretazione del territorio",
+      "evidence": [
+        "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321863"
+      ],
+      "proposalRef": "copy-review-2026-12-12-dottorati.json",
+      "copyActivated": false
+    },
+    {
+      "id": "mur-doctorates-322071",
+      "firstSeen": "2026-12-16T07:56:30Z",
+      "fingerprint": "a3494155d08654313741b8387d084bfc7f87b50a0b179f78d86368bdc82dd474",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "revisionata",
+      "reason": "Tema nel titolo; descrizione solo ammissione.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-322071",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322071",
+      "original": "SVILUPPO E VALIDAZIONE DI MODELLI E STRUMENTI NUMERICI PER L ANALISI DEL COMPORTAMENTO DEL COMBUSTIBILE MOX IN REATTORI VELOCI RAFFREDDATI A PIOMBO",
+      "evidence": [
+        "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/322071"
+      ],
+      "proposalRef": null,
+      "copyActivated": false
+    },
+    {
+      "id": "mur-doctorates-321679",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "47ee790a7c7258f54903cff8de1cfc823e338c053246ac0e9dbe20c8ef235b6a",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/dottorati"
+      ],
+      "status": "revisionata",
+      "reason": "Tema nel titolo; descrizione solo ammissione.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-321679",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321679",
+      "original": "BUILDING TRANSFERABLE PREDICTION MODELS OF DIABETES FROM GENETICS, PROTEOMICS AND METABOLOMICS DRIVERS IN SOUTH ASIA",
+      "evidence": [
+        "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321679"
+      ],
+      "proposalRef": null,
+      "copyActivated": false
+    },
+    {
+      "id": "mur-doctorates-321697",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "863f6a6d322e8e3b33d93fa9f50c617a5e805446c68cec7aa23e85ef3375accd",
+      "priority": 4,
+      "surfaces": [],
+      "status": "bloccata",
+      "reason": "Electronics: 5979-5774 e 5981-5775 non riferiti univocamente a ID MUR. Nessuna fusione o attribuzione per ordine.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-321697",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321697",
+      "original": "ELECTRONICS",
+      "evidence": [
+        "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321697",
+        "https://www.polimi.it/dottorato/futuri-dottorandi/ammissione/bandi-e-posizioni-aperte/ciclo-42/3-bando"
+      ],
+      "proposalRef": null,
+      "copyActivated": false
+    },
+    {
+      "id": "mur-doctorates-321698",
+      "firstSeen": "2026-12-11T09:00:00+01:00",
+      "fingerprint": "741980f417e3c5a035b2ca1a9a19d198aa0468d1525a5952f988c79bc71fff67",
+      "priority": 4,
+      "surfaces": [],
+      "status": "bloccata",
+      "reason": "Electronics: 5979-5774 e 5981-5775 non riferiti univocamente a ID MUR. Nessuna fusione o attribuzione per ordine.",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-321698",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321698",
+      "original": "ELECTRONICS",
+      "evidence": [
+        "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321698",
+        "https://www.polimi.it/dottorato/futuri-dottorandi/ammissione/bandi-e-posizioni-aperte/ciclo-42/3-bando"
+      ],
+      "proposalRef": null,
+      "copyActivated": false
+    }
+  ]
+}

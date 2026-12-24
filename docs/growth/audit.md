@@ -389,3 +389,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 21/12 — Contratti, anteprime 3/6/7 su 8: 322305 indica il finanziamento come ente e Roma senza prova della sede; 322324 e 322323 senza durata e retribuzione verificate. Bandi e riscontri nel [delta](copy-delta-2026-12-21.json).
 
 22/12 — In home e Posizioni i link in evidenza non portavano all’indice Guide. Nuovo accesso diretto con link verde e freccia; /guide/ raccoglie i soli contenuti pubblicati.
+
+24/12 — [321281](https://rritaly.com/positions/mur-doctorates-321281/): il MUR indica 31/12 23:59 e pubblicazione 31/12. [Albo 150](https://www.conservatoriocagliari.it/dettagli/bando/2271) pubblicato 01/12 e copia conforme prot. 4507 art. 3 pp. 7–8: PEC entro 31/12 ore 17:00 CET, ricevuta PagoPA allegata. Nessuna proroga pertinente emersa; [rettifica 163](https://www.conservatoriocagliari.it/dettagli/bando/2313) solo DOT26SHLAN.

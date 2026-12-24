@@ -338,6 +338,7 @@ export function RadarApp({ initialIntent = "home" }: { initialIntent?: Intent } 
             <div className="jobs-list">
               {filtered.map((position) => {
                 const { topic, summary: previewSummary } = positionCardPresentation(position);
+                const submission = position.submission;
                 return (
                   <article className="job-card" key={position.id}>
                   <div className="job-card-top">
@@ -347,7 +348,7 @@ export function RadarApp({ initialIntent = "home" }: { initialIntent?: Intent } 
                     <div className="card-side-actions">
                       <span className={deadlineClass(position.deadline, today)}>
                         <CalendarClock size={15} />
-                        {deadlineLabel(position.deadline, today)}
+                        {submission ? `${formatDate(position.deadline)} · ${submission.time} CET` : deadlineLabel(position.deadline, today)}
                       </span>
                       <OpportunityActions
                         detailHref={`/positions/${position.id}`}
@@ -360,8 +361,8 @@ export function RadarApp({ initialIntent = "home" }: { initialIntent?: Intent } 
                   <OpportunityPreview
                     detailHref={`/positions/${position.id}` as Route}
                     meta={`${position.institution} / ${position.ssd} / ${position.location}`}
-                    sourceHref={position.sourceUrl}
-                    summary={previewSummary}
+                    sourceHref={submission ? position.verificationUrl : position.sourceUrl}
+                    summary={submission ? `Domanda via PEC entro il ${formatDate(position.deadline)} alle ${submission.time} (ora italiana). ${previewSummary}` : previewSummary}
                     title={positionTitles.get(position.id) ?? position.title}
                     triggerClassName="card-main-link preview-title-button"
                   >

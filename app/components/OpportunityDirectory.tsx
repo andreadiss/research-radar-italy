@@ -27,7 +27,7 @@ export function OpportunityDirectory({ page = 1 }: { page?: number }) {
         <section className="seo-opportunity-list" aria-label="Opportunità aperte">
           {items.map((item) => <Link className="seo-result-link" key={item.id} href={`/positions/${item.id}`}>
             <strong>{positionTitleContext(item, all).heading}</strong>
-            <small>{item.institution} · {item.positionType} · {item.discipline} · Scadenza <time dateTime={item.deadline}>{item.deadline}</time></small>
+            <small>{item.institution} · {item.positionType} · {item.discipline} · Scadenza <time dateTime={item.submission?.closesAt ?? item.deadline}>{item.deadline}{item.submission ? ` alle ${item.submission.time} (ora italiana)` : null}</time></small>
           </Link>)}
           {!items.length ? <p>Non risultano opportunità aperte nell'ultima raccolta.</p> : null}
         </section>

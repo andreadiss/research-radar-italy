@@ -323,7 +323,7 @@ function landingItems(page: SeoLandingPage) {
           position.ssd && position.ssd !== "-"
             ? page.path === "/posizioni/dottorati" ? doctoralSectorPreview(position.ssd) : position.ssd
             : null,
-          `scadenza ${formatDate(position.deadline)}`
+          `scadenza ${formatDate(position.deadline)}` + (position.submission ? ` alle ${position.submission.time} (ora italiana)` : "")
         ].filter(Boolean).join(" - ")
       }));
   }

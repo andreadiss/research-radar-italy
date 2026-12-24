@@ -293,3 +293,5 @@ GSC Web, Grafico al 10/12 (export 12/12, ritardo 2 giorni allora, 6 oggi, consol
 21/12 — MUR 20/12 10:58:27 UTC: 4.333 ID, 796 aperti, +0/−0, 0 cambi fonte; 2 fingerprint di presentazione variati. Copy attivo 11/92 (6 home + 5×8 landing + ≤3 correlate per seme, unione), arretrato 81 esposte / 4.151 catalogo. PhD 147: 134 stessa procedura, 104 Altro, 4 coppie non distinguibili, non necessariamente duplicati. Nessun aggiornamento GSC.
 
 22/12 — Export: 0→1 link a /guide/ per ciascuna delle due pagine di ingresso; 2 guide e 3 edizioni mensili raggiungibili. Nessun dato di utilizzo inferito.
+
+24/12 — [Coda](copy-delta-2026-12-24.json) MUR 21/12 13:06 UTC, 4358 ID, 676 aperti, +0/−0/Δ0. PhD 134/148 testo procedurale identico, 105 Altro, 4 coppie non necessariamente duplicate. Copy 10/101 prima → 10/105 in build perché cambia la selezione, non il copy. 95 scoperte in evidenza, 4176 totali. GSC ND.

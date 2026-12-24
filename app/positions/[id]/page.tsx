@@ -82,6 +82,8 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
   const callUrl = active ? doctoralCallUrl(position) : null;
   const courses = active ? doctoralCourses(position) : null;
   const intake = active ? doctoralIntake(position) : null;
+  const submission = position.submission;
+  const closingTime = submission?.time ?? intake?.time;
   const verificationUrl = intake?.url ?? position.verificationUrl;
 
   // These records contain short source extracts, not complete job descriptions.
@@ -142,7 +144,7 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
           </div>
 
           <div className="detail-grid">
-            <DetailItem label={intake ? "Scadenza" : "Deadline"} value={formatDate(position.deadline) + (intake ? ` · ore ${intake.time} (ora italiana)` : "")} />
+            <DetailItem label={closingTime ? "Scadenza" : "Deadline"} value={formatDate(position.deadline) + (closingTime ? ` · ore ${closingTime} (ora italiana)` : "")} />
             <DetailItem label="Pubblicato" value={formatDate(position.publishedAt)} />
             {position.updatedAt ? <DetailItem label="Aggiornamento scheda" value={formatDate(position.updatedAt)} /> : null}
             <DetailItem label="Settore scientifico-disciplinare (SSD)" value={position.ssd} />
@@ -152,6 +154,14 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
             <DetailItem label="Lingua" value={intake?.language ?? position.language} />
           </div>
 
+          {submission ? (
+            <p className="summary">
+              <strong>Termine perentorio: <time dateTime={submission.closesAt}>31 dicembre 2026 alle {submission.time} (ora italiana)</time>.</strong>{" "}
+              L’art. 3 del bando del Conservatorio (pagine 7–8) richiede l’invio prima dell’orario indicato dal MUR (23:59).
+              Invia la domanda firmata (Allegato A) via PEC a <span style={{ overflowWrap: "anywhere" }}>{submission.pec}</span>{" "}
+              con gli allegati richiesti, inclusa la ricevuta PagoPA.
+            </p>
+          ) : null}
           {callUrl ? (
             <p className="summary">
               Il <a href={callUrl}>3° bando del Politecnico di Milano (42° ciclo)</a> indica come termine
@@ -192,14 +202,14 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
           </ul> : <p className="summary">Consulta la fonte ufficiale per i requisiti completi.</p>}
 
           <div className="topbar-actions">
-            <OfficialSourceLink className="button primary" href={position.sourceUrl}>
+            <OfficialSourceLink className="button primary" href={submission && verificationUrl ? verificationUrl : position.sourceUrl}>
               <ExternalLink size={17} />
-              Apri fonte ufficiale
+              {submission ? "Bando del Conservatorio (PDF)" : "Apri fonte ufficiale"}
             </OfficialSourceLink>
             {verificationUrl ? (
-              <OfficialSourceLink className="button secondary" href={verificationUrl}>
+              <OfficialSourceLink className="button secondary" href={submission ? position.sourceUrl : verificationUrl}>
                 <ExternalLink size={17} />
-                {intake ? "Bando e allegati dell’istituzione" : "Apri il bando completo dell’ateneo"}
+                {submission ? "Scheda MUR" : intake ? "Bando e allegati dell’istituzione" : "Apri il bando completo dell’ateneo"}
               </OfficialSourceLink>
             ) : null}
           </div>
@@ -210,6 +220,7 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
                 {related.map((item) => <li key={item.id}>
                   <Link href={`/positions/${item.id}/`}>{positionCardPresentation(item, positionTitleContext(item, openPositions).heading).title} — {item.institution}</Link>
                   {" · Scadenza: "}{formatDate(item.deadline)}
+                  {item.submission ? ` alle ${item.submission.time} (ora italiana)` : null}
                 </li>)}
               </ul>
             </section>
