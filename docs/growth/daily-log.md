@@ -295,3 +295,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 21/12 — 07:55:28–08:03:27 UTC fino al registro, qualità dati (veridicità prima della rotazione PhD; agenti paralleli non sommati). Verificata #112 8a70ee0 Pages 50600269465, main d85ad38. [Delta](copy-delta-2026-12-21.json): 0 nuove, 8 riviste, 0 copy attivati (upload bloccato), 3 schede con dati in verifica. 353 test, TypeScript, produzione e audit superati; Chromium locale 9/9 andata e ritorno a 360/390/1280 px. Rilascio da verificare.
 
 22/12 — Richiesta diretta: hub Guide e insight con CTA home e Posizioni. Build, TS, audit statico/dati, 103 test operativi e 233 editoriali OK. Suite 353/353 dopo correzione guardia importi su cache arricchita (0 differenze sulle 4.358 schede). #115 da verificare su Pages.
+
+24/12 — Controllo sostitutivo richiesto da Andrea, 25 schede aggiunte osservate dal precedente snapshot, 13 correzioni in preparazione (11 del lotto + 2 già aperte). [QA](qa-2026-12-24.md).

@@ -13,6 +13,12 @@ type AmountEvidence = { raw: string; label: string; source: string; verification
 // Official pages checked on 8 December: "Importo annuale" and "Valuta".
 // Null means the official record did not show a complete amount.
 const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined>> = {
+  // The number and funding of Cagliari places are ambiguous in the official PDF.
+  "mur-doctorates-321281": null,
+  // 24 Dec: official individual call, gross recipient per year.
+  "mur-research-contracts-322077": {"raw":"Da bando ufficiale","label":"35.162,00 € lordi annui","source":"https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322077","verificationUrl":"https://www.unipd.it/procedura-2026CR16"},
+  "mur-research-assignments-322383": {"raw":"23.265","label":"23.265,00 € lordi annui","source":"https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322383","verificationUrl":"https://www.forlilpsi.unifi.it/upload/sub/Dipartimento_div/Bandi%20e%20Avvisi/incarichi%2022%20ter/ciucci-hibiscus/mod_03_a_bando_selezione_incarico_ricerca%20CIUCCI-HIBISCUS_signed-prot.pdf"},
+  "mur-research-assignments-322385": {"raw":"25.000 Euro","label":"25.000,00 € lordi annui","source":"https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322385","verificationUrl":"https://testweb.tesaf.unipd.it/sites/tesaf.unipd.it/files/01_Bando_2026_IR_21%20TESAF_signed.pdf"},
   // 21 Dec: raw is only a change detector. Labels come from the individual
   // university calls, never from rounding the MUR value or dividing a budget.
   "mur-research-contracts-322324": {

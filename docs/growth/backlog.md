@@ -291,3 +291,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 21/12 — I/C/E/R 9/10/2/2 — /posizioni/contratti-di-ricerca/: priorità veridicità. Due contratti con lordo annuo e durata documentati, nessun costo come stipendio. Per 322305 servono sede e retribuzione separate nel bando CNR. Entro 23/12 proposta guida accademia→azienda distinta da #67.
 
 22/12 — I/C/E/R 8/9/3/2 — accesso editoriale in un passaggio da / e /posizioni/. Dopo il rilascio riallineare la bozza #114 al nuovo elenco solo se approvata; non unire #67.
+
+24/12 — Prima risolvere scadenze e dati fattuali documentati; residuo 14/25 ID non corretti, verifica primaria non completa. Nessun recupero della guida respinta.

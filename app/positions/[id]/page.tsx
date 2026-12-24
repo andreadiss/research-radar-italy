@@ -9,6 +9,7 @@ import { absoluteUrl, jsonLd, truncateText } from "@/lib/seo";
 import { meaningfulRequirements } from "@/lib/requirements.mjs";
 import { positionMetadataTitle } from "@/lib/position-metadata-title.mjs";
 import { positionAmountLabel } from "@/lib/position-amount";
+import { verifiedDeadlineTime } from "@/lib/verified-position-enrichments.mjs";
 import { positionTitleContext } from "@/lib/position-title-context.mjs";
 import { positionCardPresentation } from "@/lib/position-card-copy.mjs";
 import { doctoralCallUrl, doctoralCourses, doctoralIntake, positionTopicPresentation } from "@/lib/position-topic.mjs";
@@ -83,6 +84,7 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
   const courses = active ? doctoralCourses(position) : null;
   const intake = active ? doctoralIntake(position) : null;
   const verificationUrl = intake?.url ?? position.verificationUrl;
+  const deadlineTime = active ? (intake?.time ?? verifiedDeadlineTime(position)) : null;
 
   // These records contain short source extracts, not complete job descriptions.
   // Use WebPage until the requirements for truthful JobPosting markup are met.
@@ -142,7 +144,7 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
           </div>
 
           <div className="detail-grid">
-            <DetailItem label={intake ? "Scadenza" : "Deadline"} value={formatDate(position.deadline) + (intake ? ` · ore ${intake.time} (ora italiana)` : "")} />
+            <DetailItem label={deadlineTime ? "Scadenza" : "Deadline"} value={formatDate(position.deadline) + (deadlineTime ? ` · ore ${deadlineTime} (ora italiana)` : "")} />
             <DetailItem label="Pubblicato" value={formatDate(position.publishedAt)} />
             {position.updatedAt ? <DetailItem label="Aggiornamento scheda" value={formatDate(position.updatedAt)} /> : null}
             <DetailItem label="Settore scientifico-disciplinare (SSD)" value={position.ssd} />

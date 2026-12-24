@@ -165,7 +165,14 @@ while queue:
 orphans = [url for url in urls if (urlsplit(url).path or "/") not in seen]
 errors.extend(f"Unreachable from homepage through HTML links: {url}" for url in orphans)
 errors.extend(f"Broken internal link: {source} -> {target}" for source, target in sorted(broken))
-records = json.loads(Path("lib/generated/mur-positions.json").read_text())
+# Use the effective catalog for expected membership and ordering. The raw MUR
+# dates/regions may have been corrected by the source-guarded enrichment layer.
+records = json.loads(subprocess.run([
+    "node", "--input-type=module", "-e",
+    "import fs from 'node:fs'; import {applyVerifiedPositionEnrichment} from './lib/verified-position-enrichments.mjs'; "
+    "const rows=JSON.parse(fs.readFileSync('lib/generated/mur-positions.json')); "
+    "console.log(JSON.stringify(rows.map(applyVerifiedPositionEnrichment)));"
+], check=True, capture_output=True, text=True).stdout)
 positions = [page for route, page in pages.items() if route.startswith("/positions/")]
 today = datetime.now(ZoneInfo("Europe/Rome")).strftime("%Y-%m-%d")
 recent_records = sorted(

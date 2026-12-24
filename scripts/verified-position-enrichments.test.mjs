@@ -396,3 +396,39 @@ test("uses the verified INFN work site, not the funder's city, for specific call
     }
   }
 });
+
+test("24 December: verified QA corrections are limited to the exact active call", async () => {
+  const { verifiedDeadlineTime, matchesVerifiedCall } = await import("../lib/verified-position-enrichments.mjs");
+  const rows = JSON.parse(fs.readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
+  const cases = [
+    ["mur-research-contracts-322077", { duration: "24 mesi" }, "13:00"],
+    ["mur-research-assignments-322385", { duration: "24 mesi" }, "13:00"],
+    ["mur-research-assignments-322383", { location: "Firenze", region: "Toscana", duration: "12 mesi" }, "24:00"],
+    ["mur-doctorates-321281", { region: "Sardegna", publishedAt: "2026-12-01" }, "17:00"],
+    ["mur-fixed-term-researchers-154904", { publishedAt: "2026-12-01", duration: "6 anni" }, null],
+    ["mur-research-assignments-322237", { discipline: "Matematica, fisica e chimica", duration: "12 mesi" }, null],
+    ["mur-research-contracts-320648", { discipline: "Ambiente, agraria e veterinaria" }, null],
+    ["mur-research-assignments-322388", { location: "Sesto Fiorentino" }, null],
+    ["mur-professor-calls-155643", { region: "Molise" }, null],
+    ["mur-research-assignments-322406", { region: "Calabria", duration: "18 mesi" }, null],
+    ["mur-research-assignments-322424", { location: "Sede da verificare", discipline: "Filosofia, storia, lingue e pedagogia" }, null],
+    ["mur-postdoc-assignments-322075", {}, "13:00"],
+    ["mur-research-contracts-322397", { department: "Dipartimento di Scienze Aziendali" }, "12:00"]
+  ];
+  for (const [id,fields,time] of cases) {
+    const raw = rows.find(row=> row.id===id);
+    assert.ok(raw, id);
+    const correct=applyVerifiedPositionEnrichment(raw);
+    assert.ok(matchesVerifiedCall(correct), id);
+    for(const [k,v] of Object.entries(fields)) assert.equal(correct[k],v,id+' '+k);
+    assert.equal(correct.title,raw.title,id);
+    assert.equal(correct.sourceUrl,raw.sourceUrl,id);
+    assert.equal(verifiedDeadlineTime(correct),time,id);
+    assert.equal(verifiedDeadlineTime(JSON.parse(JSON.stringify(correct))),time,id);
+    for(const key of ["sourceUrl","title","deadline","publishedAt","salaryOrAmount","summary","archivedAt"]){
+      const changed={...raw,[key]:"changed"};assert.deepEqual(applyVerifiedPositionEnrichment(changed),changed,id+" "+key);
+      assert.equal(verifiedDeadlineTime({...correct,[key]:"changed"}),null,id+" "+key);
+    }
+  }
+  assert.match(applyVerifiedPositionEnrichment(rows.find(row=>row.id==="mur-postdoc-assignments-322075")).summary,/19 incarichi/);
+});
