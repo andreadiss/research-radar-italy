@@ -24,9 +24,15 @@ test("an isolated HTTP 500 is retried and deferred without blocking the rest of 
         if (url.pathname.endsWith("/153788")) {
           return new Response("<table><tr><th>Ente</th><td>Università di Padova</td></tr><tr><th>Data del bando</th><td>06/11/2026</td></tr><tr><th>Data di scadenza del bando</th><td>01/12/2026</td></tr></table>");
         }
+        if (!url.searchParams.has("azione")) {
+          return new Response('<form><select name="jf_comp_status_id"><option value="*">Tutti</option><option value="2-3">Aperti</option></select></form>');
+        }
+        if (process.env.TEST_MUR_INVALID_CATEGORY === "yes" && url.pathname.includes("incarichipostdoc.php")) {
+          return new Response("<h1>Verify you are not a robot</h1>");
+        }
         return new Response(url.pathname.includes("tecno.php")
-          ? '<a href="/tecno.php/public/job/id_job/153787">Unavailable</a><a href="/tecno.php/public/job/id_job/153788">Available</a>'
-          : "");
+          ? '<h2>Risultato della ricerca bandi - trovati 2 bandi</h2><a href="/tecno.php/public/job/id_job/153787">Unavailable</a><a href="/tecno.php/public/job/id_job/153788">Available</a>'
+          : "<p>Non sono presenti bandi per i criteri di ricerca selezionati.</p>");
       };
       await import(${JSON.stringify(new URL(`file://${importer}`).href)});
     `);
@@ -37,9 +43,9 @@ test("an isolated HTTP 500 is retried and deferred without blocking the rest of 
     const oldStatus = '{"lastSuccessfulCheckAt":"2026-11-03T00:00:00Z"}\n';
     await writeFile(cachePath, JSON.stringify([cached, withdrawn]));
     await writeFile(statusPath, oldStatus);
-    const run = (status) => spawnSync(process.execPath, [script,
+    const run = (status, invalidCategory = "no") => spawnSync(process.execPath, [script,
       "--limit=all", "--raw=raw.json", "--store=store", "--cache=cache.json", "--check-status=check.json"
-    ], { cwd: dir, env: { ...process.env, TEST_MUR_STATUS: String(status) }, encoding: "utf8" });
+    ], { cwd: dir, env: { ...process.env, TEST_MUR_STATUS: String(status), TEST_MUR_INVALID_CATEGORY: invalidCategory }, encoding: "utf8" });
     const partial = run(500);
     assert.equal(partial.status, 0, partial.stderr);
     assert.match(partial.stdout, /unavailable-attempt 3/);
@@ -57,6 +63,11 @@ test("an isolated HTTP 500 is retried and deferred without blocking the rest of 
     const forbidden = run(403);
     assert.notEqual(forbidden.status, 0);
     assert.match(forbidden.stderr, /Failed 403/);
+    assert.equal(await readFile(cachePath, "utf8"), newCache);
+    assert.equal(await readFile(statusPath, "utf8"), oldStatus);
+    const invalidCategory = run(500, "yes");
+    assert.notEqual(invalidCategory.status, 0);
+    assert.match(invalidCategory.stderr, /MUR source validation failed/);
     assert.equal(await readFile(cachePath, "utf8"), newCache);
     assert.equal(await readFile(statusPath, "utf8"), oldStatus);
   } finally {
