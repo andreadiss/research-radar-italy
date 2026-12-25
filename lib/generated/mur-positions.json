@@ -124787,6 +124787,105 @@
     "updatedAt": "2026-12-21T13:00:41.858Z"
   },
   {
+    "id": "mur-postdoc-assignments-322570",
+    "title": "Sensori elettromagnetici wireless passivi per il monitoraggio multiparametrico",
+    "institution": "Università degli Studi di Roma Tor Vergata",
+    "department": "Dipartimento di Ingegneria Civile e Ingegneria Informatica",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Ingegneria, informatica e AI",
+    "ssd": "IINF-02/A - Campi elettromagnetici",
+    "gsd": "09/IINF-02 - CAMPI ELETTROMAGNETICI",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-02",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322570",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Progettazione e validazione di sensori wireless passivi e a basso consumo per misure di temperatura, umidità, luce e gas, con prototipi RAIN RFID. Progetto WISE-PACK per il monitoraggio di confezioni farmaceutiche e campioni ambientali.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "sensori elettromagnetici wireless passivi per il monitoraggio multiparametrico|studi roma tor vergata|2027-01-02",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "official_document_not_checked"
+    ],
+    "updatedAt": "2026-12-25T11:40:00.000Z"
+  },
+  {
+    "id": "mur-postdoc-assignments-322571",
+    "title": "Dispositivi elettromagnetici riconfigurabili e architetture RF adattative",
+    "institution": "Università degli Studi di Roma Tor Vergata",
+    "department": "Dipartimento di Ingegneria Civile e Ingegneria Informatica",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Ingegneria, informatica e AI",
+    "ssd": "IINF-02/A - Campi elettromagnetici",
+    "gsd": "09/IINF-02 - CAMPI ELETTROMAGNETICI",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-02",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322571",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Studio di antenne e dispositivi RF riconfigurabili per sensori wireless passivi, con modellazione e prove sperimentali. Applicazione al packaging farmaceutico nell’ambito di WISE-PACK.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "dispositivi elettromagnetici riconfigurabili e architetture rf adattative|studi roma tor vergata|2027-01-02",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "official_document_not_checked"
+    ],
+    "updatedAt": "2026-12-25T11:40:00.000Z"
+  },
+  {
+    "id": "mur-postdoc-assignments-322572",
+    "title": "Detriti spaziali (ASI): osservazioni nel vicino infrarosso",
+    "institution": "Università degli Studi di Roma Tor Vergata",
+    "department": "Dipartimento di Fisica",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "PHYS-05/A - Astrofisica, cosmologia e scienza dello spazio",
+    "gsd": "02/PHYS-05 - ASTROFISICA E COSMOLOGIA, FISICA DELLO SPAZIO, DELLA TERRA E DEL CLIMA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-02",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322572",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Raccolta e analisi di serie temporali di osservazioni nel vicino infrarosso dei detriti spaziali geostazionari per studiarne la natura a partire da colori e curve di luce.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "detriti spaziali asi osservazioni nel vicino infrarosso|studi roma tor vergata|2027-01-02",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "official_document_not_checked"
+    ],
+    "updatedAt": "2026-12-25T11:40:00.000Z"
+  },
+  {
     "id": "mur-fixed-term-researchers-154964",
     "title": "Procedura di valutazione comparativa per titoli e discussione pubblica per il reclutamento di n. 3 Ricercatori a tempo determinato in tenure track (RTT), ai sensi dell’art. 24 della L. n. 240/2010.",
     "institution": "Università Mediterranea di Reggio Calabria",
@@ -125659,6 +125758,73 @@
     "confidenceScore": 0.95,
     "reviewReasons": [],
     "updatedAt": "2026-12-21T13:00:41.858Z"
+  },
+  {
+    "id": "mur-postdoc-assignments-322506",
+    "title": "CTA++: elettronica per rivelatori Cherenkov",
+    "institution": "Politecnico di Bari",
+    "department": "Da bando ufficiale",
+    "location": "Bari",
+    "region": "Puglia",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "PHYS-01/A - Fisica sperimentale delle interazioni fondamentali e applicazioni",
+    "gsd": "02/PHYS-01 - FISICA SPERIMENTALE DELLE INTERAZIONI FONDAMENTALI E APPLICAZIONI",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-04",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-21",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322506",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Sviluppo e validazione sperimentale di elettronica integrata per rivelatori Cherenkov e trasferimento tecnologico, presso i laboratori di Fisica dell’Università e del Politecnico di Bari.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "cta elettronica per rivelatori cherenkov|politecnico bari|2027-01-04",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "official_document_not_checked"
+    ],
+    "updatedAt": "2026-12-25T11:40:00.000Z"
+  },
+  {
+    "id": "mur-postdoc-assignments-322507",
+    "title": "CTA++: installazione e collaudo dei telescopi LST",
+    "institution": "Politecnico di Bari",
+    "department": "Da bando ufficiale",
+    "location": "Sede da verificare",
+    "region": "Italia",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "PHYS-01/A - Fisica sperimentale delle interazioni fondamentali e applicazioni",
+    "gsd": "02/PHYS-01 - FISICA SPERIMENTALE DELLE INTERAZIONI FONDAMENTALI E APPLICAZIONI",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-04",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-21",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322507",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Supporto tecnico-scientifico all’installazione, integrazione e collaudo dei telescopi LST del progetto CTA+. Verifica dei sottosistemi, validazione e analisi dati in Italia e presso il sito meridionale CTAO.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "cta installazione e collaudo dei telescopi lst|politecnico bari|2027-01-04",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.83,
+    "reviewReasons": [
+      "unknown_region",
+      "official_document_not_checked"
+    ],
+    "updatedAt": "2026-12-25T11:40:00.000Z"
   },
   {
     "id": "mur-doctorates-321374",
