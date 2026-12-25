@@ -18,6 +18,8 @@ import { TrackedLink } from "@/app/components/TrackedLink";
 import { positionTypes } from "@/lib/filters";
 import { grants } from "@/lib/grants";
 import { positions } from "@/lib/positions";
+import editorialAdditions from "@/lib/generated/editorial-additions.json";
+import { isNewPosition, positionDiscoveryDate } from "@/lib/position-freshness.mjs";
 import { positionTitleContext } from "@/lib/position-title-context.mjs";
 import { positionCardPresentation } from "@/lib/position-card-copy.mjs";
 import { deadlineClass, deadlineLabel, daysUntil } from "@/lib/deadline-status.mjs";
@@ -109,7 +111,7 @@ export function RadarApp({ initialIntent = "home" }: { initialIntent?: Intent } 
     sortOrder
   );
   const closingSoon = filtered.filter((position) => daysUntil(position.deadline, today) <= 14).length;
-  const newPositionsToday = intentPositions.filter((position) => isToday(position.publishedAt, today)).length;
+  const newPositionsToday = intentPositions.filter((position) => isNewPosition(position, today, editorialAdditions)).length;
   const newGrantsToday = visibleGrants.filter((grant) => grant.firstSeenAt && isToday(grant.firstSeenAt, today)).length;
   const canShowPositionResults =
     selectedValues(searchParams.type).length > 0 ||
@@ -188,7 +190,7 @@ export function RadarApp({ initialIntent = "home" }: { initialIntent?: Intent } 
           <div className="home-recent-heading">
             <div>
               <span>Dal catalogo MUR</span>
-              <h2 id="home-recent-title">Ultime opportunità pubblicate</h2>
+              <h2 id="home-recent-title">Ultime opportunità sul sito</h2>
             </div>
             <Link className="back-link" href={"/posizioni/?sort=recenti" as Route}>
               Vedi tutte le posizioni
@@ -199,7 +201,8 @@ export function RadarApp({ initialIntent = "home" }: { initialIntent?: Intent } 
               const presentation = positionCardPresentation(position);
               return (
               <Link className="home-recent-card" href={`/positions/${position.id}` as Route} key={position.id}>
-                <span className="badge type">{position.positionType}</span>
+                <div className="badges"><span className="badge type">{position.positionType}</span>
+                  {isNewPosition(position, today, editorialAdditions) ? <span className="badge">{isToday(position.publishedAt, today) ? "Nuova oggi" : "Aggiunta oggi"}</span> : null}</div>
                 <h3>{positionTitles.get(position.id) ?? position.title}</h3>
                 <p className="home-recent-summary">{presentation.summary}</p>
                 <p>{position.institution}</p>
@@ -343,6 +346,7 @@ export function RadarApp({ initialIntent = "home" }: { initialIntent?: Intent } 
                   <div className="job-card-top">
                     <div className="badges">
                       <span className="badge type">{position.positionType}</span>
+                      {isNewPosition(position, today, editorialAdditions) ? <span className="badge">{isToday(position.publishedAt, today) ? "Nuova oggi" : "Aggiunta oggi"}</span> : null}
                     </div>
                     <div className="card-side-actions">
                       <span className={deadlineClass(position.deadline, today)}>
@@ -720,7 +724,7 @@ function freshPositionCount(
 ) {
   const candidateFilters = { ...searchParams, ...overrides };
 
-  return candidatePositions.filter((position) => isToday(position.publishedAt, today) && matchesFilters(position, candidateFilters))
+  return candidatePositions.filter((position) => isNewPosition(position, today, editorialAdditions) && matchesFilters(position, candidateFilters))
     .length;
 }
 
@@ -867,7 +871,7 @@ function normalizeSortOrder(value?: string): SortOrder {
 
 function sortPositions(candidatePositions: Array<(typeof positions)[number]>, sortOrder: SortOrder) {
   return [...candidatePositions].sort((left, right) =>
-    compareByDate(sortableDate(left.publishedAt), sortableDate(right.publishedAt), sortOrder)
+    compareByDate(sortableDate(positionDiscoveryDate(left, editorialAdditions)), sortableDate(positionDiscoveryDate(right, editorialAdditions)), sortOrder)
   );
 }
 
