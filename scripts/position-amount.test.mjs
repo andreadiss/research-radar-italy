@@ -205,3 +205,12 @@ test("24 December: only the verified recipient gross annual amount is shown for 
   }
   assert.equal(positionAmountLabel(applyVerifiedPositionEnrichment(find("mur-doctorates-321281"))),null);
 });
+
+test("25 December: UniBo 322054 annual gross salary requires the exact university notice", () => {
+  const raw=find("mur-postdoc-assignments-322054");
+  const verified=applyVerifiedPositionEnrichment(raw);
+  assert.equal(positionAmountLabel(raw),null);
+  assert.equal(positionAmountLabel(verified),"29.162,00 € lordi annui");
+  assert.equal(positionAmountLabel(JSON.parse(JSON.stringify(verified))),"29.162,00 € lordi annui");
+  assert.equal(positionAmountLabel({...verified,deadline:"2027-01-01"}),null);
+});

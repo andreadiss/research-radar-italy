@@ -432,3 +432,26 @@ test("24 December: verified QA corrections are limited to the exact active call"
   }
   assert.match(applyVerifiedPositionEnrichment(rows.find(row=>row.id==="mur-postdoc-assignments-322075")).summary,/19 incarichi/);
 });
+
+test("25 December: UniBo 322054 department, title and noon deadline match official notice", async () => {
+  const { verifiedDeadlineTime, matchesVerifiedCall } = await import("../lib/verified-position-enrichments.mjs");
+  const rows = JSON.parse(fs.readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
+  const raw = rows.find(row=> row.id==="mur-postdoc-assignments-322054");
+  const c = applyVerifiedPositionEnrichment(raw);
+  assert.match(c.title,/Dipartimento di Architettura/);
+  assert.doesNotMatch(c.title,/Fisica/);
+  assert.equal(c.department,"Dipartimento di Architettura");
+  assert.equal(c.duration,"24 mesi");
+  assert.equal(c.sourceUrl,raw.sourceUrl);
+  assert.equal(verifiedDeadlineTime(c),"12:00");
+  assert.equal(verifiedDeadlineTime(JSON.parse(JSON.stringify(c))),"12:00");
+  assert.ok(matchesVerifiedCall(c));
+  for (const k of ["sourceUrl","title","deadline","summary","salaryOrAmount","archivedAt"]) {
+    const changed={...raw,[k]:"changed"};
+    assert.deepEqual(applyVerifiedPositionEnrichment(changed),changed,k);
+    assert.equal(verifiedDeadlineTime({...c,[k]:"changed"}),null,k);
+  }
+  const adjacent=rows.find(row=>row.id==="mur-postdoc-assignments-322048");
+  assert.equal(applyVerifiedPositionEnrichment(adjacent).id,adjacent.id);
+  assert.notEqual(applyVerifiedPositionEnrichment(adjacent).verificationUrl,c.verificationUrl);
+});

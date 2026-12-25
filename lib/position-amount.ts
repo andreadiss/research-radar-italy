@@ -336,7 +336,7 @@ const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined
   // 16 December: checked individual MUR annual amounts and currencies, not indicative budgets.
   "mur-postdoc-assignments-322047": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322047" },
   "mur-postdoc-assignments-322048": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322048" },
-  "mur-postdoc-assignments-322054": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322054" },
+  "mur-postdoc-assignments-322054": {"raw":"29.162 Euro","label":"29.162,00 € lordi annui","source":"https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322054","verificationUrl":"https://bandi.unibo.it/s/apos7/procedura-di-valutazione-comparativa-per-titoli-e-colloquio-per-il-conferimento-di-n-1-incarico-post-doc-presso-il-dipartimento-di-architettura-ssd-cear-08-d-gsd-08-cear-08-cod-pica-incarichipd2026-96"},
   "mur-research-contracts-322063": { raw: "48.000 Euro", label: "48.000 € annui", source: "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322063" },
   "mur-postdoc-assignments-322043": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322043" },
   "mur-postdoc-assignments-322044": { raw: "29.162 Euro", label: "29.162 € annui", source: "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322044" },
