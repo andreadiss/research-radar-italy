@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { extractTableFields } from "./mur-html.mjs";
+import { extractTableFields, assertMurSearchForm, assertMurSearchResults } from "./mur-html.mjs";
 import { toPosition } from "./mur-normalize.mjs";
 
 // Small synthetic fixture using field labels observed on the official MUR pages.
@@ -169,4 +169,28 @@ test("keeps a multi-area doctoral call interdisciplinary", () => {
     deadline: "2026-12-31"
   });
   assert.equal(p.discipline, "Altro / interdisciplinare");
+});
+
+
+// Source-integrity checks guard every category, not just an entirely empty import.
+const murUrl = "https://bandi.mur.gov.it/doctorate.php/public/cercaFellowship";
+test("rejects a 200 verification page instead of constructing a search without filters", () => {
+  assert.throws(() => assertMurSearchForm("<h1>Verify you are not a robot</h1>", [], murUrl),
+    /missing expected MUR search form.*verification\/access-denial.*Previous catalog retained/);
+});
+test("accepts a source form with its official status filter", () => {
+  assert.doesNotThrow(() => assertMurSearchForm("<form></form>", [{name: "jf_comp_status_id"}], murUrl));
+});
+test("rejects an empty unrecognized result page even when other categories succeed", () => {
+  assert.throws(() => assertMurSearchResults("<h1>Service temporarily unavailable</h1>", 0, murUrl),
+    /missing MUR result links and explicit zero-results message/);
+});
+test("rejects partial extraction when the source reports more results", () => {
+  assert.throws(() => assertMurSearchResults("<h2>Risultato della ricerca bandi - trovati 150 bandi</h2>", 10, murUrl),
+    /reported 150 results but extracted 10/);
+});
+test("accepts a complete positive result and explicit genuine empty results", () => {
+  assert.doesNotThrow(() => assertMurSearchResults("<h2>Risultato della ricerca bandi - trovati 150 bandi</h2>", 150, murUrl));
+  assert.doesNotThrow(() => assertMurSearchResults("<p>Non sono presenti bandi per i criteri di ricerca selezionati.</p>", 0, murUrl));
+  assert.doesNotThrow(() => assertMurSearchResults("<h2>Risultato della ricerca bandi - trovato 1 bando</h2>", 1, murUrl));
 });

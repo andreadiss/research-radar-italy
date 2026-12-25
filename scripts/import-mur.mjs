@@ -1,5 +1,5 @@
 import { extractCallTitles } from "./mur-titles.mjs";
-import { extractTableFields, normalizeLabel, stripHtml, decodeHtml } from "./mur-html.mjs";
+import { extractTableFields, normalizeLabel, stripHtml, decodeHtml, assertMurSearchForm, assertMurSearchResults } from "./mur-html.mjs";
 import { writeFile, mkdir } from "node:fs/promises";
 import { detectFundingFromFields } from "./mur-funding.mjs";
 import { fetchTextWithRetry } from "./fetch-text.mjs";
@@ -88,7 +88,9 @@ const importStartedAt = new Date().toISOString();
 for (const category of selectedCategories) {
   const searchUrl = await buildSearchUrl(category, status);
   const searchHtml = await fetchText(searchUrl);
-  const detailUrls = extractDetailUrls(searchHtml, category).slice(0, Number.isFinite(limit) ? limit : undefined);
+  const allDetailUrls = extractDetailUrls(searchHtml, category);
+  assertMurSearchResults(searchHtml, allDetailUrls.length, searchUrl.href);
+  const detailUrls = allDetailUrls.slice(0, Number.isFinite(limit) ? limit : undefined);
   let imported = 0;
 
   for (const detailUrl of detailUrls) {
@@ -108,6 +110,9 @@ for (const category of selectedCategories) {
       continue;
     }
     const fields = extractTableFields(detailHtml);
+    if (Object.keys(fields).length === 0) {
+      throw new Error(`MUR source validation failed (missing detail fields): ${detailUrl.href}. Previous catalog retained.`);
+    }
 
     results.push({
       externalId,
@@ -184,6 +189,7 @@ async function buildSearchUrl(category, statusValue) {
   const url = new URL(category.searchPath, BASE_URL);
   const html = await fetchText(url);
   const form = extractSearchForm(html);
+  assertMurSearchForm(html, form.selects, url.href);
   const params = new URLSearchParams();
 
   for (const input of form.hiddenInputs) {
