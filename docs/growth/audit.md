@@ -391,3 +391,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 22/12 — In home e Posizioni i link in evidenza non portavano all’indice Guide. Nuovo accesso diretto con link verde e freccia; /guide/ raccoglie i soli contenuti pubblicati.
 
 24/12 — Controllo sostitutivo: 25 ID aggiunti tra i due snapshot verificabili; 13 correzioni circoscritte, incluso il bando Cagliari e la revoca dell’allegato 9 UniPD. [Fonti](qa-2026-12-24.md).
+
+26/12 — [5 ID unici](copy-delta-2026-12-26.json) Tor Vergata: titoli, SSD, dipartimenti a Roma, attività e scadenze MUR confrontati con PICA e PDF. Retribuzioni art. 1 dei contratti e art. 4 degli incarichi, mai costo ente. 4.363 record precedenti invariati.

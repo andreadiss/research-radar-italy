@@ -257,3 +257,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 22/12 — Ipotesi: un solo indice consente di scegliere tra guide e insight senza aprire prima un articolo. Verificati 6/6 accessi e 15/15 percorsi articolo→ritorno a 360/390/1280 in Chromium, non un test con utenti.
 
 24/12 — Test mirati sulle correzioni, confronto con dataset precedente e audit produzione; nessuna stima di impatto sul traffico.
+
+26/12 — / → /posizioni/ → scheda: accettazione 5/5 prime in home, filtri 3 contratti + 2 incarichi, 5/5 fonti puntuali e importi con controllo negativo. Audit e coda ora usano la data di scoperta solo in home, ordine esatto verificato. Nessun A/B.
