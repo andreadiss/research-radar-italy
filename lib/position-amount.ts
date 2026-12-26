@@ -13,6 +13,31 @@ type AmountEvidence = { raw: string; label: string; source: string; verification
 // Official pages checked on 8 December: "Importo annuale" and "Valuta".
 // Null means the official record did not show a complete amount.
 const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined>> = {
+  // UNIMORE: art. 1 annual gross recipient pay, not institutional funds.
+  "mur-research-contracts-322453": {
+    "raw": "Da bando ufficiale",
+    "label": "34.679,62 € lordi annui",
+    "source": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322453",
+    "verificationUrl": "https://www.unimo.it/sites/default/files/2026-12/bando%20CdR%20Prof.%20BERTOLINI%20CDR-2026-017.pdf"
+  },
+  "mur-research-contracts-322546": {
+    "raw": "Da bando ufficiale",
+    "label": "40.197,04 € lordi annui",
+    "source": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322546",
+    "verificationUrl": "https://www.unimo.it/sites/default/files/2026-12/bando%20CdR%20Prof.%20GUARDIANO%20CDR-2026_018.pdf"
+  },
+  "mur-research-contracts-322547": {
+    "raw": "Da bando ufficiale",
+    "label": "34.679,62 € lordi annui",
+    "source": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322547",
+    "verificationUrl": "https://www.unimo.it/sites/default/files/2026-12/bando%20CdR%20Prof.%20TIRABOSCHI%20CDR-2026-019.pdf"
+  },
+  "mur-research-contracts-322548": {
+    "raw": "Da bando ufficiale",
+    "label": "29.162,20 € lordi annui",
+    "source": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322548",
+    "verificationUrl": "https://www.unimore.it/sites/default/files/2026-12/bando%20CdR%20Prof.%20BARATER%20CDR-2026-020.pdf"
+  },
   // Tor Vergata: contracts art. 1 (recipient, not university cost), assignments art. 4.
   "mur-research-contracts-322567": {
     "raw": "Da bando ufficiale",

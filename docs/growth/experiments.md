@@ -259,3 +259,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 24/12 — Test mirati sulle correzioni, confronto con dataset precedente e audit produzione; nessuna stima di impatto sul traffico.
 
 26/12 — / → /posizioni/ → scheda: accettazione 5/5 prime in home, filtri 3 contratti + 2 incarichi, 5/5 fonti puntuali e importi con controllo negativo. Audit e coda ora usano la data di scoperta solo in home, ordine esatto verificato. Nessun A/B.
+
+26/12 17:00 — ipotesi intake editoriale temporaneo: 4/4 bandi aperti assenti, criteri di accettazione: collegamento ufficiale puntuale, importo/durata/ora condizionati a evidenza esatta, 9 nuove oggi, 6 in home e 9 in filtro, no alterazioni storico. Nessun A/B.

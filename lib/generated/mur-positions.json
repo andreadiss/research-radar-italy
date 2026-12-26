@@ -130387,6 +130387,72 @@
     "updatedAt": "2026-12-21T13:00:41.858Z"
   },
   {
+    "id": "mur-research-contracts-322546",
+    "title": "Codice bando PICA CDR-2026-018 Syntax out of Africa. Deep history through human grammars (DHisGram)",
+    "institution": "Unimore",
+    "department": "Dipartimento di Comunicazione ed Economia",
+    "location": "Reggio Emilia",
+    "region": "Emilia-Romagna",
+    "positionType": "Contratto di ricerca",
+    "professorRank": "",
+    "discipline": "Economia, diritto e politica",
+    "ssd": "ECON-02/A - Politica economica",
+    "gsd": "13/ECON-02 - POLITICA ECONOMICA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322546",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Mappatura delle lingue native e analisi dei contesti socioeconomici in Ecuador, Bolivia e Messico; confronto delle distanze linguistiche con indicatori di sviluppo.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "codice bando pica cdr 2026 018 syntax out of africa deep history through human grammars dhisgram|unimore|2027-01-11",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync"
+    ],
+    "updatedAt": "2026-12-26T16:09:43.000Z"
+  },
+  {
+    "id": "mur-research-contracts-322548",
+    "title": "Codice bando PICA CDR-2026-020 Motori elettrici ad elevate performance per sistemi di trasporto più sostenibili",
+    "institution": "Unimore",
+    "department": "Dipartimento di Ingegneria \"Enzo Ferrari\"",
+    "location": "Modena",
+    "region": "Emilia-Romagna",
+    "positionType": "Contratto di ricerca",
+    "professorRank": "",
+    "discipline": "Ingegneria, informatica e AI",
+    "ssd": "IIND-08/A - Convertitori, macchine e azionamenti elettrici",
+    "gsd": "09/IIND-08 - INGEGNERIA DELL'ENERGIA ELETTRICA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322548",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Studio di avvolgimenti preformati in alluminio per motori elettrici ad alta velocità, con analisi delle proprietà dei materiali e modellazione multifisica, anche in condizioni criogeniche.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "codice bando pica cdr 2026 020 motori elettrici ad elevate performance per sistemi di trasporto piu sostenibili|unimore|2027-01-11",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync"
+    ],
+    "updatedAt": "2026-12-26T16:09:43.000Z"
+  },
+  {
     "id": "mur-research-contracts-322248",
     "title": "2026_552442 Nano-materials interaction with brain cells in extreme environments.",
     "institution": "Consiglio Nazionale delle Ricerche",
@@ -131018,6 +131084,72 @@
     "confidenceScore": 0.95,
     "reviewReasons": [],
     "updatedAt": "2026-12-19T10:47:49.434Z"
+  },
+  {
+    "id": "mur-research-contracts-322453",
+    "title": "Codice bando PICA CDR-2026-017 Promuovere lo sviluppo professionale degli insegnanti",
+    "institution": "Unimore",
+    "department": "Dipartimento di Educazione e Scienze Umane",
+    "location": "Reggio Emilia",
+    "region": "Emilia-Romagna",
+    "positionType": "Contratto di ricerca",
+    "professorRank": "",
+    "discipline": "Filosofia, storia, lingue e pedagogia",
+    "ssd": "PAED-02/A - Didattica e pedagogia speciale",
+    "gsd": "11/PAED-02 - RICERCA EDUCATIVA: DIDATTICA, PEDAGOGIA SPECIALE E PEDAGOGIA SPERIMENTALE",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-13",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-22",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322453",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Sviluppo di percorsi per la formazione iniziale e in servizio degli insegnanti, dalla scuola dell’infanzia alla secondaria superiore; valutazione dell’efficacia con metodi qualitativi e quantitativi.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "codice bando pica cdr 2026 017 promuovere lo sviluppo professionale degli insegnanti|unimore|2027-01-13",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync"
+    ],
+    "updatedAt": "2026-12-26T16:09:43.000Z"
+  },
+  {
+    "id": "mur-research-contracts-322547",
+    "title": "Codice bando PICA CDR-2026-019 Piattaforme digitali e lavoro di cura: modelli organizzativi, qualificazione dei rapporti e tutela del lavoro nella trasformazione digitale dei servizi alla persona",
+    "institution": "Unimore",
+    "department": "Dipartimento di Economia \"Marco Biagi\"",
+    "location": "Modena",
+    "region": "Emilia-Romagna",
+    "positionType": "Contratto di ricerca",
+    "professorRank": "",
+    "discipline": "Economia, diritto e politica",
+    "ssd": "GIUR-04/A - Diritto del lavoro",
+    "gsd": "12/GIUR-04 - DIRITTO DEL LAVORO",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-13",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322547",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Analisi giuridica dei rapporti di lavoro nei servizi di cura intermediati da piattaforme digitali, dei modelli organizzativi e delle tutele, anche in prospettiva comparata europea.",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "codice bando pica cdr 2026 019 piattaforme digitali e lavoro di cura modelli organizzativi qualificazione dei rapporti e tutela del lavoro nella trasformazione digitale dei servizi alla persona|unimore|2027-01-13",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync"
+    ],
+    "updatedAt": "2026-12-26T16:09:43.000Z"
   },
   {
     "id": "mur-research-assignments-321201",

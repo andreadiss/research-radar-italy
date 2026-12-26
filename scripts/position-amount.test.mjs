@@ -45,6 +45,34 @@ test("26 Dec: Tor Vergata pay, deadline and duration require the exact call", ()
   }
 });
 
+test("26 Dec evening: UNIMORE exact call, recipient pay, date and source", () => {
+  const additions = requireLib("./generated/editorial-additions.json");
+  for (const [id, pay, date, pdf] of [
+    ["mur-research-contracts-322453","34.679,62 € lordi annui","2026-12-22","https://www.unimo.it/sites/default/files/2026-12/bando%20CdR%20Prof.%20BERTOLINI%20CDR-2026-017.pdf"],
+    ["mur-research-contracts-322546","40.197,04 € lordi annui","2026-12-23","https://www.unimo.it/sites/default/files/2026-12/bando%20CdR%20Prof.%20GUARDIANO%20CDR-2026_018.pdf"],
+    ["mur-research-contracts-322547","34.679,62 € lordi annui","2026-12-23","https://www.unimo.it/sites/default/files/2026-12/bando%20CdR%20Prof.%20TIRABOSCHI%20CDR-2026-019.pdf"],
+    ["mur-research-contracts-322548","29.162,20 € lordi annui","2026-12-23","https://www.unimore.it/sites/default/files/2026-12/bando%20CdR%20Prof.%20BARATER%20CDR-2026-020.pdf"]
+  ]) {
+    assert.equal(additions[id], "2026-12-26");
+    const raw = find(id);
+    if (!raw || raw.archivedAt || raw.updatedAt !== "2026-12-26T16:09:43.000Z") continue;
+    assert.equal(raw.publishedAt, date);
+    assert.equal(positionAmountLabel(raw), null);
+    const verified = applyVerifiedPositionEnrichment(raw);
+    assert.equal(positionAmountLabel(verified), pay);
+    assert.equal(verified.duration, "24 mesi");
+    assert.equal(verifiedDeadlineTime(verified), "13:00");
+    assert.equal(verified.verificationUrl, pdf);
+    assert.deepEqual(applyVerifiedPositionEnrichment(verified), verified);
+    for (const key of ["sourceUrl", "title", "department", "location", "deadline", "duration", "salaryOrAmount", "summary", "ssd", "verificationUrl", "archivedAt"]) {
+      const changed = applyVerifiedPositionEnrichment({...raw, [key]: "other"});
+      assert.equal(positionAmountLabel(changed), null, key);
+      assert.equal(verifiedDeadlineTime(changed), null, key);
+      assert.equal(positionAmountLabel({...verified, [key]: "other"}), null, key);
+    }
+  }
+});
+
 test("21 December: pay comes from the matched university call, never the MUR budget", () => {
   for (const [number, label, site, url] of [
     [322324, "28.456,48 € lordi annui, in rate mensili", "Roma", "https://web.uniroma1.it/trasparenza/dettaglio_bando_albo/248575"],

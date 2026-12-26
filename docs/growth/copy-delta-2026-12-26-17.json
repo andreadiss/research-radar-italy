@@ -1,0 +1,138 @@
+{
+  "asOf": "2026-12-26T16:10:00Z",
+  "previousCommit": "4ff1904fcef236d75afa08aa584969c0b5b0bf10",
+  "previousObservation": "2026-12-26 mattina; nessun ulteriore ID sul main alle 17:00",
+  "lastSuccessfulCheckAt": "2026-12-21T13:06:12.002Z",
+  "previousRelease": {
+    "pr": 122,
+    "merge": "4ff1904fcef236d75afa08aa584969c0b5b0bf10",
+    "pages": 51955530891
+  },
+  "beforeSha256": "5bd34f08847f312709b087dcdb7302ef9ff264ab4b60780c37f2ad65b3012bba",
+  "afterSha256": "69894fb71cfc7862e031376c1ec165144ba21dbb2fe11d22632a465cb40d7063",
+  "catalog": 4372,
+  "exposed": 95,
+  "exposedReviewed": 10,
+  "home": 6,
+  "homeReviewed": 0,
+  "exposedBacklog": 85,
+  "catalogBacklog": 4190,
+  "invalidatedReviews": 4,
+  "open": 668,
+  "method": "Delta rispetto al main effettivo mattutino, quattro nuovi ID verificati in MUR da browser e ateneo. 42 semi: home6 per data scoperta, 5×8 landing per pubblicazione, max3 correlate. Conteggi copy del modulo attivo, non del lavoro editoriale di intake. Pubblicazione da confermare in PR.",
+  "newIds": [
+    {
+      "id": "mur-research-contracts-322453",
+      "firstSeen": "2026-12-26T16:10:00Z",
+      "fingerprint": "e56c2ffcc008c3617f242e28e822979bfcc3e0eda00a2216140327f242657d7e",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322453",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322453",
+      "editorialReview": "revisionata, dati e descrizione verificati; nessuna attivazione modulo copy",
+      "original": "Codice bando PICA CDR-2026-017 Promuovere lo sviluppo professionale degli insegnanti",
+      "summary": "Sviluppo di percorsi per la formazione iniziale e in servizio degli insegnanti, dalla scuola dell’infanzia alla secondaria superiore; valutazione dell’efficacia con metodi qualitativi e quantitativi.",
+      "evidence": {
+        "officialPdf": "https://www.unimo.it/sites/default/files/2026-12/bando%20CdR%20Prof.%20BERTOLINI%20CDR-2026-017.pdf",
+        "article": "Art. 1–3",
+        "grossAnnualEuro": "34.679,62",
+        "duration": "24 mesi",
+        "deadline": "2027-01-13 13:00 Europe/Rome",
+        "location": "Reggio Emilia",
+        "ssd": "PAED-02/A - Didattica e pedagogia speciale"
+      },
+      "release": "candidate, pending PR/deploy"
+    },
+    {
+      "id": "mur-research-contracts-322546",
+      "firstSeen": "2026-12-26T16:10:00Z",
+      "fingerprint": "ab726dffcfa5df077d1d8b086485bc28b56a89658821a3277ee3109a477e2fa5",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322546",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322546",
+      "editorialReview": "revisionata, dati e descrizione verificati; nessuna attivazione modulo copy",
+      "original": "Codice bando PICA CDR-2026-018 Syntax out of Africa. Deep history through human grammars (DHisGram)",
+      "summary": "Mappatura delle lingue native e analisi dei contesti socioeconomici in Ecuador, Bolivia e Messico; confronto delle distanze linguistiche con indicatori di sviluppo.",
+      "evidence": {
+        "officialPdf": "https://www.unimo.it/sites/default/files/2026-12/bando%20CdR%20Prof.%20GUARDIANO%20CDR-2026_018.pdf",
+        "article": "Art. 1–3",
+        "grossAnnualEuro": "40.197,04",
+        "duration": "24 mesi",
+        "deadline": "2027-01-11 13:00 Europe/Rome",
+        "location": "Reggio Emilia",
+        "ssd": "ECON-02/A - Politica economica"
+      },
+      "release": "candidate, pending PR/deploy"
+    },
+    {
+      "id": "mur-research-contracts-322547",
+      "firstSeen": "2026-12-26T16:10:00Z",
+      "fingerprint": "d3d2cbe107352cbca37d9de9657ee5ad6221349b85b985a846fbfc3865a399c6",
+      "priority": 2,
+      "surfaces": [
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322547",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322547",
+      "editorialReview": "revisionata, dati e descrizione verificati; nessuna attivazione modulo copy",
+      "original": "Codice bando PICA CDR-2026-019 Piattaforme digitali e lavoro di cura: modelli organizzativi, qualificazione dei rapporti e tutela del lavoro nella trasformazione digitale dei servizi alla persona",
+      "summary": "Analisi giuridica dei rapporti di lavoro nei servizi di cura intermediati da piattaforme digitali, dei modelli organizzativi e delle tutele, anche in prospettiva comparata europea.",
+      "evidence": {
+        "officialPdf": "https://www.unimo.it/sites/default/files/2026-12/bando%20CdR%20Prof.%20TIRABOSCHI%20CDR-2026-019.pdf",
+        "article": "Art. 1–3",
+        "grossAnnualEuro": "34.679,62",
+        "duration": "24 mesi",
+        "deadline": "2027-01-13 13:00 Europe/Rome",
+        "location": "Modena",
+        "ssd": "GIUR-04/A - Diritto del lavoro"
+      },
+      "release": "candidate, pending PR/deploy"
+    },
+    {
+      "id": "mur-research-contracts-322548",
+      "firstSeen": "2026-12-26T16:10:00Z",
+      "fingerprint": "d2ee64476ba96f89c26121f5a45f73ccdf113e70cfbd76c9b502dec2d4e0a887",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322548",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322548",
+      "editorialReview": "revisionata, dati e descrizione verificati; nessuna attivazione modulo copy",
+      "original": "Codice bando PICA CDR-2026-020 Motori elettrici ad elevate performance per sistemi di trasporto più sostenibili",
+      "summary": "Studio di avvolgimenti preformati in alluminio per motori elettrici ad alta velocità, con analisi delle proprietà dei materiali e modellazione multifisica, anche in condizioni criogeniche.",
+      "evidence": {
+        "officialPdf": "https://www.unimore.it/sites/default/files/2026-12/bando%20CdR%20Prof.%20BARATER%20CDR-2026-020.pdf",
+        "article": "Art. 1–3",
+        "grossAnnualEuro": "29.162,20",
+        "duration": "24 mesi",
+        "deadline": "2027-01-11 13:00 Europe/Rome",
+        "location": "Modena",
+        "ssd": "IIND-08/A - Convertitori, macchine e azionamenti elettrici"
+      },
+      "release": "candidate, pending PR/deploy"
+    }
+  ],
+  "changedIds": [],
+  "removedIds": [],
+  "excluded": [
+    "322047/322048/322054/321985/321990 UniBo già in main",
+    "321395 UNIMORE CDR-2026-016 già in main: non è CDR-2026-018",
+    "322507: documenti non univoci per correggere CTA++/CTA+"
+  ]
+}

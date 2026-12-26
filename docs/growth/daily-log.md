@@ -299,3 +299,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 24/12 — Controllo sostitutivo richiesto da Andrea, 25 schede aggiunte osservate dal precedente snapshot, 13 correzioni in preparazione (11 del lotto + 2 già aperte). [QA](qa-2026-12-24.md).
 
 26/12 — 09:00–09:11 CET osservati fino al QA, priorità qualità schede per sync fermo. #121 Pages 51798174365 riuscito. 5 inserimenti candidati + 5 controlli senza modifiche. 366 test, TS, build, audit dati (avviso >48h), statico, 20 occorrenze copy, Chromium 360/390/1280. Esito remoto e tempo finale nella PR. Milestone 12/01: ritorno Dottorati verificato via 322364 → 321281.
+
+26/12 17:05–17:10 CET osservati fino a realizzazione e audit iniziale. A e B in sola lettura; 4 nuovi verificati/4 candidate, 6 già presenti escluse; 367 test, audit dati 0 errori. PR e ricevuta live da registrare alla verifica. Nessuna modifica guide, workflow o checkpoint.

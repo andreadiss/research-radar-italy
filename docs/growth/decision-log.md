@@ -270,3 +270,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 24/12 — Fonte universitaria prevale su importo/orario MUR; match invariato obbligatorio per i 13 ID, niente importi non verificati. Titoli ufficiali intatti.
 
 26/12 — Sync 51783399691 fallito, checkpoint 21/12 13:06:12 UTC. Continuare temporaneamente campione browser: impatto alto (5 bandi assenti), confidenza alta (MUR + ateneo), sforzo medio, rischio basso. Nessun cambio pipeline. Inserimento 26/12 distinto da pubblicazione 23/12.
+
+26/12 17:00 — sync 51942620769 fallito alle 12:41 CET; ultimo integrale 21/12 13:06 UTC; Pages 51955530891 riuscito su main #122. Decisione continuare intake temporaneo (I alto/C alta/E medio/R basso); nessun dato ricostruito dal budget ente. CDR-2026-016 diverso da -018; nessuna fusione.
