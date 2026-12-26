@@ -393,3 +393,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 24/12 — Controllo sostitutivo: 25 ID aggiunti tra i due snapshot verificabili; 13 correzioni circoscritte, incluso il bando Cagliari e la revoca dell’allegato 9 UniPD. [Fonti](qa-2026-12-24.md).
 
 26/12 — [5 ID unici](copy-delta-2026-12-26.json) Tor Vergata: titoli, SSD, dipartimenti a Roma, attività e scadenze MUR confrontati con PICA e PDF. Retribuzioni art. 1 dei contratti e art. 4 degli incarichi, mai costo ente. 4.363 record precedenti invariati.
+
+26/12 17:00 — [4 nuovi ID UNIMORE](copy-delta-2026-12-26-17.json), MUR browser e PDF ufficiali CDR-2026-017/018/019/020 art.1–3. Importo lordo annuo percipiente, non copertura finanziaria; 24 mesi, 13:00 CET, luogo di lavoro. Tutti i 4.368 record antecedenti invariati, ordinamento preservato.

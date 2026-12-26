@@ -297,3 +297,5 @@ GSC Web, Grafico al 10/12 (export 12/12, ritardo 2 giorni allora, 6 oggi, consol
 24/12 — Snapshot main MUR 21/12 ore 13:06 UTC, 4.358 ID vs 4.333, +25. Campione controllato sui campi fonte; 11/25 coinvolti nella correzione, non indicatore di qualità completa. Due ulteriori schede attive corrette. GSC non rinnovato.
 
 26/12 — 4.363→4.368, 659→664 aperte. Copy attivo 9/94→10/98 (cambia campione, non il modulo); 88 esposte e 4.186 totali senza copy attivo. 148 PhD, 134 procedura ripetuta, 105 Altro, 4 coppie indistinguibili, non duplicati accertati. Nessun aggiornamento GSC.
+
+26/12 17:00 — candidato 4.368→4.372 ID, 664→668 aperte, 9 novità odierne; copy attivo 10/95, arretrato 85 esposte/4.190 catalogo, 4 invalidazioni. Denominatore identico, cambia campione. Nessun dato GSC nuovo.

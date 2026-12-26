@@ -295,3 +295,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 24/12 — Prima risolvere scadenze e dati fattuali documentati; residuo 14/25 ID non corretti, verifica primaria non completa. Nessun recupero della guida respinta.
 
 26/12 — Prima controllare sync e Pages. Se ancora fermo, prossimo lotto ≤5 esclusi i 10 ID del 25–26. Verificare CTA++ / CTA+ 322507 con allegato Poliba prima di correggere. #116 sovrapposta alla correzione già online; non unire. #114 respinta.
+
+26/12 17:00 — Riprendere eventuale verifica Pages prima di altro; 9 ID candidati cumulativi oggi, non duplicare. 322507 resta senza allegato univoco. Prossimo controllo 27/12: sync, esiti, poi routine ordinaria se ripristinato.
