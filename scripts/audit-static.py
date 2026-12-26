@@ -175,6 +175,9 @@ records = json.loads(subprocess.run([
 ], check=True, capture_output=True, text=True).stdout)
 positions = [page for route, page in pages.items() if route.startswith("/positions/")]
 today = datetime.now(ZoneInfo("Europe/Rome")).strftime("%Y-%m-%d")
+# Independently check the editorial insertion date used by the home grid.
+# An edit (updatedAt) must never promote an older call.
+editorial_dates = json.loads(Path("lib/generated/editorial-additions.json").read_text(encoding="utf-8"))
 recent_records = sorted(
     (
         record for record in records
@@ -182,13 +185,13 @@ recent_records = sorted(
         and not (bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", record["deadline"])) and record["deadline"] < today)
         and record["publishedAt"] <= today
     ),
-    key=lambda record: record["publishedAt"],
+    key=lambda record: max(record["publishedAt"], editorial_dates.get(record["id"], "")),
     reverse=True,
 )[:6]
-recent_urls = {f"/positions/{quote(record['id'], safe='')}/" for record in recent_records}
-home_position_links = {unquote(urlsplit(link).path) for link in pages["/"].links if urlsplit(link).path.startswith("/positions/")}
-if not recent_urls.issubset(home_position_links):
-    errors.append(f"Homepage recent opportunities mismatch: expected {sorted(recent_urls)}, found {sorted(home_position_links)}")
+recent_urls = [f"/positions/{record['id']}/" for record in recent_records]
+home_position_links = [unquote(urlsplit(link).path) for link, _ in pages["/"].discovery_links]
+if recent_urls != home_position_links:
+    errors.append(f"Homepage recent opportunities mismatch: expected {recent_urls}, found {home_position_links}")
 expected_lastmod = {}
 open_records = []
 for record in records:

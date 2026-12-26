@@ -297,3 +297,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 22/12 — Richiesta diretta: hub Guide e insight con CTA home e Posizioni. Build, TS, audit statico/dati, 103 test operativi e 233 editoriali OK. Suite 353/353 dopo correzione guardia importi su cache arricchita (0 differenze sulle 4.358 schede). #115 da verificare su Pages.
 
 24/12 — Controllo sostitutivo richiesto da Andrea, 25 schede aggiunte osservate dal precedente snapshot, 13 correzioni in preparazione (11 del lotto + 2 già aperte). [QA](qa-2026-12-24.md).
+
+26/12 — 09:00–09:11 CET osservati fino al QA, priorità qualità schede per sync fermo. #121 Pages 51798174365 riuscito. 5 inserimenti candidati + 5 controlli senza modifiche. 366 test, TS, build, audit dati (avviso >48h), statico, 20 occorrenze copy, Chromium 360/390/1280. Esito remoto e tempo finale nella PR. Milestone 12/01: ritorno Dottorati verificato via 322364 → 321281.

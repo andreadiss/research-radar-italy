@@ -268,3 +268,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 22/12 — Mantenere /guide/ e /insights/ con URL esistenti, riusare insightEditions e conservare le scorciatoie editoriali. Nessun contenuto in bozza o evento di tracking aggiunto. Per sbloccare il rilascio richiesto, validare i campi dei due bandi già arricchiti anche dopo sync; nessuna modifica a cache, importi o pipeline.
 
 24/12 — Fonte universitaria prevale su importo/orario MUR; match invariato obbligatorio per i 13 ID, niente importi non verificati. Titoli ufficiali intatti.
+
+26/12 — Sync 51783399691 fallito, checkpoint 21/12 13:06:12 UTC. Continuare temporaneamente campione browser: impatto alto (5 bandi assenti), confidenza alta (MUR + ateneo), sforzo medio, rischio basso. Nessun cambio pipeline. Inserimento 26/12 distinto da pubblicazione 23/12.

@@ -3,6 +3,7 @@ import ts from 'typescript';
 import { buildCopyQueue } from './copy-queue.mjs';
 import { reviewedCardCopy } from '../lib/position-card-copy.mjs';
 import { applyVerifiedPositionEnrichment } from '../lib/verified-position-enrichments.mjs';
+import { positionDiscoveryDate } from '../lib/position-freshness.mjs';
 
 const asOf = process.argv[2];
 if (!asOf || !Number.isFinite(Date.parse(asOf))) throw new Error('Supply an explicit ISO reporting instant');
@@ -17,7 +18,11 @@ const { isOpenPosition } = await loadTs('lib/opportunity-status.ts');
 const records = JSON.parse(fs.readFileSync('lib/generated/mur-positions.json', 'utf8')).map(applyVerifiedPositionEnrichment);
 const open = records.filter(record => isOpenPosition(record, day));
 const recent = rows => [...rows].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
-const surfaces = { home: recent(open.filter(record => record.publishedAt <= day)).slice(0, 6).map(record => record.id) };
+const additions = JSON.parse(fs.readFileSync('lib/generated/editorial-additions.json', 'utf8'));
+const discovery = record => positionDiscoveryDate(record, additions);
+const home = open.filter(record => record.publishedAt <= day)
+  .sort((a, b) => discovery(b).localeCompare(discovery(a)));
+const surfaces = { home: home.slice(0, 6).map(record => record.id) };
 for (const page of seoLandingPages.filter(page => page.kind === 'positions')) {
   surfaces[page.path] = recent(open.filter(record => (!page.filter.type || record.positionType === page.filter.type) && (!page.filter.discipline || record.discipline === page.filter.discipline))).slice(0, 8).map(record => record.id);
 }

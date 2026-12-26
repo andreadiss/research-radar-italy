@@ -293,3 +293,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 22/12 — I/C/E/R 8/9/3/2 — accesso editoriale in un passaggio da / e /posizioni/. Dopo il rilascio riallineare la bozza #114 al nuovo elenco solo se approvata; non unire #67.
 
 24/12 — Prima risolvere scadenze e dati fattuali documentati; residuo 14/25 ID non corretti, verifica primaria non completa. Nessun recupero della guida respinta.
+
+26/12 — Prima controllare sync e Pages. Se ancora fermo, prossimo lotto ≤5 esclusi i 10 ID del 25–26. Verificare CTA++ / CTA+ 322507 con allegato Poliba prima di correggere. #116 sovrapposta alla correzione già online; non unire. #114 respinta.

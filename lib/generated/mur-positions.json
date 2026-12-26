@@ -127120,6 +127120,138 @@
     "updatedAt": "2026-12-19T10:47:49.434Z"
   },
   {
+    "id": "mur-research-contracts-322567",
+    "title": "Modelli data-driven per lo Space Weather: stima della densità termosferica (THERMO-GBR) e rivelazione di flare e CME nel progetto ASI SWIPE",
+    "institution": "Università degli Studi di Roma Tor Vergata",
+    "department": "Dipartimento di Fisica",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Contratto di ricerca",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "PHYS-05/A - Astrofisica, cosmologia e scienza dello spazio",
+    "gsd": "02/PHYS-05 - ASTROFISICA E COSMOLOGIA, FISICA DELLO SPAZIO, DELLA TERRA E DEL CLIMA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-07",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322567",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Sviluppo e verifica di modelli per stimare la resistenza atmosferica sui satelliti in orbita bassa e individuare brillamenti solari ed espulsioni di massa coronale.",
+    "requirements": [
+      "Dottorato attinente al progetto o titolo estero valutato equivalente, entro la scadenza. Per i documenti e le cause di esclusione, vedi art. 2."
+    ],
+    "dedupeKey": "modelli data driven per lo space weather stima densita termosferica thermo gbr e rivelazione flare e cme nel progetto asi swipe|studi roma tor vergata|2027-01-07",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync"
+    ],
+    "updatedAt": "2026-12-26T08:06:40.000Z"
+  },
+  {
+    "id": "mur-research-contracts-322569",
+    "title": "L’uso sociale della carta in Egitto tra X e XI secolo: i frammenti iscritti dagli scavi di Istabl’ Antar, Fustat",
+    "institution": "Università degli Studi di Roma Tor Vergata",
+    "department": "Dipartimento di Storia, Patrimonio culturale, Formazione e Società",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Contratto di ricerca",
+    "professorRank": "",
+    "discipline": "Filosofia, storia, lingue e pedagogia",
+    "ssd": "STAA-01/L - Lingua e letteratura araba",
+    "gsd": "10/STAA-01 - CULTURE E LINGUE ANTICHE E MODERNE DELL'AFRICA E DELL'ASIA OCCIDENTALE E CENTRALE",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-07",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322569",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Trascrizione e classificazione di oltre mille frammenti inediti per ricostruire chi usava la carta, e per quali scopi, mentre sostituiva il papiro in Egitto.",
+    "requirements": [
+      "Dottorato coerente con il progetto o titolo estero equivalente. L’art. 2 prevede anche l’ammissione condizionata al terzo anno di dottorato o all’ultimo di specializzazione medica, con titolo entro sei mesi dalla pubblicazione del bando."
+    ],
+    "dedupeKey": "l uso sociale carta in egitto tra x e xi secolo i frammenti iscritti dagli scavi istabl antar fustat|studi roma tor vergata|2027-01-07",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync"
+    ],
+    "updatedAt": "2026-12-26T08:06:40.000Z"
+  },
+  {
+    "id": "mur-research-assignments-322573",
+    "title": "Celle solari e moduli a perovskite flessibili per applicazioni in ambito spaziale",
+    "institution": "Università degli Studi di Roma Tor Vergata",
+    "department": "Dipartimento di Ingegneria Elettronica",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Ingegneria, informatica e AI",
+    "ssd": "IINF-01/A - Elettronica",
+    "gsd": "09/IINF-01 - ELETTRONICA",
+    "fundingType": "Horizon",
+    "deadline": "2027-01-07",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322573",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Il progetto Jump Into Space prevede di fabbricare celle e moduli fotovoltaici flessibili e studiarne le caratteristiche per l’uso nello spazio.",
+    "requirements": [
+      "Laurea magistrale o a ciclo unico, anche estera equivalente, conseguita da non più di sei anni alla scadenza. Titolo e curriculum scientifico-professionale devono essere attinenti al progetto (art. 2)."
+    ],
+    "dedupeKey": "celle solari e moduli a perovskite flessibili per applicazioni in ambito spaziale|studi roma tor vergata|2027-01-07",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync"
+    ],
+    "updatedAt": "2026-12-26T08:06:40.000Z"
+  },
+  {
+    "id": "mur-research-assignments-322574",
+    "title": "GENERA (Genoma mEdiciNa pERsonalizzatA) Mappatura genomica, medicina predittiva e personalizzata di malattie genetiche complesse (cardiovascolari, neurologiche, oncologiche)",
+    "institution": "Università degli Studi di Roma Tor Vergata",
+    "department": "Dipartimento di Biomedicina e Prevenzione",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Medicina e salute",
+    "ssd": "MEDS-01/A - Genetica medica",
+    "gsd": "06/MEDS-01 - GENETICA MEDICA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-07",
+    "deadlineStatus": "closing_soon",
+    "publishedAt": "2026-12-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322574",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Sviluppo di metodi comuni per raccogliere, archiviare e analizzare dati clinici e genomici in una rete nazionale dedicata alla medicina personalizzata.",
+    "requirements": [
+      "Laurea magistrale o a ciclo unico, anche estera equivalente, conseguita da non più di sei anni alla scadenza. Titolo e curriculum scientifico-professionale devono essere attinenti al progetto (art. 2)."
+    ],
+    "dedupeKey": "genera genoma medicina personalizzata mappatura genomica medicina predittiva e personalizzata malattie genetiche complesse cardiovascolari neurologiche oncologiche|studi roma tor vergata|2027-01-07",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync"
+    ],
+    "updatedAt": "2026-12-26T08:06:40.000Z"
+  },
+  {
     "id": "mur-research-assignments-320883",
     "title": "Mappatura 3D multi-sensore e classificazione di nuvole di punti in ambiente forestale - 2026_IDR_DABC_14",
     "institution": "Politecnico di Milano",
@@ -130445,6 +130577,39 @@
     "confidenceScore": 0.95,
     "reviewReasons": [],
     "updatedAt": "2026-12-17T11:42:37.796Z"
+  },
+  {
+    "id": "mur-research-contracts-322568",
+    "title": "Analisi dati e modelli per l’esperimento ASI AUDIO Evolution, anche con utilizzo di tecniche Deep Learning Machine",
+    "institution": "Università degli Studi di Roma Tor Vergata",
+    "department": "Dipartimento di Fisica",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Contratto di ricerca",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "PHYS-06/A - Fisica per le scienze della vita, l'ambiente e i beni culturali",
+    "gsd": "02/PHYS-06 - FISICA PER LE SCIENZE DELLA VITA, L'AMBIENTE E I BENI CULTURALI, DIDATTICA E STORIA DELLA FISICA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-12",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322568",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Analisi di segnali acustici dell’orecchio per stimare senza procedure invasive come varia la pressione intracranica degli astronauti in microgravità.",
+    "requirements": [
+      "Dottorato coerente con il progetto o titolo estero equivalente. L’art. 2 ammette a determinate condizioni anche chi è al terzo anno di dottorato e consegue il titolo entro sei mesi dalla pubblicazione del bando."
+    ],
+    "dedupeKey": "analisi dati e modelli per l esperimento asi audio evolution anche con utilizzo tecniche deep learning machine|studi roma tor vergata|2027-01-12",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync"
+    ],
+    "updatedAt": "2026-12-26T08:06:40.000Z"
   },
   {
     "id": "mur-fixed-term-researchers-155326",

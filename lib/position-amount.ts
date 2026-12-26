@@ -13,6 +13,37 @@ type AmountEvidence = { raw: string; label: string; source: string; verification
 // Official pages checked on 8 December: "Importo annuale" and "Valuta".
 // Null means the official record did not show a complete amount.
 const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined>> = {
+  // Tor Vergata: contracts art. 1 (recipient, not university cost), assignments art. 4.
+  "mur-research-contracts-322567": {
+    "raw": "Da bando ufficiale",
+    "label": "28.283,95 € lordi annui",
+    "source": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322567",
+    "verificationUrl": "https://pica.cineca.it/uniroma2/cr20260123/file/CR20260123_bando_Dipartimento_Fisica_Prof_Del_Moro_Telespazio_SpA_n202621296_SWIPE.pdf"
+  },
+  "mur-research-contracts-322568": {
+    "raw": "Da bando ufficiale",
+    "label": "38.986,46 € lordi annui",
+    "source": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322568",
+    "verificationUrl": "https://pica.cineca.it/uniroma2/cr20260330/file/CR20260330_bando_contratto_ricerca_Dip_Fisica_Prof_Moleti_ASI_Accordo_attuativo.pdf"
+  },
+  "mur-research-contracts-322569": {
+    "raw": "Da bando ufficiale",
+    "label": "38.986,46 € lordi annui",
+    "source": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322569",
+    "verificationUrl": "https://pica.cineca.it/uniroma2/cr20260331/file/CR2026031_bando_conferimento_contratto_ricerca_Prof_ssa_Alessandra_Molinari_MUR_FIS.pdf"
+  },
+  "mur-research-assignments-322573": {
+    "raw": "Da bando ufficiale",
+    "label": "22.500,00 € lordi annui, in rate mensili",
+    "source": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322573",
+    "verificationUrl": "https://pica.cineca.it/uniroma2/ir202654/file/IR202654_bando_incarico_di_ricerca_Dip_Ingegneria_Elettronica_Prof_ssa_Br.pdf"
+  },
+  "mur-research-assignments-322574": {
+    "raw": "Da bando ufficiale",
+    "label": "22.500,00 € lordi annui, in rate mensili",
+    "source": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322574",
+    "verificationUrl": "https://pica.cineca.it/uniroma2/ir202655/file/IR202655_bando_incarico_di_ricerca_Dip_Biomedicina_Prevenzione_Prof_Novelli_Miistero_Salute_GENERA.pdf"
+  },
   // The number and funding of Cagliari places are ambiguous in the official PDF.
   "mur-doctorates-321281": null,
   // 24 Dec: official individual call, gross recipient per year.

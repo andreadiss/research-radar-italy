@@ -4,7 +4,7 @@ import test from "node:test";
 import { createRequire } from "node:module";
 import { createHash } from "node:crypto";
 import ts from "typescript";
-import { applyVerifiedPositionEnrichment } from "../lib/verified-position-enrichments.mjs";
+import { applyVerifiedPositionEnrichment, verifiedDeadlineTime } from "../lib/verified-position-enrichments.mjs";
 
 const source = readFileSync(new URL("../lib/position-amount.ts", import.meta.url), "utf8");
 const { outputText } = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, esModuleInterop: true } });
@@ -14,6 +14,36 @@ new Function("require", "exports", outputText)(requireLib, exports);
 const { positionAmountLabel } = exports;
 const positions = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
 const find = (id) => positions.find((row) => row.id === id);
+
+test("26 Dec: Tor Vergata pay, deadline and duration require the exact call", () => {
+  const additions = requireLib("./generated/editorial-additions.json");
+  for (const [id, code, pay, duration] of [
+    ["mur-research-contracts-322567", "cr20260123", "28.283,95 € lordi annui", "24 mesi"],
+    ["mur-research-contracts-322568", "cr20260330", "38.986,46 € lordi annui", "24 mesi"],
+    ["mur-research-contracts-322569", "cr20260331", "38.986,46 € lordi annui", "24 mesi"],
+    ["mur-research-assignments-322573", "ir202654", "22.500,00 € lordi annui, in rate mensili", "24 mesi"],
+    ["mur-research-assignments-322574", "ir202655", "22.500,00 € lordi annui, in rate mensili", "12 mesi"]
+  ]) {
+    const raw = find(id);
+    assert.equal(additions[id], "2026-12-26");
+    // Future imports may archive or replace these calls; never require stale evidence.
+    if (!raw || raw.archivedAt || raw.updatedAt !== "2026-12-26T08:06:40.000Z") continue;
+    assert.equal(raw.publishedAt, "2026-12-23");
+    assert.equal(positionAmountLabel(raw), null);
+    const verified = applyVerifiedPositionEnrichment(raw);
+    assert.equal(positionAmountLabel(verified), pay);
+    assert.equal(verified.duration, duration);
+    assert.equal(verifiedDeadlineTime(verified), "23:59");
+    assert.ok(verified.verificationUrl.startsWith("https://pica.cineca.it/uniroma2/" + code + "/file/"));
+    assert.deepEqual(applyVerifiedPositionEnrichment(verified), verified);
+    for (const key of ["sourceUrl", "verificationUrl", "title", "deadline", "duration", "salaryOrAmount", "summary", "archivedAt"]) {
+      const changed = applyVerifiedPositionEnrichment({ ...raw, [key]: "other" });
+      assert.equal(positionAmountLabel(changed), null, key);
+      assert.equal(verifiedDeadlineTime(changed), null, key);
+      assert.equal(positionAmountLabel({ ...verified, [key]: "other" }), null, key);
+    }
+  }
+});
 
 test("21 December: pay comes from the matched university call, never the MUR budget", () => {
   for (const [number, label, site, url] of [
