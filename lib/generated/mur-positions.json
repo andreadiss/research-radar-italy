@@ -140464,6 +140464,105 @@
     "updatedAt": "2026-11-27T15:07:25.897Z"
   },
   {
+    "id": "mur-postdoc-assignments-322578",
+    "title": "Analisi integrata e correzione genetica delle disfunzioni immunitarie nell'agammaglobulinemia legata al cromosoma X (XLA)",
+    "institution": "Sapienza Università di Roma",
+    "department": "Dipartimento di Medicina molecolare",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Medicina e salute",
+    "ssd": "MEDS-02/A - Patologia generale",
+    "gsd": "06/MEDS-02 - PATOLOGIA GENERALE E PATOLOGIA CLINICA",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-22",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322578",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Studio del ruolo di BTK nella maturazione e funzione delle cellule NK in pazienti con XLA, mediante sequenziamento dell’RNA a singola cellula e modelli murini.",
+    "requirements": [
+      "Dottorato in Immunologia o discipline affini, o titolo equivalente"
+    ],
+    "dedupeKey": "analisi integrata e correzione genetica disfunzioni immunitarie nell agammaglobulinemia legata al cromosoma x xla|sapienza roma|2027-01-22",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync"
+    ],
+    "updatedAt": "2026-12-27T08:03:44.000Z"
+  },
+  {
+    "id": "mur-research-assignments-322587",
+    "title": "Sviluppo, modellazione e ottimizzazione di sistemi energetici integrati multivettore",
+    "institution": "Sapienza Università di Roma",
+    "department": "Dipartimento di Ingegneria elettrica ed energetica",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Incarico di ricerca",
+    "professorRank": "",
+    "discipline": "Ingegneria, informatica e AI",
+    "ssd": "IIND-07/B - Fisica tecnica ambientale",
+    "gsd": "09/IIND-07 - FISICA TECNICA E INGEGNERIA NUCLEARE",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-22",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322587",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Analisi tecnico-economica di sistemi energetici con fonti rinnovabili, tecnologie Power-to-X, combustibili sintetici e accumulo, per studiarne flessibilità ed efficienza.",
+    "requirements": [
+      "Laurea magistrale o a ciclo unico in ingegneria energetica o affini, conseguita da non più di sei anni"
+    ],
+    "dedupeKey": "sviluppo modellazione e ottimizzazione sistemi energetici integrati multivettore|sapienza roma|2027-01-22",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync"
+    ],
+    "updatedAt": "2026-12-27T08:03:44.000Z"
+  },
+  {
+    "id": "mur-postdoc-assignments-322589",
+    "title": "studio, progettazione, analisi e implementazione e la replicabilità delle comunità energetiche rinnovabili.",
+    "institution": "Sapienza Università di Roma",
+    "department": "Dipartimento di Ingegneria elettrica ed energetica",
+    "location": "Roma",
+    "region": "Lazio",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Ingegneria, informatica e AI",
+    "ssd": "IIND-07/B - Fisica tecnica ambientale",
+    "gsd": "09/IIND-07 - FISICA TECNICA E INGEGNERIA NUCLEARE",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-22",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-23",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322589",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Sviluppo di metodi tecnici, economici e organizzativi per comunità energetiche rinnovabili replicabili, con coinvolgimento degli attori territoriali e rafforzamento delle capacità locali.",
+    "requirements": [
+      "Dottorato in energia e ambiente o discipline affini, o titolo equivalente"
+    ],
+    "dedupeKey": "studio progettazione analisi e implementazione e la replicabilita comunita energetiche rinnovabili|sapienza roma|2027-01-22",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync"
+    ],
+    "updatedAt": "2026-12-27T08:03:44.000Z"
+  },
+  {
     "id": "mur-postdoc-assignments-320982",
     "title": "Ingegneria del software empirica: qualità, evoluzione, architettura, testing e prestazioni dei sistemi software",
     "institution": "Libera Università di Bolzano",

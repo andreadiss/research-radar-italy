@@ -395,3 +395,5 @@ Recupero del commit locale 863090e su main 7fc5ad1. Sei fonti invarianti; 320922
 26/12 — [5 ID unici](copy-delta-2026-12-26.json) Tor Vergata: titoli, SSD, dipartimenti a Roma, attività e scadenze MUR confrontati con PICA e PDF. Retribuzioni art. 1 dei contratti e art. 4 degli incarichi, mai costo ente. 4.363 record precedenti invariati.
 
 26/12 17:00 — [4 nuovi ID UNIMORE](copy-delta-2026-12-26-17.json), MUR browser e PDF ufficiali CDR-2026-017/018/019/020 art.1–3. Importo lordo annuo percipiente, non copertura finanziaria; 24 mesi, 13:00 CET, luogo di lavoro. Tutti i 4.368 record antecedenti invariati, ordinamento preservato.
+
+27/12 — [Tre nuovi ID Sapienza](copy-delta-2026-12-27.json) verificati MUR da browser e PDF ufficiali, 2 postdoc e 1 incarico; 2 retribuzioni lorde annue esatte, 1 omessa per divergenza 29.000 vs 29.162,20. Escluso 322586: art. 3 PDF indica 12/01/2026 anziché 2027, attesa rettifica. Tutti i 4.372 record antecedenti preservati.

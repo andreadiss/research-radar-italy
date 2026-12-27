@@ -299,3 +299,5 @@ GSC Web, Grafico al 10/12 (export 12/12, ritardo 2 giorni allora, 6 oggi, consol
 26/12 — 4.363→4.368, 659→664 aperte. Copy attivo 9/94→10/98 (cambia campione, non il modulo); 88 esposte e 4.186 totali senza copy attivo. 148 PhD, 134 procedura ripetuta, 105 Altro, 4 coppie indistinguibili, non duplicati accertati. Nessun aggiornamento GSC.
 
 26/12 17:00 — candidato 4.368→4.372 ID, 664→668 aperte, 9 novità odierne; copy attivo 10/95, arretrato 85 esposte/4.190 catalogo, 4 invalidazioni. Denominatore identico, cambia campione. Nessun dato GSC nuovo.
+
+27/12 — Base 4.372 ID, 663 aperti rispetto a 668 ieri (5 scadenze trascorse); lotto candidato 4.375 ID/666 aperti, 3 nuove oggi. Copy attivo 10/94→10/91, arretrato esposte 81/catalogo 4.193, 4 invalidazioni; 42 semi, denominatore invariato. PhD baseline 148, 134 procedura ripetuta, 105 Altro. GSC non rinnovato.

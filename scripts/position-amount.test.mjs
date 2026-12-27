@@ -15,6 +15,33 @@ const { positionAmountLabel } = exports;
 const positions = JSON.parse(readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
 const find = (id) => positions.find((row) => row.id === id);
 
+test("27 Dec: Sapienza intake verifies recipient pay only when sources agree, and rejects stale evidence", () => {
+  const additions = requireLib("./generated/editorial-additions.json");
+  for (const [id, pay, duration, pdf] of [
+    ["mur-postdoc-assignments-322578","29.162,20 € lordi annui, in rate mensili","12 mesi","https://trasparenza.uniroma1.it/download/2904837.html"],
+    ["mur-research-assignments-322587","22.500,00 € lordi annui, in rate mensili","24 mesi","https://trasparenza.uniroma1.it/download/2905009.html"],
+    ["mur-postdoc-assignments-322589",null,"12 mesi","https://trasparenza.uniroma1.it/download/2905037.html"],
+  ]) {
+    const raw = find(id);
+    assert.equal(additions[id], "2026-12-27");
+    if (!raw || raw.archivedAt || raw.updatedAt !== "2026-12-27T08:03:44.000Z") continue;
+    assert.equal(raw.publishedAt, "2026-12-23");
+    assert.equal(positionAmountLabel(raw), null);
+    const verified = applyVerifiedPositionEnrichment(raw);
+    assert.equal(verified.verificationUrl, pdf);
+    assert.equal(verified.duration, duration);
+    assert.equal(verifiedDeadlineTime(verified), "23:59");
+    assert.equal(positionAmountLabel(verified), pay);
+    assert.deepEqual(applyVerifiedPositionEnrichment(verified), verified);
+    for (const key of ["sourceUrl", "title", "deadline", "duration", "salaryOrAmount", "summary", "archivedAt", "verificationUrl"]) {
+      const changed = applyVerifiedPositionEnrichment({ ...raw, [key]: "other" });
+      assert.equal(positionAmountLabel(changed), null, key);
+      assert.equal(verifiedDeadlineTime(changed), null, key);
+      assert.equal(positionAmountLabel({ ...verified, [key]: "other" }), null, key);
+    }
+  }
+});
+
 test("26 Dec: Tor Vergata pay, deadline and duration require the exact call", () => {
   const additions = requireLib("./generated/editorial-additions.json");
   for (const [id, code, pay, duration] of [
