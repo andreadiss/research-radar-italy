@@ -433,6 +433,31 @@ test("24 December: verified QA corrections are limited to the exact active call"
   assert.match(applyVerifiedPositionEnrichment(rows.find(row=>row.id==="mur-postdoc-assignments-322075")).summary,/19 incarichi/);
 });
 
+test("27 December: valid Cagliari rectification and Parma contract are specific to their source", async () => {
+  const { verifiedDeadlineTime, matchesVerifiedCall } = await import("../lib/verified-position-enrichments.mjs");
+  const rows = JSON.parse(fs.readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
+  for (const [id, duration, time, url] of [
+    ["mur-doctorates-321300", "3 anni (XLII ciclo)", "17:00", "https://www.conservatoriocagliari.it/ricerca/dottorati.html"],
+    ["mur-research-contracts-322445", "24 mesi", "23:59", "https://www.unipr.it/sites/default/files/2026-12/2026cdr015%20Bando%20di%20selezione-prot.pdf"]
+  ]) {
+    const raw = rows.find(row=>row.id===id);
+    const correct = applyVerifiedPositionEnrichment(raw);
+    assert.ok(matchesVerifiedCall(correct), id);
+    assert.equal(correct.title, raw.title);
+    assert.equal(correct.summary, raw.summary);
+    assert.equal(correct.duration, duration);
+    assert.equal(correct.verificationUrl, url);
+    assert.equal(verifiedDeadlineTime(JSON.parse(JSON.stringify(correct))), time);
+    for (const key of ["title","summary","sourceUrl","deadline","salaryOrAmount","verificationUrl","archivedAt"]) {
+      const changed = {...raw,[key]:"changed"};
+      assert.deepEqual(applyVerifiedPositionEnrichment(changed),changed,key);
+      assert.equal(verifiedDeadlineTime({...correct,[key]:"changed"}),null,key);
+    }
+    if (id.endsWith("321300")) assert.match(correct.requirements.join(" "), /rettifica del 13 dicembre 2026 proroga il pagamento del contributo al 31 dicembre/);
+    if (id.endsWith("322445")) assert.equal(correct.location,"Parma e Trento");
+  }
+});
+
 test("25 December: UniBo 322054 department, title and noon deadline match official notice", async () => {
   const { verifiedDeadlineTime, matchesVerifiedCall } = await import("../lib/verified-position-enrichments.mjs");
   const rows = JSON.parse(fs.readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));

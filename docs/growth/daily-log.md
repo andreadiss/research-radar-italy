@@ -303,3 +303,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 26/12 17:05–17:10 CET osservati fino a realizzazione e audit iniziale. A e B in sola lettura; 4 nuovi verificati/4 candidate, 6 già presenti escluse; 367 test, audit dati 0 errori. PR e ricevuta live da registrare alla verifica. Nessuna modifica guide, workflow o checkpoint.
 
 27/12 — 08:56–09:05 CET osservati fino al registro, priorità disponibilità e qualità; A/B/C sola lettura (tempi paralleli non sommati). 3 nuovi verificati/5 candidati, 1 scadenza conflittuale e 1 ID non confermato esclusi. 368 test e audit dati 0 errori; build/TS/statico e rilascio da verificare. Nessuna modifica alle guide, checkpoint o workflow.
+
+27/12 17:00 — 16:57–17:01 CET osservati fino al registro, A/B/C sola lettura (tempi non sommati). Ripreso 321300 non pubblicato alle 13, candidato 322445 (1/2 candidati, secondo senza ID verificato). Local QA e PR/deploy da completare. #124 già online; nessuna nuova attività prima della verifica del rilascio.

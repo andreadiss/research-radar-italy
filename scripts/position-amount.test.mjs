@@ -291,6 +291,22 @@ test("24 December: only the verified recipient gross annual amount is shown for 
   assert.equal(positionAmountLabel(applyVerifiedPositionEnrichment(find("mur-doctorates-321281"))),null);
 });
 
+test("27 December: individual annual Cagliari scholarship and Parma salary only with matching evidence", () => {
+  for (const [id,label] of [
+    ["mur-doctorates-321300","16.243,00 € annui per posto con borsa, al lordo degli oneri previdenziali a carico del percipiente (rate mensili posticipate)"],
+    ["mur-research-contracts-322445","29.162,20 € lordi annui in rate mensili"]
+  ]) {
+    const raw=find(id), verified=applyVerifiedPositionEnrichment(raw);
+    assert.equal(positionAmountLabel(raw),null,id);
+    assert.equal(positionAmountLabel(verified),label,id);
+    assert.equal(positionAmountLabel(JSON.parse(JSON.stringify(verified))),label,id);
+    for (const key of ["sourceUrl","title","summary","deadline","salaryOrAmount","verificationUrl","archivedAt"]) {
+      assert.equal(positionAmountLabel({...verified,[key]:"changed"}),null,id+" "+key);
+    }
+  }
+  assert.equal(positionAmountLabel(applyVerifiedPositionEnrichment(find("mur-doctorates-321281"))),null);
+});
+
 test("25 December: UniBo 322054 annual gross salary requires the exact university notice", () => {
   const raw=find("mur-postdoc-assignments-322054");
   const verified=applyVerifiedPositionEnrichment(raw);

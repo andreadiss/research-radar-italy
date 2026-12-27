@@ -127252,6 +127252,40 @@
     "updatedAt": "2026-12-26T08:06:40.000Z"
   },
   {
+    "id": "mur-research-contracts-322445",
+    "title": "Sviluppo di soluzioni biosostenibili per la protezione e il consolidamento di manufatti lignocellulosici e litoidi",
+    "institution": "Università di Parma",
+    "department": "Dipartimento di Scienze Chimiche, della Vita e della Sostenibilità Ambientale",
+    "location": "Parma e Trento",
+    "region": "Emilia-Romagna",
+    "positionType": "Contratto di ricerca",
+    "professorRank": "",
+    "discipline": "Matematica, fisica e chimica",
+    "ssd": "CHEM-06/A - Fondamenti chimici delle tecnologie",
+    "gsd": "03/CHEM-06 - FONDAMENTI CHIMICI DELLE TECNOLOGIE",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-07",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-21",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322445",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT/EN",
+    "summary": "Preparazione e caratterizzazione di nanosistemi bioispirati e materiali ibridi per proteggere e consolidare manufatti in legno e pietra; studio di schermi ceramici stampati in 3D con l’Università di Trento.",
+    "requirements": [
+      "Dottorato in Scienze chimiche o titolo equivalente; ammessi anche i candidati all’ultimo anno che conseguano il titolo nei termini dell’art. 2.",
+      "Conoscenza della lingua inglese; consulta il bando per tutti i requisiti."
+    ],
+    "dedupeKey": "sviluppo di soluzioni biosostenibili per la protezione e il consolidamento di manufatti lignocellulosici e litoidi|parma|2027-01-07",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync"
+    ],
+    "updatedAt": "2026-12-27T15:59:26.000Z"
+  },
+  {
     "id": "mur-research-assignments-320883",
     "title": "Mappatura 3D multi-sensore e classificazione di nuvole di punti in ambiente forestale - 2026_IDR_DABC_14",
     "institution": "Politecnico di Milano",

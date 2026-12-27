@@ -299,3 +299,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 26/12 17:00 — Riprendere eventuale verifica Pages prima di altro; 9 ID candidati cumulativi oggi, non duplicare. 322507 resta senza allegato univoco. Prossimo controllo 27/12: sync, esiti, poi routine ordinaria se ripristinato.
 
 27/12 — Priorità verifica Pages del lotto mattutino prima del controllo 13:00; 322586 solo con rettifica ufficiale; 322589 rivalidare importo se risolto conflitto. 322507 resta senza allegato univoco. #114 respinta, #116 non unire. Tre proposte copy ancora esposte e con fingerprint valido (321480, 321811, 322363), non automaticamente pubblicabili. Milestone 12/01 resta Dottorati → fonte → alternative.
+
+27/12 17:00 — Prima verificare il rilascio del lotto candidato 321300/322445. 2026idr035 Parma: fonte ateneo e titolo verificati ma manca ID MUR canonico; riesaminare solo alla prossima sessione utile. Non riaprire #114/#67 né unire #116; milestone 12/01 Dottorati → fonte → alternative.

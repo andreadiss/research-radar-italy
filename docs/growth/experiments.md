@@ -263,3 +263,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 26/12 17:00 — ipotesi intake editoriale temporaneo: 4/4 bandi aperti assenti, criteri di accettazione: collegamento ufficiale puntuale, importo/durata/ora condizionati a evidenza esatta, 9 nuove oggi, 6 in home e 9 in filtro, no alterazioni storico. Nessun A/B.
 
 27/12 — / → /posizioni/ → scheda → PDF: criterio di accettazione 3 nuove in home e filtro, 3 fonti puntuali con titoli ufficiali, 2 importi verificati e 1 omesso, data di scoperta distinta. Nessuna attribuzione SEO, niente A/B.
+
+27/12 17:00 — Criterio di accettazione: 321300 non mostra più 32.486 come borsa, riporta ora, durata e rettifica; 322445 mostra due sedi, importo individuale, fonte e ritorno; home/filtro 4 nuove oggi. Nessun A/B.
