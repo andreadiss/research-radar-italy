@@ -13,6 +13,10 @@ type AmountEvidence = { raw: string; label: string; source: string; verification
 // Official pages checked on 8 December: "Importo annuale" and "Valuta".
 // Null means the official record did not show a complete amount.
 const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined>> = {
+  // Sapienza, 27 Dec: official recipient pay; divergent MUR value omitted.
+  "mur-postdoc-assignments-322578": {"raw":"Da bando ufficiale","label":"29.162,20 € lordi annui, in rate mensili","source":"https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322578","verificationUrl":"https://trasparenza.uniroma1.it/download/2904837.html"},
+  "mur-research-assignments-322587": {"raw":"Da bando ufficiale","label":"22.500,00 € lordi annui, in rate mensili","source":"https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322587","verificationUrl":"https://trasparenza.uniroma1.it/download/2905009.html"},
+  "mur-postdoc-assignments-322589": null,
   // UNIMORE: art. 1 annual gross recipient pay, not institutional funds.
   "mur-research-contracts-322453": {
     "raw": "Da bando ufficiale",

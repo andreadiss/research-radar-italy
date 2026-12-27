@@ -1,0 +1,133 @@
+{
+  "asOf": "2026-12-27T08:03:44.000Z",
+  "previousCommit": "c011bded78d1ba3a3a63601338fb689900110bd7",
+  "previousObservation": "26/12 ore 17:00, #123 (Pages verificata); prima del lotto 27/12 nessun nuovo ID",
+  "lastSuccessfulCheckAt": "2026-12-21T13:06:12.002Z",
+  "previousRelease": {
+    "pr": 123,
+    "merge": "c011bded78d1ba3a3a63601338fb689900110bd7",
+    "pages": 51973895549
+  },
+  "beforeSha256": "69894fb71cfc7862e031376c1ec165144ba21dbb2fe11d22632a465cb40d7063",
+  "afterSha256": "2648631fcf8617e6ab8bf5db2b2bc56b77fdde8b4850b363d9c0261bae4a4df7",
+  "catalog": 4375,
+  "exposed": 91,
+  "exposedReviewed": 10,
+  "home": 6,
+  "homeReviewed": 0,
+  "exposedBacklog": 81,
+  "catalogBacklog": 4193,
+  "invalidatedReviews": 4,
+  "open": 666,
+  "method": "42 semi: 6 home per data scoperta, prime 8 per 5 landing, fino a 3 correlate. Conteggi del modulo copy attivo, non dell'intake editoriale. Delta su main osservato, 3 ID nuovi verificati MUR browser e ateneo. Pubblicazione da verificare.",
+  "newIds": [
+    {
+      "id": "mur-postdoc-assignments-322578",
+      "firstSeen": "2026-12-27T08:03:44.000Z",
+      "fingerprint": "fd0517cc03ba3ef057d351d43406fe3d930f7d319be7c61f9a11f7ce7bed41ea",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322578",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322578",
+      "editorialReview": "revisionata, dati e descrizione verificati; nessuna attivazione modulo copy",
+      "original": "Analisi integrata e correzione genetica delle disfunzioni immunitarie nell'agammaglobulinemia legata al cromosoma X (XLA)",
+      "summary": "Studio del ruolo di BTK nella maturazione e funzione delle cellule NK in pazienti con XLA, mediante sequenziamento dell’RNA a singola cellula e modelli murini.",
+      "evidence": {
+        "officialPdf": "https://trasparenza.uniroma1.it/download/2904837.html",
+        "officialPage": "https://trasparenza.uniroma1.it/page/75/details/40534/incarico-post-doc-ssd-meds-02a-prin2026_ls6_cup-b53c26007190006-responsabile-scientifico-sciume-codice-ipd_8_2026_prin26gs.html",
+        "callCode": "IPD 8_2026_PRIN26GS",
+        "article": "Art. 1–3 e trattamento economico",
+        "grossAnnualEuro": "29.162,20",
+        "duration": "12 mesi",
+        "deadline": "2027-01-22 23:59 Europe/Rome",
+        "location": "Roma",
+        "ssd": "MEDS-02/A - Patologia generale"
+      },
+      "release": "candidate pending PR/deploy"
+    },
+    {
+      "id": "mur-research-assignments-322587",
+      "firstSeen": "2026-12-27T08:03:44.000Z",
+      "fingerprint": "5a8183c4afa7ed5a01e399f18f97433b9f19be8b21c51d3506f2267f518c6205",
+      "priority": 1,
+      "surfaces": [
+        "home"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-assignments-322587",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322587",
+      "editorialReview": "revisionata, dati e descrizione verificati; nessuna attivazione modulo copy",
+      "original": "Sviluppo, modellazione e ottimizzazione di sistemi energetici integrati multivettore",
+      "summary": "Analisi tecnico-economica di sistemi energetici con fonti rinnovabili, tecnologie Power-to-X, combustibili sintetici e accumulo, per studiarne flessibilità ed efficienza.",
+      "evidence": {
+        "officialPdf": "https://trasparenza.uniroma1.it/download/2905009.html",
+        "officialPage": "https://trasparenza.uniroma1.it/page/75/details/40539/bando-incarico-di-ricerca-642026-rep-3102026-prot-23642026.html",
+        "callCode": "IDR 64/2026 rep. 310/2026 prot. 2364/2026",
+        "article": "Art. 1–3 e trattamento economico",
+        "grossAnnualEuro": "22.500,00",
+        "duration": "24 mesi",
+        "deadline": "2027-01-22 23:59 Europe/Rome",
+        "location": "Roma",
+        "ssd": "IIND-07/B - Fisica tecnica ambientale"
+      },
+      "release": "candidate pending PR/deploy"
+    },
+    {
+      "id": "mur-postdoc-assignments-322589",
+      "firstSeen": "2026-12-27T08:03:44.000Z",
+      "fingerprint": "cbb1e96615bae955b7fa5aa071c5c46c6c97bcaf069ebdfdfe584354788250c4",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/postdoc"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322589",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322589",
+      "editorialReview": "revisionata, dati e descrizione verificati; nessuna attivazione modulo copy",
+      "original": "studio, progettazione, analisi e implementazione e la replicabilità delle comunità energetiche rinnovabili.",
+      "summary": "Sviluppo di metodi tecnici, economici e organizzativi per comunità energetiche rinnovabili replicabili, con coinvolgimento degli attori territoriali e rafforzamento delle capacità locali.",
+      "evidence": {
+        "officialPdf": "https://trasparenza.uniroma1.it/download/2905037.html",
+        "officialPage": "https://trasparenza.uniroma1.it/page/5/details/40541/bando-incarico-post-doc-652026-rep-3112026-prot-23652026.html",
+        "callCode": "IPD 65/2026 rep. 311 prot. 2365",
+        "article": "Art. 1–3 e trattamento economico",
+        "grossAnnualEuro": null,
+        "duration": "12 mesi",
+        "deadline": "2027-01-22 23:59 Europe/Rome",
+        "location": "Roma",
+        "ssd": "IIND-07/B - Fisica tecnica ambientale",
+        "limit": "MUR 29.000 EUR annui, PDF art.12 29.162,20 EUR lordi annui: omesso per divergenza"
+      },
+      "release": "candidate pending PR/deploy"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "mur-postdoc-assignments-322586",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322586",
+      "officialPage": "https://trasparenza.uniroma1.it/page/5/details/40545/bando-ipd_dst_dsa_gmm-412026-prot-4910-rep-486-del-23122026-titolo-studio-tecnologico-e-documentazione-delle-miniere-preistoriche-del-gargano-e-dei-manufatti-litici-connessi-.html",
+      "officialPdf": "https://trasparenza.uniroma1.it/download/2905060.html",
+      "reason": "Art.3 PDF p.4 indica 12 gennaio 2026 ore 09:30, conflitto con pubblicazione 23/12/2026 e scadenza MUR/albo 12/01/2027. Attendere rettifica/chiarimento ufficiale."
+    },
+    {
+      "call": "CDR 2/2026 Il disabitato di Roma lungo il G.R.A.",
+      "reason": "ID canonico e PDF non confermati; non inserito"
+    }
+  ],
+  "reconciledPriorProposals": {
+    "stillExposedAndMatching": [
+      "321480",
+      "321811",
+      "322363"
+    ],
+    "status": "non attivate; da rivalidare; blocco upload storico invariato"
+  }
+}

@@ -272,3 +272,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 26/12 — Sync 51783399691 fallito, checkpoint 21/12 13:06:12 UTC. Continuare temporaneamente campione browser: impatto alto (5 bandi assenti), confidenza alta (MUR + ateneo), sforzo medio, rischio basso. Nessun cambio pipeline. Inserimento 26/12 distinto da pubblicazione 23/12.
 
 26/12 17:00 — sync 51942620769 fallito alle 12:41 CET; ultimo integrale 21/12 13:06 UTC; Pages 51955530891 riuscito su main #122. Decisione continuare intake temporaneo (I alto/C alta/E medio/R basso); nessun dato ricostruito dal budget ente. CDR-2026-016 diverso da -018; nessuna fusione.
+
+27/12 — Continuare intake temporaneo: I alto/C alta sui tre ID concordanti/E medio/R basso. Full sync 51942620769 fallito (checkpoint 21/12 13:06 UTC), #123 main c011bde Pages 51973895549 verificata. Non dedurre scadenza da probabile refuso, non pubblicare cifra in conflitto. Nessun cambio pipeline.

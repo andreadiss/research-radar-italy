@@ -297,3 +297,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 26/12 — Prima controllare sync e Pages. Se ancora fermo, prossimo lotto ≤5 esclusi i 10 ID del 25–26. Verificare CTA++ / CTA+ 322507 con allegato Poliba prima di correggere. #116 sovrapposta alla correzione già online; non unire. #114 respinta.
 
 26/12 17:00 — Riprendere eventuale verifica Pages prima di altro; 9 ID candidati cumulativi oggi, non duplicare. 322507 resta senza allegato univoco. Prossimo controllo 27/12: sync, esiti, poi routine ordinaria se ripristinato.
+
+27/12 — Priorità verifica Pages del lotto mattutino prima del controllo 13:00; 322586 solo con rettifica ufficiale; 322589 rivalidare importo se risolto conflitto. 322507 resta senza allegato univoco. #114 respinta, #116 non unire. Tre proposte copy ancora esposte e con fingerprint valido (321480, 321811, 322363), non automaticamente pubblicabili. Milestone 12/01 resta Dottorati → fonte → alternative.
