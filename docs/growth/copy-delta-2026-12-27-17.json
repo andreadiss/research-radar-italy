@@ -1,0 +1,103 @@
+{
+  "asOf": "2026-12-27T16:01:00Z",
+  "previousCommit": "7de8ccd303ef67bf8c151ec4909e3687d3a5efe8",
+  "previousObservation": "27/12 mattina, #124; controllo 13:00 senza pubblicazione osservata",
+  "lastSuccessfulCheckAt": "2026-12-21T13:06:12.002Z",
+  "previousRelease": {
+    "pr": 124,
+    "merge": "7de8ccd303ef67bf8c151ec4909e3687d3a5efe8",
+    "pages": 52079471102,
+    "subsequentPages": 52118366207
+  },
+  "beforeSha256": "2648631fcf8617e6ab8bf5db2b2bc56b77fdde8b4850b363d9c0261bae4a4df7",
+  "afterSha256": "9d4b82d177089436d76880e61c5e97f19ce3a9e4cdeda39c1c38087766a4e24c",
+  "catalog": 4376,
+  "exposed": 87,
+  "exposedReviewed": 10,
+  "home": 6,
+  "homeReviewed": 0,
+  "exposedBacklog": 77,
+  "catalogBacklog": 4194,
+  "invalidatedReviews": 4,
+  "open": 667,
+  "method": "Unione deduplicata 6 home, prime 8 per 5 landing, fino a 3 correlate per seme (41 semi). Copy attivo distinto da dati verificati. 1 candidato nuovo, 1 correzione di fatto non nuovo ID. Fonte MUR da browser osservata alle 13, ateneo riconfermato nel controllo 17.",
+  "newIds": [
+    {
+      "id": "mur-research-contracts-322445",
+      "firstSeen": "2026-12-27T16:01:00.000Z",
+      "fingerprint": "a905ad7fa4cf85b3fb2013cb10fa3ccb3cc17ec3dce46a467ee9bdbf9377f46f",
+      "priority": 1,
+      "surfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322445",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322445",
+      "editorialReview": "revisionata, dati e descrizione verificati; nessuna attivazione modulo copy",
+      "original": "Sviluppo di soluzioni biosostenibili per la protezione e il consolidamento di manufatti lignocellulosici e litoidi",
+      "summary": "Preparazione e caratterizzazione di nanosistemi bioispirati e materiali ibridi per proteggere e consolidare manufatti in legno e pietra; studio di schermi ceramici stampati in 3D con l’Università di Trento.",
+      "evidence": {
+        "officialPdf": "https://www.unipr.it/sites/default/files/2026-12/2026cdr015%20Bando%20di%20selezione-prot.pdf",
+        "officialPage": "https://www.unipr.it/bandi/selezione-pubblica-n-1-contratto-di-ricercatd-24-mesicall-selection-n-1-fixed-term-24-8",
+        "callCode": "2026cdr015",
+        "article": "Artt. 1–3 e 11",
+        "grossAnnualEuro": "29.162,20",
+        "excludedCost": "40.824,17 annui ente; 81.648,34 totale",
+        "duration": "24 mesi",
+        "deadline": "2027-01-07 23:59 Europe/Rome",
+        "location": "Parma e Trento (regione del contraente Parma; filtro non multiregione)",
+        "ssd": "CHEM-06/A - Fondamenti chimici delle tecnologie"
+      },
+      "release": "candidate pending PR/deploy"
+    }
+  ],
+  "cards": [
+    {
+      "id": "mur-doctorates-321300",
+      "firstSeen": "2026-12-27T16:01:00.000Z",
+      "fingerprint": "11cc6466cd7bfd38937ceaaa598127b7730969a26a61c40eac544f4de18b7a36",
+      "priority": 2,
+      "surfaces": [
+        "related:mur-doctorates-322364"
+      ],
+      "status": "pubblicata",
+      "reason": "baseline-or-backlog",
+      "originalRef": "lib/generated/mur-positions.json#mur-doctorates-321300",
+      "sourceUrl": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321300",
+      "reviewRef": "lib/position-card-copy.mjs#mur-doctorates-321300",
+      "publication": {
+        "pr": 95,
+        "verifiedOn": "2026-12-05",
+        "evidence": "https://github.com/andreadiss/research-radar-italy/actions/runs/47299530961"
+      },
+      "editorialReview": "correzione fattuale e fonte, nessun cambio al copy pubblicato",
+      "original": {
+        "amount": "32.486",
+        "deadline": "31 dicembre 2026 senza ora",
+        "duration": "Da bando ufficiale"
+      },
+      "proposal": {
+        "amount": "16.243,00 € annui per posto con borsa, lordo oneri previdenziali a carico percipiente",
+        "deadline": "31 dicembre 2026 ore 17:00 CET, ricevuta contributo da allegare",
+        "duration": "3 anni",
+        "source": "https://www.conservatoriocagliari.it/ricerca/dottorati.html"
+      },
+      "evidence": {
+        "officialPdf": "https://www.conservatoriocagliari.it/download/p1k8prl3da1e0m1gmh1jl9jevl263.pdf",
+        "rectification": "https://www.conservatoriocagliari.it/download/p1k9ndfk2ik8gl4s1otq1k7m1iv47.pdf",
+        "article": "Bando art.1,3,7; rettifica prot.4754 13/12 artt.1,3",
+        "limits": "2 posti con borsa, 1 senza; importo individuale esplicito, non divisione del valore MUR. Pagamento 31/12, PEC ore17:00, nessuna ulteriore rettifica emersa in albo e pagina dottorati."
+      },
+      "release": "candidate pending PR/deploy"
+    }
+  ],
+  "excluded": [
+    {
+      "candidate": "Parma 2026idr035",
+      "official": "https://www.unipr.it/bandi/selezione-pubblica-n-1-incarico-di-ricerca-td-12-mesicall-selection-n-1-fixed-term-12-4",
+      "reason": "ID MUR non confermato, timeout browser alle 17; nessuna aggiunta"
+    }
+  ]
+}

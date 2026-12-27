@@ -13,6 +13,9 @@ type AmountEvidence = { raw: string; label: string; source: string; verification
 // Official pages checked on 8 December: "Importo annuale" and "Valuta".
 // Null means the official record did not show a complete amount.
 const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined>> = {
+  // 27 December: independently verified annual recipient amounts, not institutional allocations.
+  "mur-research-contracts-322445": {"raw":"Da bando ufficiale","label":"29.162,20 € lordi annui in rate mensili","source":"https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322445","verificationUrl":"https://www.unipr.it/sites/default/files/2026-12/2026cdr015%20Bando%20di%20selezione-prot.pdf"},
+  "mur-doctorates-321300": {"raw":"32.486","label":"16.243,00 € annui per posto con borsa, al lordo degli oneri previdenziali a carico del percipiente (rate mensili posticipate)","source":"https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321300","verificationUrl":"https://www.conservatoriocagliari.it/ricerca/dottorati.html"},
   // Sapienza, 27 Dec: official recipient pay; divergent MUR value omitted.
   "mur-postdoc-assignments-322578": {"raw":"Da bando ufficiale","label":"29.162,20 € lordi annui, in rate mensili","source":"https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322578","verificationUrl":"https://trasparenza.uniroma1.it/download/2904837.html"},
   "mur-research-assignments-322587": {"raw":"Da bando ufficiale","label":"22.500,00 € lordi annui, in rate mensili","source":"https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322587","verificationUrl":"https://trasparenza.uniroma1.it/download/2905009.html"},
