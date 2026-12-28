@@ -125,9 +125,9 @@ export default function PositionDetail({ params }: { params: { id: string } }) {
       <SiteTopbar />
 
       <section className="detail-shell">
-        <Link className="back-link" href="/posizioni">
+        <Link className="back-link" href={position.positionType === "PhD" ? "/posizioni/?type=PhD" : "/posizioni"}>
           <ArrowLeft size={17} />
-          Torna alle posizioni aperte
+          {position.positionType === "PhD" ? "Vedi altri dottorati aperti" : "Torna alle posizioni aperte"}
         </Link>
         <article className="detail-card">
           {!active ? <p role="status"><strong>Opportunità archiviata.</strong> La scadenza è trascorsa oppure il bando non compare più nell'ultima raccolta della fonte. Verifica eventuali aggiornamenti sulla fonte ufficiale.</p> : null}

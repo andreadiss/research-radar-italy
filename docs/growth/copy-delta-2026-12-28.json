@@ -1,0 +1,28 @@
+{
+  "asOf": "2026-12-28T08:08:00Z",
+  "previousCommit": "bf998a15b84d744213fcd2ff9dfc21261318a08c",
+  "previousRelease": {"pr": 125, "pages": 52135040934, "verifiedLive": true},
+  "lastSuccessfulCheckAt": "2026-12-21T13:06:12.002Z",
+  "beforeSha256": "9d4b82d177089436d76880e61c5e97f19ce3a9e4cdeda39c1c38087766a4e24c",
+  "afterSha256": "9d4b82d177089436d76880e61c5e97f19ce3a9e4cdeda39c1c38087766a4e24c",
+  "catalog": 4376,
+  "open": 646,
+  "exposed": 87,
+  "exposedReviewed": 8,
+  "exposedExplicitPublicationRegistry": 4,
+  "exposedBacklog": 79,
+  "catalogBacklog": 4194,
+  "home": 6,
+  "homeReviewed": 0,
+  "invalidatedReviews": 4,
+  "newIds": [],
+  "changedFingerprints": [],
+  "cards": [],
+  "method": "Unione deduplicata 6 home, prime 8 per 5 landing e fino a 3 correlate per seme; 41 semi. Catalogo identico a #125. Nessuna nuova pubblicazione copy. Review matching distinta da registro esplicito, non indice di qualità a cinque criteri.",
+  "excluded": [
+    {"callCode": "2026idr034", "source": "https://www.unipr.it/bandi/selezione-pubblica-n-1-incarico-di-ricercatd-12-mesicall-selection-n-1-fixed-term-12-11", "reason": "Ateneo conferma apertura e pubblicazione MUR 22/12; ID canonico non verificabile, browser MUR timeout"},
+    {"callCode": "2026idr035", "source": "https://www.unipr.it/bandi/selezione-pubblica-n-1-incarico-di-ricerca-td-12-mesicall-selection-n-1-fixed-term-12-4", "reason": "ID canonico MUR non verificabile"}
+  ],
+  "blockedExistingProposals": ["mur-research-contracts-321811", "mur-doctorates-322363"],
+  "release": "UX only, pending verification; no position data publication"
+}

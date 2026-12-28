@@ -276,3 +276,5 @@ Recuperato lotto 26, preservati registri e snapshot; nuovo snapshot del 27 regis
 27/12 — Continuare intake temporaneo: I alto/C alta sui tre ID concordanti/E medio/R basso. Full sync 51942620769 fallito (checkpoint 21/12 13:06 UTC), #123 main c011bde Pages 51973895549 verificata. Non dedurre scadenza da probabile refuso, non pubblicare cifra in conflitto. Nessun cambio pipeline.
 
 27/12 17:00 — Sync MUR 52103964989 fallito, checkpoint invariato; Pages 52118366207 successo su main #124. I alto/C alta/E medio/R basso per correzione scadenza/importo e intaking 322445 con fonti specifiche. Non inferire ID 2026idr035. Nessuna modifica workflow, badge, archivio, pipeline o guide.
+
+28/12 — Continuare intake temporaneo: sync 52103964989 fallito, checkpoint 21/12 13:06 UTC; #125 su bf998a15b84d744213fcd2ff9dfc21261318a08c, Pages 52135040934 successo. Browser MUR timeout, nessuna verifica ID per 2026idr034/035 (ateneo Parma). Nessun inserimento; tempo residuo alla milestone ritorno PhD, rimuovendo un passaggio osservato senza modificare filtri o navigazione strutturale. Copy module non ritentato; ordinaria ripartizione ripristinata dal 27/12.

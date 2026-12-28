@@ -296,6 +296,11 @@ for record in records:
     page = pages.get(route)
     if page is None or not page.back_links or page.back_links[-1] != target:
         errors.append(f"Incorrect final category link: {route} -> expected {target}")
+    # PhD readers can resume comparison without choosing a type again; other
+    # positions retain the existing unfiltered return, including archived ones.
+    first_target = "/posizioni/?type=PhD" if record["positionType"] == "PhD" else "/posizioni/"
+    if page is None or not page.back_links or page.back_links[0] != first_target:
+        errors.append(f"Incorrect first comparison link: {route} -> expected {first_target}")
     if target not in pages:
         errors.append(f"Category link target has no exported HTML: {target}")
     category_counts["category" if record["positionType"] in category_paths else "directory_fallback"] += 1
