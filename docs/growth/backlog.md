@@ -301,3 +301,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 27/12 — Priorità verifica Pages del lotto mattutino prima del controllo 13:00; 322586 solo con rettifica ufficiale; 322589 rivalidare importo se risolto conflitto. 322507 resta senza allegato univoco. #114 respinta, #116 non unire. Tre proposte copy ancora esposte e con fingerprint valido (321480, 321811, 322363), non automaticamente pubblicabili. Milestone 12/01 resta Dottorati → fonte → alternative.
 
 27/12 17:00 — Prima verificare il rilascio del lotto candidato 321300/322445. 2026idr035 Parma: fonte ateneo e titolo verificati ma manca ID MUR canonico; riesaminare solo alla prossima sessione utile. Non riaprire #114/#67 né unire #116; milestone 12/01 Dottorati → fonte → alternative.
+
+28/12 — I/C/E/R 8/9/2/2: /positions/mur-doctorates-322364/ → /posizioni/?type=PhD; un passaggio invece di due per riprendere il confronto da dettaglio, anche scaduto. Misurare routing e risultati visibili senza cambiare selezione o ordinamento. Parma 2026idr034/035 restano esclusi finché manca ID canonico; #114 respinta. Prossimo: verificare rilasci e intake, poi lacune PhD specifiche.
