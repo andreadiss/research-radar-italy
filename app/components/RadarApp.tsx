@@ -19,7 +19,7 @@ import { positionTypes } from "@/lib/filters";
 import { grants } from "@/lib/grants";
 import { positions } from "@/lib/positions";
 import editorialAdditions from "@/lib/generated/editorial-additions.json";
-import { isNewPosition, positionDiscoveryDate } from "@/lib/position-freshness.mjs";
+import { isNewPosition, positionDiscoveryDate, positionFreshnessLabel } from "@/lib/position-freshness.mjs";
 import { positionTitleContext } from "@/lib/position-title-context.mjs";
 import { positionCardPresentation } from "@/lib/position-card-copy.mjs";
 import { deadlineClass, deadlineLabel, daysUntil } from "@/lib/deadline-status.mjs";
@@ -199,10 +199,11 @@ export function RadarApp({ initialIntent = "home" }: { initialIntent?: Intent } 
           <div className="home-recent-grid">
             {recentPositions.map((position) => {
               const presentation = positionCardPresentation(position);
+              const freshnessLabel = positionFreshnessLabel(position, today, editorialAdditions);
               return (
               <Link className="home-recent-card" href={`/positions/${position.id}` as Route} key={position.id}>
                 <div className="badges"><span className="badge type">{position.positionType}</span>
-                  {isNewPosition(position, today, editorialAdditions) ? <span className="badge">{isToday(position.publishedAt, today) ? "Nuova oggi" : "Aggiunta oggi"}</span> : null}</div>
+                  {freshnessLabel ? <span className="badge">{freshnessLabel}</span> : null}</div>
                 <h3>{positionTitles.get(position.id) ?? position.title}</h3>
                 <p className="home-recent-summary">{presentation.summary}</p>
                 <p>{position.institution}</p>
@@ -341,12 +342,13 @@ export function RadarApp({ initialIntent = "home" }: { initialIntent?: Intent } 
             <div className="jobs-list">
               {filtered.map((position) => {
                 const { topic, summary: previewSummary } = positionCardPresentation(position);
+                const freshnessLabel = positionFreshnessLabel(position, today, editorialAdditions);
                 return (
                   <article className="job-card" key={position.id}>
                   <div className="job-card-top">
                     <div className="badges">
                       <span className="badge type">{position.positionType}</span>
-                      {isNewPosition(position, today, editorialAdditions) ? <span className="badge">{isToday(position.publishedAt, today) ? "Nuova oggi" : "Aggiunta oggi"}</span> : null}
+                      {freshnessLabel ? <span className="badge">{freshnessLabel}</span> : null}
                     </div>
                     <div className="card-side-actions">
                       <span className={deadlineClass(position.deadline, today)}>
