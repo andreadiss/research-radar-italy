@@ -307,3 +307,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 27/12 17:00 — 16:57–17:01 CET osservati fino al registro, A/B/C sola lettura (tempi non sommati). Ripreso 321300 non pubblicato alle 13, candidato 322445 (1/2 candidati, secondo senza ID verificato). Local QA e PR/deploy da completare. #124 già online; nessuna nuova attività prima della verifica del rilascio.
 
 28/12 — 09:04–09:08 CET osservati fino alla scelta/implementazione; A/B sola lettura, C per QA. Due candidati Parma senza ID canonico, 0 inseriti e 0 attivazioni copy. Percorso Dottorati→322364→ritorno: 2 click per ritrovare risultati; candidato 1 click. QA, PR e Pages da verificare. Fonte e dati immutati.
+
+28/12 — Intervento ad hoc richiesto da Andrea, distinto dalla routine. 117 test operativi + 233 editoriali, typecheck, build 4439 pagine, audit dati 0 errori, audit statico 0 link rotti, QA browser a 360/390/1280 passati. Nessun nuovo bando, copy o modifica dati. PR/deploy da verificare; cadenza invariata.

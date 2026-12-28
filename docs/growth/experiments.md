@@ -267,3 +267,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 27/12 17:00 — Criterio di accettazione: 321300 non mostra più 32.486 come borsa, riporta ora, durata e rettifica; 322445 mostra due sedi, importo individuale, fonte e ritorno; home/filtro 4 nuove oggi. Nessun A/B.
 
 28/12 — Ipotesi: un ritorno superiore esplicitamente contestuale a PhD riduce la navigazione da 2 click a 1 per trovare alternative. Gate: primi link di tutti i dettagli in export, PhD attivo e scaduto senza correlate, test 360/390/1280, tastiera e assenza overflow; altre tipologie e link finale invariati. Nessun A/B o tracking; non equivale a prova con utenti.
+
+28/12 — Ipotesi: un'etichetta di novità visibile per tre date consecutive aiuta chi visita a giorni alterni senza alterare la metrica giornaliera. Gate passati su Chromium 360/390/1280: 13/13, 5/5 negativi, home 6/6, contatore/chip giornalieri zero, nessun overflow; test unitari su futuro, anno, DST e aggiornamento record. Nessun A/B o tracking.

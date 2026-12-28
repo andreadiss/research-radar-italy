@@ -305,3 +305,5 @@ GSC Web, Grafico al 10/12 (export 12/12, ritardo 2 giorni allora, 6 oggi, consol
 27/12 17:00 — Base verificata 4375 ID/666 aperti; candidato 4376/667, 4 inserimenti odierni cumulativi. Copy 10/91→10/87, arretrato esposte 77/catalogo 4194, invalidazioni 4, 41 semi (stessa definizione, diverso campione); 1 correzione dati, 1 nuovo ID, 0 attivazioni copy. GSC non rinnovato.
 
 28/12 — 4376 ID (hash identico a #125), 646 aperti contro 667 ieri, 21 scadenze; nessun nuovo ID o fingerprint mutato. 8/87 review attive (4 esplicitamente marcate pubblicate nel registro), arretrato esposte 79/catalogo 4194, 4 invalidazioni; home 0/6 attive, 41 semi. PhD 148 attivi, 134 procedura ripetuta, 105 Altro e 4 coppie indistinguibili (non duplicati accertati). GSC invariato, nessuna attribuzione.
+
+28/12 — Controllo badge: 13/18 aggiunte editoriali nei tre giorni di calendario (9 del 26, 4 del 27; 5 del 25 fuori finestra), 13/13 etichette recenti nella lista QA, 6/6 home, 0 nuove oggi. Solo etichetta, 4376 record e registro aggiunte immutati; non è una misura utenti o traffico.

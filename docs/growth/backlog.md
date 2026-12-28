@@ -303,3 +303,5 @@ Priorità di oggi: chiudere il lotto del 26 prima di nuove modifiche. Impact 8, 
 27/12 17:00 — Prima verificare il rilascio del lotto candidato 321300/322445. 2026idr035 Parma: fonte ateneo e titolo verificati ma manca ID MUR canonico; riesaminare solo alla prossima sessione utile. Non riaprire #114/#67 né unire #116; milestone 12/01 Dottorati → fonte → alternative.
 
 28/12 — I/C/E/R 8/9/2/2: /positions/mur-doctorates-322364/ → /posizioni/?type=PhD; un passaggio invece di due per riprendere il confronto da dettaglio, anche scaduto. Misurare routing e risultati visibili senza cambiare selezione o ordinamento. Parma 2026idr034/035 restano esclusi finché manca ID canonico; #114 respinta. Prossimo: verificare rilasci e intake, poi lacune PhD specifiche.
+
+28/12 — Badge recente approvato da Andrea; priorità I/C/E/R 8/9/2/2 (home e lista); baseline nessun badge per 13 aggiunte del 26–27/12 il 28/12; accettazione 13/13 in lista, 5/5 del 25 escluse dal badge, zero conteggi odierni. Verificare ricevuta Pages e smoke dopo merge. Nessun cambio alla cadenza intake e alla milestone 12/01.
