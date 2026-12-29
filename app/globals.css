@@ -352,6 +352,16 @@ select {
   top: 12px;
 }
 
+.position-freshness-summary {
+  animation: none;
+  display: inline-block;
+  line-height: 1.25;
+  margin-top: 7px;
+  max-width: 100%;
+  position: static;
+  white-space: normal;
+}
+
 @keyframes freshPulse {
   0%,
   100% {
