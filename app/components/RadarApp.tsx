@@ -19,7 +19,7 @@ import { positionTypes } from "@/lib/filters";
 import { grants } from "@/lib/grants";
 import { positions } from "@/lib/positions";
 import editorialAdditions from "@/lib/generated/editorial-additions.json";
-import { isNewPosition, positionDiscoveryDate, positionFreshnessLabel } from "@/lib/position-freshness.mjs";
+import { isNewPosition, positionDiscoveryDate, positionFreshnessLabel, positionFreshnessSummary } from "@/lib/position-freshness.mjs";
 import { positionTitleContext } from "@/lib/position-title-context.mjs";
 import { positionCardPresentation } from "@/lib/position-card-copy.mjs";
 import { deadlineClass, deadlineLabel, daysUntil } from "@/lib/deadline-status.mjs";
@@ -111,7 +111,10 @@ export function RadarApp({ initialIntent = "home" }: { initialIntent?: Intent } 
     sortOrder
   );
   const closingSoon = filtered.filter((position) => daysUntil(position.deadline, today) <= 14).length;
-  const newPositionsToday = intentPositions.filter((position) => isNewPosition(position, today, editorialAdditions)).length;
+  const { homeLabel: homeFreshnessLabel } = useMemo(
+    () => positionFreshnessSummary(intentPositions, today, editorialAdditions),
+    [intentPositions, today]
+  );
   const newGrantsToday = visibleGrants.filter((grant) => grant.firstSeenAt && isToday(grant.firstSeenAt, today)).length;
   const canShowPositionResults =
     selectedValues(searchParams.type).length > 0 ||
@@ -145,8 +148,8 @@ export function RadarApp({ initialIntent = "home" }: { initialIntent?: Intent } 
                 <span>
                   <strong>Posizioni aperte</strong>
                   <small>Dottorati, RTT, postdoc, professori e contratti</small>
+                  {homeFreshnessLabel ? <span className="fresh-badge position-freshness-summary">{homeFreshnessLabel}</span> : null}
                 </span>
-                {newPositionsToday > 0 ? <span className="fresh-badge">{newPositionsToday} nuove oggi</span> : null}
                 <em>{openPositions.length}</em>
               </TrackedLink>
               <TrackedLink
