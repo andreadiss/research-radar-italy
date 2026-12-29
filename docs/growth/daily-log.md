@@ -309,3 +309,5 @@ Bilancio settimanale 18 novembre: #81–85, 37 revisioni pubblicate con ricevute
 28/12 — 09:04–09:08 CET osservati fino alla scelta/implementazione; A/B sola lettura, C per QA. Due candidati Parma senza ID canonico, 0 inseriti e 0 attivazioni copy. Percorso Dottorati→322364→ritorno: 2 click per ritrovare risultati; candidato 1 click. QA, PR e Pages da verificare. Fonte e dati immutati.
 
 28/12 — Intervento ad hoc richiesto da Andrea, distinto dalla routine. 117 test operativi + 233 editoriali, typecheck, build 4439 pagine, audit dati 0 errori, audit statico 0 link rotti, QA browser a 360/390/1280 passati. Nessun nuovo bando, copy o modifica dati. PR/deploy da verificare; cadenza invariata.
+
+29/12 — 09:02 CET avvio sessione, 08:08 UTC osservati fino ai controlli puntuali; A/B/C sola lettura. Main 55a7d83, nessun nuovo inserimento, 2 schede revisionate per correzioni fattuali, 0 copy attivati. [Registro](copy-delta-2026-12-29.json), test parità eseguiti in JS; PR e suite completa da verificare. Nessuna modifica cadenza.

@@ -269,3 +269,5 @@ Nessun A/B. Rieseguire test, build e audit sulle fonti correnti; i testi non pi�
 28/12 — Ipotesi: un ritorno superiore esplicitamente contestuale a PhD riduce la navigazione da 2 click a 1 per trovare alternative. Gate: primi link di tutti i dettagli in export, PhD attivo e scaduto senza correlate, test 360/390/1280, tastiera e assenza overflow; altre tipologie e link finale invariati. Nessun A/B o tracking; non equivale a prova con utenti.
 
 28/12 — Ipotesi: un'etichetta di novità visibile per tre date consecutive aiuta chi visita a giorni alterni senza alterare la metrica giornaliera. Gate passati su Chromium 360/390/1280: 13/13, 5/5 negativi, home 6/6, contatore/chip giornalieri zero, nessun overflow; test unitari su futuro, anno, DST e aggiornamento record. Nessun A/B o tracking.
+
+29/12 — Ipotesi: orario documentato e link all'ateneo riducono il rischio di perdere una scadenza. Nessun A/B o tracking. Eseguiti controlli JS su 4376 record, 2/2 orari, casi negativi di 10 campi su entrambe, 1/1 importo condizionato e 10 negativi. Test Node aggiunti; TypeScript/build/statico/QA candidato ancora da eseguire prima di merge.
