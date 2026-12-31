@@ -480,3 +480,38 @@ test("25 December: UniBo 322054 department, title and noon deadline match offici
   assert.equal(applyVerifiedPositionEnrichment(adjacent).id,adjacent.id);
   assert.notEqual(applyVerifiedPositionEnrichment(adjacent).verificationUrl,c.verificationUrl);
 });
+
+test("29 December: UniBo DISI calls preserve source text and expose the exact noon deadline", async () => {
+  const { verifiedDeadlineTime, matchesVerifiedCall } = await import("../lib/verified-position-enrichments.mjs");
+  const rows = JSON.parse(fs.readFileSync(new URL("../lib/generated/mur-positions.json", import.meta.url)));
+  for (const [id, url, duration] of [
+  [
+    "mur-research-contracts-322160",
+    "https://bandi.unibo.it/s/apos7/procedura-di-valutazione-comparativa-per-titoli-e-colloquio-per-il-conferimento-di-n-1-contratto-di-ricerca-presso-il-dipartimento-di-informatica-scienza-e-ingegneria-ssd-iinf-05-a-gsd-09-iinf-05-cod-pica-contratti2026-64",
+    "24 mesi"
+  ],
+  [
+    "mur-postdoc-assignments-322047",
+    "https://bandi.unibo.it/s/apos7/procedura-di-valutazione-comparativa-per-titoli-e-colloquio-per-il-conferimento-di-n-1-incarico-post-doc-presso-il-dipartimento-di-informatica-scienza-e-ingegneria-ssd-iinf-05-a-gsd-09-iinf-05-cod-pica-incarichipd2026-94",
+    "12 mesi"
+  ]
+]) {
+    const raw = rows.find(row=>row.id===id);
+    assert.ok(raw, id);
+    const correct = applyVerifiedPositionEnrichment(raw);
+    assert.ok(matchesVerifiedCall(correct), id);
+    assert.equal(correct.title, raw.title);
+    assert.equal(correct.summary, raw.summary);
+    assert.equal(correct.sourceUrl, raw.sourceUrl);
+    assert.equal(correct.deadline, raw.deadline);
+    assert.equal(correct.duration, duration);
+    assert.equal(correct.verificationUrl, url);
+    assert.equal(correct.department, "Dipartimento di Informatica - Scienza e Ingegneria");
+    assert.equal(verifiedDeadlineTime(JSON.parse(JSON.stringify(correct))), "12:00");
+    for (const key of ["title","summary","sourceUrl","institution","department","deadline","salaryOrAmount","duration","verificationUrl","archivedAt"]) {
+      const changed = {...raw,[key]:"changed"};
+      assert.deepEqual(applyVerifiedPositionEnrichment(changed), changed, key);
+      assert.equal(verifiedDeadlineTime({...correct,[key]:"changed"}), null, key);
+    }
+  }
+});

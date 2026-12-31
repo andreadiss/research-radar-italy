@@ -13,6 +13,8 @@ type AmountEvidence = { raw: string; label: string; source: string; verification
 // Official pages checked on 8 December: "Importo annuale" and "Valuta".
 // Null means the official record did not show a complete amount.
 const verifiedAmounts: Readonly<Record<string, AmountEvidence | null | undefined>> = {
+  // 29 Dec: UniBo contract 2026-64, art. 1 (recipient gross annual remuneration).
+  "mur-research-contracts-322160": {"raw":"29.162 Euro","label":"29.162,00 € lordi annui (tredicesima compresa)","source":"https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322160","verificationUrl":"https://bandi.unibo.it/s/apos7/procedura-di-valutazione-comparativa-per-titoli-e-colloquio-per-il-conferimento-di-n-1-contratto-di-ricerca-presso-il-dipartimento-di-informatica-scienza-e-ingegneria-ssd-iinf-05-a-gsd-09-iinf-05-cod-pica-contratti2026-64"},
   // 27 December: independently verified annual recipient amounts, not institutional allocations.
   "mur-research-contracts-322445": {"raw":"Da bando ufficiale","label":"29.162,20 € lordi annui in rate mensili","source":"https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322445","verificationUrl":"https://www.unipr.it/sites/default/files/2026-12/2026cdr015%20Bando%20di%20selezione-prot.pdf"},
   "mur-doctorates-321300": {"raw":"32.486","label":"16.243,00 € annui per posto con borsa, al lordo degli oneri previdenziali a carico del percipiente (rate mensili posticipate)","source":"https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321300","verificationUrl":"https://www.conservatoriocagliari.it/ricerca/dottorati.html"},
