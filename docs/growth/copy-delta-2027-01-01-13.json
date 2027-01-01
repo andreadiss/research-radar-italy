@@ -1,0 +1,210 @@
+{
+  "asOf": "2027-01-01T12:08:25.000Z",
+  "previousCommit": "ab05e063e6ff54174a985ee7ad555621b88e4d20",
+  "previousObservation": "01/01 09:00: 2 ID UniCA pubblicati con #130, 534 aperte, 145 PhD, home 2 nuove oggi; 13:00 copy 5/86, 81 arretrate, home 0/6.",
+  "lastSuccessfulCheckAt": "2026-12-21T13:06:12.002Z",
+  "previousRelease": {
+    "pr": 130,
+    "merge": "ab05e063e6ff54174a985ee7ad555621b88e4d20",
+    "pages": 53122763973,
+    "verifiedOn": "2027-01-01"
+  },
+  "beforeBlob": "0197a21dd7412650d8f2827da13923ac87a07180",
+  "afterBlob": "feb5926639fd41030adb202ff0a9531212477833",
+  "catalog": 4383,
+  "method": "5 ID assenti da main e registro. Parità 4378/4378 e ordine precedente preservato, ID/URL/titolo e dedupeKey verificati, fingerprint campi fonte. Copertura del candidato da ricalcolare dopo build; nessuna attivazione modulo copy. 322493 in riserva, non inserito.",
+  "newIds": [
+    {
+      "id": "mur-postdoc-assignments-322427",
+      "firstSeen": "2027-01-01T11:44:00+01:00",
+      "fingerprint": "0cd32296554f908c9c9d2459a349ba1ca343fc6a48cb78c99b08ca9ed9d10c99",
+      "priority": 1,
+      "surfaces": [],
+      "expectedSurfaces": [
+        "home",
+        "/posizioni/postdoc/"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322427",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322427",
+      "original": "SEL4Teachers: Development and validation of Teachers SocioEmotional Learning questionnaire",
+      "proposal": {
+        "summary": "Sviluppo e validazione di un questionario sulle competenze socio-emotive dei docenti e progettazione, monitoraggio e valutazione di percorsi di formazione professionale. Domanda entro le 23:59 del 19 gennaio 2027 (ora italiana)."
+      },
+      "editorialReview": "Dati e sintesi da fonte primaria verificati; nessuna attivazione modulo copy. Anteprima da verificare su export.",
+      "evidence": {
+        "officialPdf": "https://personale.unica.it/docric/public/fileadmin/user_upload/2026/incarichipostdoc/DR_bando/DR1440_2026_Bando_1_ipd_64D_1226_11PAED-02.pdf",
+        "officialPage": "https://personale.unica.it/docric/public/contratti-di-ricerca-e-incarichi-post-doc/incarichi-post-doc/anno-2026/ipd-64d-1226-11/paed-02",
+        "decree": "D.R. 1440",
+        "callCode": "ipd_64D_1226_11/PAED-02",
+        "article": "Art. 3, allegato p. 17 e frontespizio",
+        "deadline": "2027-01-19 23:59 Europe/Rome",
+        "officialPublication": "2026-12-30 (frontespizio UniCA; data MUR non verificata)",
+        "location": "Cagliari",
+        "ssd": "PAED-02/A - Didattica e pedagogia speciale",
+        "gsd": "11/PAED-02 - Ricerca educativa, didattica, pedagogia speciale e pedagogia sperimentale",
+        "grossAnnualEuro": "29.162,20",
+        "amountDisplay": "Omettere dal dato pubblico in assenza di regola di evidenza testata; non utilizzare costo ente.",
+        "duration": "12 mesi",
+        "canonicalIdentity": "Link MUR puntuale nella pagina ufficiale UniCA, senza accesso MUR in questa sessione."
+      },
+      "release": "candidate/draft; nessuna pubblicazione"
+    },
+    {
+      "id": "mur-postdoc-assignments-322496",
+      "firstSeen": "2027-01-01T11:44:00+01:00",
+      "fingerprint": "1dd83cd61ef37583d26469bac20d27215fe4077d66f400b3f21c035527f26ec1",
+      "priority": 1,
+      "surfaces": [],
+      "expectedSurfaces": [
+        "home",
+        "/posizioni/postdoc/"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322496",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322496",
+      "original": "Connect-Care Inclusive Healthcare Access and Personalized Health Management for Children and Adolescents",
+      "proposal": {
+        "summary": "Studio dei determinanti sociali della salute e valutazione degli interventi digitali per prevenire e gestire l’obesità infantile e adolescenziale mediante questionari e interviste. Domanda entro le 23:59 del 19 gennaio 2027 (ora italiana)."
+      },
+      "editorialReview": "Dati e sintesi da fonte primaria verificati; nessuna attivazione modulo copy. Anteprima da verificare su export.",
+      "evidence": {
+        "officialPdf": "https://personale.unica.it/docric/public/fileadmin/user_upload/2026/incarichipostdoc/DR_bando/DR1437_2026_Bando_1_ipd_68D_1226_14GSPS-08.pdf",
+        "officialPage": "https://personale.unica.it/docric/public/contratti-di-ricerca-e-incarichi-post-doc/incarichi-post-doc/anno-2026/ipd-68d-1226-14/gsps-08",
+        "decree": "D.R. 1437",
+        "callCode": "ipd_68D_1226_14/GSPS-08",
+        "article": "Art. 3, allegato p. 16 e frontespizio",
+        "deadline": "2027-01-19 23:59 Europe/Rome",
+        "officialPublication": "2026-12-30 (frontespizio UniCA; data MUR non verificata)",
+        "location": "Cagliari",
+        "ssd": "GSPS-08/B - Sociologia dell’ambiente e del territorio",
+        "gsd": "14/GSPS-08 - Sociologia dei processi economici, del lavoro, dell’ambiente e del territorio",
+        "grossAnnualEuro": "29.162,20",
+        "amountDisplay": "Omettere dal dato pubblico in assenza di regola di evidenza testata; non utilizzare costo ente.",
+        "duration": "12 mesi",
+        "canonicalIdentity": "Link MUR puntuale nella pagina ufficiale UniCA, senza accesso MUR in questa sessione."
+      },
+      "release": "candidate/draft; nessuna pubblicazione"
+    },
+    {
+      "id": "mur-research-contracts-322503",
+      "firstSeen": "2027-01-01T11:44:00+01:00",
+      "fingerprint": "90eaaaa0eb106980f2bd50adbed8661478c9c926ff9c0726dbc2cd24676a9f69",
+      "priority": 1,
+      "surfaces": [],
+      "expectedSurfaces": [
+        "home",
+        "/posizioni/contratti-di-ricerca/"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-research-contracts-322503",
+      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/322503",
+      "original": "Geosciences RISE: sviluppo di metodologie e strumenti a supporto della progettazione di interventi di mitigazione del rischio da inondazioni di origine fluviale e pluviale.",
+      "proposal": {
+        "summary": "Sviluppo di strumenti per valutare la pericolosità da inondazioni fluviali e pluviali e progettazione di una rete di monitoraggio degli allagamenti urbani a Sinnai. Domanda entro le 23:59 del 19 gennaio 2027 (ora italiana)."
+      },
+      "editorialReview": "Dati e sintesi da fonte primaria verificati; nessuna attivazione modulo copy. Anteprima da verificare su export.",
+      "evidence": {
+        "officialPdf": "https://personale.unica.it/docric/public/fileadmin/user_upload/2026/contratti/DR_bando/DR1436_2026_Bando_cdr_70D_1226_08CEAR-01.pdf",
+        "officialPage": "https://personale.unica.it/docric/public/contratti-di-ricerca-e-incarichi-post-doc/contratti-di-ricerca/anno-2026/cdr-70d-1226-08/cear-01",
+        "decree": "D.R. 1436",
+        "callCode": "cdr_70D_1226_08/CEAR-01",
+        "article": "Art. 3, allegato p. 16 e frontespizio",
+        "deadline": "2027-01-19 23:59 Europe/Rome",
+        "officialPublication": "2026-12-30 (frontespizio UniCA; data MUR non verificata)",
+        "location": "Cagliari",
+        "ssd": "CEAR-01/A - Idraulica",
+        "gsd": "08/CEAR-01 - Idraulica, idrologia, costruzioni idrauliche e marittime",
+        "grossAnnualEuro": "32.840,48",
+        "amountDisplay": "Omettere dal dato pubblico in assenza di regola di evidenza testata; non utilizzare costo ente.",
+        "duration": "24 mesi",
+        "canonicalIdentity": "Link MUR puntuale nella pagina ufficiale UniCA, senza accesso MUR in questa sessione."
+      },
+      "release": "candidate/draft; nessuna pubblicazione"
+    },
+    {
+      "id": "mur-postdoc-assignments-322504",
+      "firstSeen": "2027-01-01T11:44:00+01:00",
+      "fingerprint": "a37ad5f711f6c692490a1bd78f58e6d476f5ad180198787ab65f231db6d355aa",
+      "priority": 1,
+      "surfaces": [],
+      "expectedSurfaces": [
+        "home",
+        "/posizioni/postdoc/"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322504",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322504",
+      "original": "Altermagnetism: a promising landscape for future technology",
+      "proposal": {
+        "summary": "Ricerca sull’altermagnetismo, con possibili temi nei ferroelettrici, nei parametri d’ordine multipolari e nella struttura di spin di sistemi magnetici non collineari. Domanda entro le 23:59 del 19 gennaio 2027 (ora italiana)."
+      },
+      "editorialReview": "Dati e sintesi da fonte primaria verificati; nessuna attivazione modulo copy. Anteprima da verificare su export.",
+      "evidence": {
+        "officialPdf": "https://personale.unica.it/docric/public/fileadmin/user_upload/2026/incarichipostdoc/DR_bando/DR1441_2026_Bando_1_ipd_71D_1226_02PHYS-04.pdf",
+        "officialPage": "https://personale.unica.it/docric/public/contratti-di-ricerca-e-incarichi-post-doc/incarichi-post-doc/anno-2026/ipd-71d-1226-02/phys-04",
+        "decree": "D.R. 1441",
+        "callCode": "ipd_71D_1226_02/PHYS-04",
+        "article": "Art. 3, allegato p. 16 e frontespizio",
+        "deadline": "2027-01-19 23:59 Europe/Rome",
+        "officialPublication": "2026-12-30 (frontespizio UniCA; data MUR non verificata)",
+        "location": "Monserrato",
+        "ssd": "PHYS-04/A - Fisica teorica della materia, modelli, metodi matematici e applicazioni",
+        "gsd": "02/PHYS-04 - Fisica teorica della materia, modelli, metodi matematici e applicazioni",
+        "grossAnnualEuro": "36.518,77",
+        "amountDisplay": "Omettere dal dato pubblico in assenza di regola di evidenza testata; non utilizzare costo ente.",
+        "duration": "12 mesi",
+        "canonicalIdentity": "Link MUR puntuale nella pagina ufficiale UniCA, senza accesso MUR in questa sessione."
+      },
+      "release": "candidate/draft; nessuna pubblicazione"
+    },
+    {
+      "id": "mur-postdoc-assignments-322505",
+      "firstSeen": "2027-01-01T11:44:00+01:00",
+      "fingerprint": "69741a3fefde3860dd2a287d79305ccba66b1bcd1a0a1494e113969db4604544",
+      "priority": 1,
+      "surfaces": [],
+      "expectedSurfaces": [
+        "home",
+        "/posizioni/postdoc/"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322505",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322505",
+      "original": "Development of permeation barrier coatings for steels in hydrogen applications",
+      "proposal": {
+        "summary": "Caratterizzazione elettrochimica e analisi di superficie di rivestimenti per acciai progettati per ridurre la permeazione dell’idrogeno e prevenire l’infragilimento. Domanda entro le 23:59 del 19 gennaio 2027 (ora italiana)."
+      },
+      "editorialReview": "Dati e sintesi da fonte primaria verificati; nessuna attivazione modulo copy. Anteprima da verificare su export.",
+      "evidence": {
+        "officialPdf": "https://personale.unica.it/docric/public/fileadmin/user_upload/2026/incarichipostdoc/DR_bando/DR1435_2026_Bando_1_ipd_72D_1226_03CHEM-01.pdf",
+        "officialPage": "https://personale.unica.it/docric/public/contratti-di-ricerca-e-incarichi-post-doc/incarichi-post-doc/anno-2026/ipd-72d-1226-03/chem-01",
+        "decree": "D.R. 1435",
+        "callCode": "ipd_72D_1226_03/CHEM-01",
+        "article": "Art. 3, allegato p. 17 e frontespizio",
+        "deadline": "2027-01-19 23:59 Europe/Rome",
+        "officialPublication": "2026-12-30 (frontespizio UniCA; data MUR non verificata)",
+        "location": "Monserrato",
+        "ssd": "CHEM-01/A - Chimica analitica",
+        "gsd": "03/CHEM-01 - Chimica analitica, ambientale e dei beni culturali",
+        "grossAnnualEuro": "29.162,20",
+        "amountDisplay": "Omettere dal dato pubblico in assenza di regola di evidenza testata; non utilizzare costo ente.",
+        "duration": "Omettere: pagina istituzionale annuale, PDF 18 mesi.",
+        "canonicalIdentity": "Link MUR puntuale nella pagina ufficiale UniCA, senza accesso MUR in questa sessione."
+      },
+      "release": "candidate/draft; nessuna pubblicazione"
+    }
+  ],
+  "cards": [],
+  "excluded": [
+    {
+      "id": "mur-postdoc-assignments-322493",
+      "reason": "Riserva per finestra 17:00, limite 5 per sessione; riconfermare main, fonte e cap."
+    }
+  ]
+}
