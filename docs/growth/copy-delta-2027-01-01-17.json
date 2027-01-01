@@ -1,0 +1,57 @@
+{
+  "asOf": "2027-01-01T16:04:14.000Z",
+  "previousCommit": "61f77c9a83bdbc894f65f5e41173bf6d27193dad",
+  "previousObservation": "01/01 13:38 CET #131 live; 4383 catalogo, 539 aperte, 145 PhD; 5/89 copy attivo, 84 arretrate, home 0/6.",
+  "lastSuccessfulCheckAt": "2026-12-21T13:06:12.002Z",
+  "previousRelease": {
+    "pr": 131,
+    "merge": "61f77c9a83bdbc894f65f5e41173bf6d27193dad",
+    "pages": 53139068310,
+    "verifiedOn": "2027-01-01"
+  },
+  "beforeBlob": "feb5926639fd41030adb202ff0a9531212477833",
+  "afterBlob": "96770c796937e57c59d611b6802193eef12fcefb",
+  "catalog": 4384,
+  "method": "1 ID assente da main e registro; parità 4383/4383 e ordine precedente preservato; verificati ID/URL/titolo/dedupeKey e fingerprint. Nessun importo mostrato. Copertura candidato da verificare su build; nessuna attivazione modulo copy.",
+  "newIds": [
+    {
+      "id": "mur-postdoc-assignments-322493",
+      "firstSeen": "2027-01-01T11:44:00+01:00",
+      "fingerprint": "3628e79378da1053263c61c3025dc3d71ded5dc8f322f3a81718b23fe96ef657",
+      "priority": 1,
+      "surfaces": [],
+      "expectedSurfaces": [
+        "/posizioni/postdoc/"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322493",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322493",
+      "original": "RI-TESTARE - Riciclo di residui Industriali TESTAti con tecnologie integRatE",
+      "proposal": {
+        "summary": "Caratterizzazione chimico-mineralogica di scarti industriali, estrattivi e da demolizione, mappatura dei flussi regionali e analisi di laboratorio per valutarne il riuso. Domanda entro le 23:59 del 19 gennaio 2027 (ora italiana)."
+      },
+      "editorialReview": "Dati e sintesi da fonte primaria verificati; nessuna attivazione modulo copy. Anteprima da verificare su export.",
+      "evidence": {
+        "officialPdf": "https://personale.unica.it/docric/public/fileadmin/user_upload/2026/incarichipostdoc/DR_bando/DR1439_2026_Bando_1_ipd_67D_1226_04GEOS-01.pdf",
+        "officialPage": "https://personale.unica.it/docric/public/contratti-di-ricerca-e-incarichi-post-doc/incarichi-post-doc/anno-2026/ipd-67d-1226-04/geos-01",
+        "decree": "D.R. 1439 del 23.12.2026",
+        "callCode": "ipd_67D_1226_04/GEOS-01",
+        "article": "Art.1 p.4; art.2 p.5; art.3 p.6; art.10 p.15; allegato p.17 e frontespizio",
+        "deadline": "2027-01-19 23:59 Europe/Rome",
+        "officialPublication": "2026-12-30 (frontespizio UniCA; data MUR non verificata)",
+        "location": "Monserrato",
+        "ssd": "GEOS-01/D - Georisorse minerarie e applicazioni mineralogico-petrografiche per l’ambiente e per i beni culturali",
+        "gsd": "04/GEOS-01 - Mineralogia, petrologia, geochimica, vulcanologia, georisorse e applicazioni",
+        "grossAnnualEuro": "29.162,20",
+        "amountDisplay": "Omettere dal pubblico in assenza di regola di evidenza testata; costo Ateneo non è salario.",
+        "duration": "17 mesi",
+        "canonicalIdentity": "Link MUR puntuale nella pagina ufficiale UniCA; MUR non consultato",
+        "note": "Art.1 e allegato concordano con pagina sul dipartimento Scienze chimiche e geologiche; premessa p.3 cita Scienze economiche e aziendali. Lingua inglese richiesta, non lingua integrale incarico."
+      },
+      "release": "candidate/draft; nessuna pubblicazione"
+    }
+  ],
+  "cards": [],
+  "excluded": []
+}

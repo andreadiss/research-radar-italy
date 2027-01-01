@@ -139277,6 +139277,42 @@
     "verificationUrl": "https://personale.unica.it/docric/public/fileadmin/user_upload/2026/incarichipostdoc/DR_bando/DR1435_2026_Bando_1_ipd_72D_1226_03CHEM-01.pdf"
   },
   {
+    "id": "mur-postdoc-assignments-322493",
+    "title": "RI-TESTARE - Riciclo di residui Industriali TESTAti con tecnologie integRatE",
+    "institution": "Università degli Studi di Cagliari",
+    "department": "Dipartimento di Scienze chimiche e geologiche",
+    "location": "Monserrato",
+    "region": "Sardegna",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Ambiente, agraria e veterinaria",
+    "ssd": "GEOS-01/D - Georisorse minerarie e applicazioni mineralogico-petrografiche per l’ambiente e per i beni culturali",
+    "gsd": "04/GEOS-01 - Mineralogia, petrologia, geochimica, vulcanologia, georisorse e applicazioni",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-19",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-30",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322493",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "17 mesi",
+    "language": "IT",
+    "summary": "Caratterizzazione chimico-mineralogica di scarti industriali, estrattivi e da demolizione, mappatura dei flussi regionali e analisi di laboratorio per valutarne il riuso. Domanda entro le 23:59 del 19 gennaio 2027 (ora italiana).",
+    "requirements": [
+      "Dottorato di ricerca o titolo estero equivalente ai fini del conferimento",
+      "Conoscenza della lingua inglese"
+    ],
+    "dedupeKey": "ri testare riciclo residui industriali testati con tecnologie integrate|studi cagliari|2027-01-19",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync",
+      "mur_publication_date_unverified"
+    ],
+    "updatedAt": "2027-01-01T16:04:14.000Z",
+    "verificationUrl": "https://personale.unica.it/docric/public/fileadmin/user_upload/2026/incarichipostdoc/DR_bando/DR1439_2026_Bando_1_ipd_67D_1226_04GEOS-01.pdf"
+  },
+  {
     "id": "mur-fixed-term-researchers-155344",
     "title": "Procedura di selezione per la copertura di 1 posizione di Ricercatore Universitario a tempo determinato (RTT) - riservata ai sensi del DM 193/2026 - presso il Dipartimento Energia (codice interno 45/26/RTT_PS-PNRR)",
     "institution": "Politecnico di Torino",
