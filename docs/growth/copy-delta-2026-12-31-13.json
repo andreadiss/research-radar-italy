@@ -1,0 +1,103 @@
+{
+  "asOf": "2026-12-31T12:04:53.000Z",
+  "previousCommit": "ff927b6b20523f7526abd44735667f11bd238192",
+  "previousObservation": "31/12 mattina: 0 nuovi; 8/85 copy attivo, 77 esposte arretrate; 573 aperte e 147 PhD. Catalogo 4376 invariato.",
+  "lastSuccessfulCheckAt": "2026-12-21T13:06:12.002Z",
+  "previousRelease": {
+    "pr": 128,
+    "merge": "ff927b6b20523f7526abd44735667f11bd238192",
+    "pages": 52950872951,
+    "verifiedOn": "2026-12-31"
+  },
+  "beforeBlob": "7f00f7312810dd8d650eb056a509414a9c1c54c5",
+  "afterBlob": "0197a21dd7412650d8f2827da13923ac87a07180",
+  "catalog": 4378,
+  "method": "2 ID nuovi rispetto al blob main; parità 4376/4376 dei record preesistenti e ordine per deadline in memoria. 17:00 A/B riconfermano fonti, unicità, campi e fingerprint; nessun ulteriore lotto. Superfici e denominatore candidato da ricalcolare prima del merge. Nessuna riscrittura/attivazione modulo copy.",
+  "newIds": [
+    {
+      "id": "mur-postdoc-assignments-322425",
+      "firstSeen": "2026-12-31T12:04:53.000Z",
+      "fingerprint": "4fbe7ea00b82ece1835ec8fd3741d2aff23078e03a8a347998e67abd0078b11b",
+      "priority": 1,
+      "surfaces": [],
+      "expectedSurfaces": [
+        "home",
+        "/posizioni/postdoc/"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322425",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322425",
+      "original": "Approccio integrato clinico-immunopatogenetico per la definizione della traiettoria evolutiva del danno d’organo intestinale nelle malattie infiammatorie croniche intestinali (MICI)",
+      "proposal": {
+        "summary": "Ricerca clinica sulle malattie infiammatorie croniche intestinali: analisi di dati clinici, endoscopici, ematici e bioptici per studiare la progressione del danno d’organo. Domanda entro le 23:59 del 19 gennaio 2027 (ora italiana)."
+      },
+      "editorialReview": "Dati e sintesi da fonte primaria verificati, fonti riconfermate 17:00; nessuna attivazione modulo copy. Anteprima da verificare su export.",
+      "evidence": {
+        "officialPdf": "https://personale.unica.it/docric/public/fileadmin/user_upload/2026/incarichipostdoc/DR_bando/DR1442_2026_Bando_1_ipd_61D_1226_06MEDS-10.pdf",
+        "officialPage": "https://personale.unica.it/docric/public/contratti-di-ricerca-e-incarichi-post-doc/incarichi-post-doc/anno-2026/ipd-61d-1226-06/meds-10",
+        "decree": "D.R. 1442/23.12.2026",
+        "callCode": "ipd_61D_1226_06/MEDS-10",
+        "article": "Art. 3 pp. 6–7, allegato p. 17 e frontespizio",
+        "deadline": "2027-01-19 23:59 Europe/Rome",
+        "officialPublication": "2026-12-30 (frontespizio UniCA; data MUR non verificata)",
+        "location": "Monserrato",
+        "ssd": "MEDS-10/A - Gastroenterologia",
+        "grossAnnualEuro": "32.840,48",
+        "amountDisplay": "Omettere dal dato pubblico in assenza di regola di evidenza testata; non utilizzare costo ente.",
+        "duration": "Omettere: pagina istituzionale annuale, art. 1 24 mesi.",
+        "canonicalIdentity": "Link MUR puntuale nella pagina ufficiale UniCA, senza accesso MUR in questa sessione."
+      },
+      "release": "candidate/draft; nessuna pubblicazione"
+    },
+    {
+      "id": "mur-postdoc-assignments-322500",
+      "firstSeen": "2026-12-31T12:04:53.000Z",
+      "fingerprint": "c28dbc39d3d3f912489bc98816e838b44d53535630afc1f08b9dde67ab738f5c",
+      "priority": 1,
+      "surfaces": [],
+      "expectedSurfaces": [
+        "home",
+        "/posizioni/postdoc/"
+      ],
+      "status": "da_revisionare",
+      "reason": "new-id-verified-editorial-intake",
+      "originalRef": "lib/generated/mur-positions.json#mur-postdoc-assignments-322500",
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322500",
+      "original": "Social Entrepreneurship for Sustainable and Social Transformation of Neighbourhoods - SOCIAL NEST",
+      "proposal": {
+        "summary": "Analisi comparativa dei quartieri pilota, degli ecosistemi di imprenditorialità sociale e delle politiche territoriali, anche con strumenti GIS. Domanda entro le 23:59 del 19 gennaio 2027 (ora italiana)."
+      },
+      "editorialReview": "Dati e sintesi da fonte primaria verificati, fonti riconfermate 17:00; nessuna attivazione modulo copy. Anteprima da verificare su export.",
+      "evidence": {
+        "officialPdf": "https://personale.unica.it/docric/public/fileadmin/user_upload/2026/incarichipostdoc/DR_bando/DR1438_2026_Bando_1_ipd_69D_1226_08CEAR-12.pdf",
+        "officialPage": "https://personale.unica.it/docric/public/contratti-di-ricerca-e-incarichi-post-doc/incarichi-post-doc/anno-2026/ipd-69d-1226-08/cear-12",
+        "decree": "D.R. 1438/23.12.2026",
+        "callCode": "ipd_69D_1226_08/CEAR-12",
+        "article": "Art. 3 pp. 6–7, allegato p. 17 e frontespizio",
+        "deadline": "2027-01-19 23:59 Europe/Rome",
+        "officialPublication": "2026-12-30 (frontespizio UniCA; data MUR non verificata)",
+        "location": "Cagliari",
+        "ssd": "CEAR-12/A - Tecnica e pianificazione urbanistica",
+        "grossAnnualEuro": "29.162,20",
+        "amountDisplay": "Omettere dal dato pubblico in assenza di regola di evidenza testata; non utilizzare costo ente.",
+        "duration": "20 mesi, art. 1",
+        "canonicalIdentity": "Link MUR puntuale nella pagina ufficiale UniCA, senza accesso MUR in questa sessione."
+      },
+      "release": "candidate/draft; nessuna pubblicazione"
+    }
+  ],
+  "cards": [],
+  "excluded": [
+    {
+      "candidate": "Padova 2026CR16",
+      "official": "https://www.unipd.it/procedura-2026CR16",
+      "reason": "Già presente ID 322077"
+    },
+    {
+      "candidate": "Torino 47–51/POST_DOC",
+      "official": "https://www.unito.it/avvisi/selezioni-il-conferimento-di-incarichi-post-doc-di-contratti-di-ricerca-biennali-e-procedure",
+      "reason": "Cinque procedure 18/01; ID MUR canonici non attestati dalla fonte."
+    }
+  ]
+}

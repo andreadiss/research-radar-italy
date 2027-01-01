@@ -139030,6 +139030,77 @@
     "updatedAt": "2026-12-18T11:21:18.147Z"
   },
   {
+    "id": "mur-postdoc-assignments-322425",
+    "title": "Approccio integrato clinico-immunopatogenetico per la definizione della traiettoria evolutiva del danno d’organo intestinale nelle malattie infiammatorie croniche intestinali (MICI)",
+    "institution": "Università degli Studi di Cagliari",
+    "department": "Dipartimento di Scienze mediche e sanità pubblica",
+    "location": "Monserrato",
+    "region": "Sardegna",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Medicina e salute",
+    "ssd": "MEDS-10/A - Gastroenterologia",
+    "gsd": "06/MEDS-10 - Gastroenterologia, malattie infettive e malattie cutanee",
+    "fundingType": "Non specificato",
+    "deadline": "2027-01-19",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-30",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322425",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "Da bando ufficiale",
+    "language": "IT",
+    "summary": "Ricerca clinica sulle malattie infiammatorie croniche intestinali: analisi di dati clinici, endoscopici, ematici e bioptici per studiare la progressione del danno d’organo. Domanda entro le 23:59 del 19 gennaio 2027 (ora italiana).",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "approccio integrato clinico immunopatogenetico definizione traiettoria evolutiva danno organo intestinale malattie infiammatorie croniche intestinali mici|studi cagliari|2027-01-19",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync",
+      "mur_publication_date_unverified",
+      "duration_conflict"
+    ],
+    "updatedAt": "2026-12-31T12:04:53.000Z",
+    "verificationUrl": "https://personale.unica.it/docric/public/fileadmin/user_upload/2026/incarichipostdoc/DR_bando/DR1442_2026_Bando_1_ipd_61D_1226_06MEDS-10.pdf"
+  },
+  {
+    "id": "mur-postdoc-assignments-322500",
+    "title": "Social Entrepreneurship for Sustainable and Social Transformation of Neighbourhoods - SOCIAL NEST",
+    "institution": "Università degli Studi di Cagliari",
+    "department": "Dipartimento di Ingegneria civile ambientale e Architettura",
+    "location": "Cagliari",
+    "region": "Sardegna",
+    "positionType": "Postdoc",
+    "professorRank": "",
+    "discipline": "Architettura, design e territorio",
+    "ssd": "CEAR-12/A - Tecnica e pianificazione urbanistica",
+    "gsd": "08/CEAR-12 - Pianificazione e progettazione urbanistica e territoriale",
+    "fundingType": "Horizon",
+    "deadline": "2027-01-19",
+    "deadlineStatus": "open",
+    "publishedAt": "2026-12-30",
+    "sourceName": "MUR/Cineca",
+    "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322500",
+    "salaryOrAmount": "Da bando ufficiale",
+    "duration": "20 mesi",
+    "language": "IT",
+    "summary": "Analisi comparativa dei quartieri pilota, degli ecosistemi di imprenditorialità sociale e delle politiche territoriali, anche con strumenti GIS. Domanda entro le 23:59 del 19 gennaio 2027 (ora italiana).",
+    "requirements": [
+      "Requisiti indicati nel bando ufficiale"
+    ],
+    "dedupeKey": "social entrepreneurship sustainable social transformation neighbourhoods social nest|studi cagliari|2027-01-19",
+    "reviewStatus": "needs_review",
+    "confidenceScore": 0.9,
+    "reviewReasons": [
+      "editorial_addition_pending_sync",
+      "mur_publication_date_unverified"
+    ],
+    "updatedAt": "2026-12-31T12:04:53.000Z",
+    "verificationUrl": "https://personale.unica.it/docric/public/fileadmin/user_upload/2026/incarichipostdoc/DR_bando/DR1438_2026_Bando_1_ipd_69D_1226_08CEAR-12.pdf"
+  },
+  {
     "id": "mur-fixed-term-researchers-155344",
     "title": "Procedura di selezione per la copertura di 1 posizione di Ricercatore Universitario a tempo determinato (RTT) - riservata ai sensi del DM 193/2026 - presso il Dipartimento Energia (codice interno 45/26/RTT_PS-PNRR)",
     "institution": "Politecnico di Torino",
