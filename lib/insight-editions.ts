@@ -1,3 +1,10 @@
+export const december2026Insight = {
+  path: "/insights/2026-12",
+  month: "Dicembre 2026",
+  title: "Ricerca universitaria: dicembre in 649 schede",
+  summary: "199 incarichi, 146 postdoc e 117 dottorati nel catalogo a copertura parziale."
+} as const;
+
 export const november2026Insight = {
   path: "/insights/2026-11",
   month: "Novembre 2026",
@@ -14,6 +21,7 @@ export const october2026Insight = {
 
 // Newest first. Each edition keeps its permanent URL.
 export const insightEditions = [
+  december2026Insight,
   november2026Insight,
   october2026Insight,
   {
